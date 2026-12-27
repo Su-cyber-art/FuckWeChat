@@ -1,7 +1,12 @@
 name: Build IPA
 
-# 私有仓库默认改为仅手动触发，避免 Actions 免费额度用尽时每次 push 产生失败告警；平时直接本地构建上传 Release。
 on:
+  push:
+    branches: [main]
+    tags:
+      - "v*"
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
