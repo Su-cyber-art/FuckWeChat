@@ -2,11 +2,13 @@
 // Copyright (C) 2026 huamidev
 import Foundation
 import SwiftUI
+import CryptoKit
 
 @MainActor
 final class WCLabStore: ObservableObject {
-    /// 固定在 wclab 这个 Release，不跟 WCCC 的 latest 走。
-    static let defaultRemoteURL = "https://github.com/huami1314/WCABTestConfig/releases/download/wclab/WCLabFeatures.json"
+    /// 默认指向 8.0.81 扩展 466 项清单，同时保留上游 33 项精选源作为可选预设。
+    static let defaultRemoteURL = RemoteCatalogPreset.extended8081.url
+    static let officialCuratedURL = RemoteCatalogPreset.officialCurated.url
 
     // MARK: - 环境与沙盒状态
     @Published var sandboxReady: Bool = false
@@ -24,6 +26,8 @@ final class WCLabStore: ObservableObject {
     // MARK: - 实验缓存数据
     @Published var allEntries: [ExptKeyRecord] = []
     @Published var keyValues: [String: String] = [:]
+    /// 当前目录已保存原始快照的键集合（内存索引，避免列表滚动时频繁查 UserDefaults）。
+    @Published private(set) var snapshotKeys: Set<String> = []
 
     // MARK: - 精选实验与远程清单
     /// 当前生效的功能清单：远程同步过就用远程的，否则用打包的默认清单。
@@ -56,6 +60,7 @@ final class WCLabStore: ObservableObject {
     private let kRemoteTimestamp = "wclab.remoteTimestamp"
     private let kCatalog = "wclab.catalog"
     private let kDisabledKeys = "wclab.disabledBatchKeys"
+    private let kSeededCautionIDs = "wclab.seededCautionIDs"
     private let kLockAfterWrite = "wclab.lockAfterWrite"
     private let kContainerPath = "wclab.containerPath"
     private let kAccountPath = "wclab.accountPath"
@@ -137,10 +142,16 @@ final class WCLabStore: ObservableObject {
 
         let demoEntries: [ExptKeyRecord] = [
             ExptKeyRecord(key: "clicfg_ios26_redesign_enabled", value: "1", exptId: "2130706433", isLabManaged: true),
+            ExptKeyRecord(key: "clicfg_video_msg_new_interaction", value: "1", exptId: "2130706436", isLabManaged: true),
             ExptKeyRecord(key: "clicfg_chat_album_pagesheet_mode", value: "1", exptId: "2130706434", isLabManaged: true),
             ExptKeyRecord(key: "clicfg_msg_media_group_enabled", value: "2", exptId: "2130706435", isLabManaged: true),
+            ExptKeyRecord(key: "clicfg_msg_batch_revoke_enable", value: "1", exptId: "2130706437", isLabManaged: true),
+            ExptKeyRecord(key: "clicfg_videomsg_rawvideo_close", value: "0", exptId: "2130706438", isLabManaged: true),
+            ExptKeyRecord(key: "clicfg_enable_schedule_v3", value: "1", exptId: "2130706439", isLabManaged: true),
             ExptKeyRecord(key: "clicfg_main_frame_menu_search_entry", value: "1", exptId: "1089142", isLabManaged: false),
             ExptKeyRecord(key: "clicfg_main_session_aggregation_enable", value: "1", exptId: "1089310", isLabManaged: false),
+            ExptKeyRecord(key: "ChatRoomEnableLive", value: "2", exptId: "1091220", isLabManaged: false),
+            ExptKeyRecord(key: "clicfg_ios_global_search_show_ai_search", value: "2", exptId: "1091450", isLabManaged: false),
             ExptKeyRecord(key: "clicfg_apns_content_new_setting_ui", value: "0", exptId: "1075511", isLabManaged: false),
             ExptKeyRecord(key: "clicfg_moments_flutter_user_page", value: "0", exptId: "1092004", isLabManaged: false),
             ExptKeyRecord(key: "clicfg_multimsg_copy_open_type", value: "1", exptId: "1081120", isLabManaged: false),
@@ -175,9 +186,10 @@ final class WCLabStore: ObservableObject {
 
     private func loadPreferences() {
         if let savedURL = defaults.string(forKey: kRemoteURL), !savedURL.isEmpty {
-            // 以前存的是 WCCC 的配置地址，WCLab 不再读那些文件，回到默认清单。
-            if savedURL.contains("/releases/latest/download/") {
+            // 以前存的是 WCCC 的配置地址或旧版 33 项默认地址，升级后切到扩展清单源。
+            if savedURL.contains("/releases/latest/download/") || savedURL == Self.officialCuratedURL {
                 defaults.removeObject(forKey: kRemoteURL)
+                remoteURL = Self.defaultRemoteURL
             } else {
                 remoteURL = savedURL
             }
@@ -194,8 +206,17 @@ final class WCLabStore: ObservableObject {
         }
         if let data = defaults.data(forKey: kCatalog),
            let saved = try? JSONDecoder().decode(FeatureCatalog.self, from: data), !saved.features.isEmpty {
-            catalog = saved
+            let bundledTS = CuratedCatalog.bundled.timestamp ?? 0
+            let savedTS = saved.timestamp ?? 0
+            // 若旧缓存比新版内置清单老且条目更少，自动升级到新版内置清单。
+            if savedTS < bundledTS && saved.features.count < CuratedCatalog.bundled.features.count {
+                defaults.removeObject(forKey: kCatalog)
+                catalog = CuratedCatalog.bundled
+            } else {
+                catalog = CuratedCatalog.enrichWithBundled(saved)
+            }
         }
+        seedDefaultBatchExclusionsIfNeeded()
         for legacy in ["wclab.remoteDesc", "wclab.remoteFeatures", "wclab.knownContainers"] {
             defaults.removeObject(forKey: legacy)
         }
@@ -217,6 +238,10 @@ final class WCLabStore: ObservableObject {
         catalog.features.filter { !$0.keys.isEmpty }
     }
 
+    func categories(in group: CategorySectionGroup) -> [LabCategory] {
+        categories.filter { $0.sectionGroup == group }
+    }
+
     /// 某个分类下的功能；清单里没写分类或写了不存在的分类，归到最后一个分类。
     func experiments(in category: LabCategory) -> [LabExperiment] {
         let ids = Set(categories.map(\.id))
@@ -225,6 +250,124 @@ final class WCLabStore: ObservableObject {
             let id = exp.category.flatMap { ids.contains($0) ? $0 : nil } ?? fallback
             return id == category.id
         }
+    }
+
+    func category(for exp: LabExperiment) -> LabCategory? {
+        let cats = categories
+        if let cid = exp.category, let match = cats.first(where: { $0.id == cid }) {
+            return match
+        }
+        return cats.last
+    }
+
+    var enabledExperimentCount: Int {
+        experiments.reduce(0) { $0 + (isExperimentEnabled($1) ? 1 : 0) }
+    }
+
+    func enabledCount(in category: LabCategory) -> Int {
+        experiments(in: category).reduce(0) { $0 + (isExperimentEnabled($1) ? 1 : 0) }
+    }
+
+    func count(for scope: ExperimentFilterScope, in pool: [LabExperiment]? = nil) -> Int {
+        let list = pool ?? experiments
+        switch scope {
+        case .all: return list.count
+        case .enabled: return list.reduce(0) { $0 + (isExperimentEnabled($1) ? 1 : 0) }
+        case .recommended: return list.reduce(0) { $0 + ($1.tier == .recommended ? 1 : 0) }
+        case .new8081: return list.reduce(0) { $0 + ($1.isNewIn8081 ? 1 : 0) }
+        case .reverse: return list.reduce(0) { $0 + ($1.isReverseSwitch ? 1 : 0) }
+        case .caution: return list.reduce(0) { $0 + (($1.tier == .unverified || $1.tier == .caution) ? 1 : 0) }
+        }
+    }
+
+    func matches(scope: ExperimentFilterScope, experiment exp: LabExperiment) -> Bool {
+        switch scope {
+        case .all: return true
+        case .enabled: return isExperimentEnabled(exp)
+        case .recommended: return exp.tier == .recommended
+        case .new8081: return exp.isNewIn8081
+        case .reverse: return exp.isReverseSwitch
+        case .caution: return exp.tier == .unverified || exp.tier == .caution
+        }
+    }
+
+    func isExperimentModified(_ exp: LabExperiment) -> Bool {
+        exp.keys.contains { kv in
+            snapshotKeys.contains(kv.key)
+                || (allEntries.first(where: { $0.key == kv.key })?.isLabManaged == true)
+        }
+    }
+
+    /// 刷新当前激活目录的快照键索引。
+    func refreshSnapshotKeys(for dir: String? = nil) {
+        guard let target = dir ?? displayDirectory else {
+            snapshotKeys = []
+            return
+        }
+        snapshotKeys = Set(snapshotKeyNames(for: target))
+    }
+
+    private nonisolated func snapshotKeyNames(for dir: String) -> [String] {
+        let prefix = "wclab.orig.\(dir)|"
+        return UserDefaults.standard.dictionaryRepresentation().keys
+            .filter { $0.hasPrefix(prefix) }
+            .map { String($0.dropFirst(prefix.count)) }
+    }
+
+    // MARK: - 首次干净基线（防污染检测：仅在未加锁、无合成项、无历史快照时固化一次）
+
+    private nonisolated static var baselineRootURL: URL {
+        let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+        let url = docs.appendingPathComponent("Baselines", isDirectory: true)
+        try? FileManager.default.createDirectory(at: url, withIntermediateDirectories: true)
+        return url
+    }
+
+    private nonisolated func baselineFolder(for dir: String) -> URL {
+        let digest = SHA256.hash(data: Data(dir.utf8)).prefix(16).map { String(format: "%02x", $0) }.joined()
+        return Self.baselineRootURL.appendingPathComponent(digest, isDirectory: true)
+    }
+
+    private nonisolated func hasCleanBaseline(for dir: String) -> Bool {
+        let folder = baselineFolder(for: dir)
+        let fm = FileManager.default
+        return fm.fileExists(atPath: folder.appendingPathComponent("exptappkey.cache").path)
+            && fm.fileExists(atPath: folder.appendingPathComponent("exptappitem.cache").path)
+    }
+
+    private nonisolated func captureCleanBaselineIfEligible(dir: String, entries: [ExptKeyRecord]) {
+        guard !dir.isEmpty, !entries.isEmpty, !hasCleanBaseline(for: dir) else { return }
+        // 脏状态识别：已加锁、存在 >= 0x7F000001 合成 ID、或已有修改快照时，说明缓存已被改过，绝不误存为原始基线。
+        guard !WCCacheFilesLocked(dir),
+              !entries.contains(where: \.isLabManaged),
+              snapshotKeyNames(for: dir).isEmpty else {
+            return
+        }
+        let keyPath = (dir as NSString).appendingPathComponent("exptappkey.cache")
+        let itemPath = (dir as NSString).appendingPathComponent("exptappitem.cache")
+        guard let keyData = WCExptStore.readFile(keyPath, diagnostic: nil),
+              let itemData = WCExptStore.readFile(itemPath, diagnostic: nil),
+              !keyData.isEmpty, !itemData.isEmpty else {
+            return
+        }
+        let folder = baselineFolder(for: dir)
+        try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        try? keyData.write(to: folder.appendingPathComponent("exptappkey.cache"), options: .atomic)
+        try? itemData.write(to: folder.appendingPathComponent("exptappitem.cache"), options: .atomic)
+        try? dir.write(to: folder.appendingPathComponent("source.txt"), atomically: true, encoding: .utf8)
+    }
+
+    /// 对所有新出现的「建议保持原状」功能默认加入批量写入排除列表（仅初始化一次，不覆盖用户后续手动勾选）。
+    private func seedDefaultBatchExclusionsIfNeeded() {
+        let cautionIDs = Set(experiments.filter(\.defaultExcludedFromBatch).map(\.id))
+        guard !cautionIDs.isEmpty else { return }
+        var seeded = Set(defaults.stringArray(forKey: kSeededCautionIDs) ?? [])
+        let unseeded = cautionIDs.subtracting(seeded)
+        guard !unseeded.isEmpty else { return }
+        disabledFeatureIDs.formUnion(unseeded)
+        seeded.formUnion(cautionIDs)
+        defaults.set(Array(disabledFeatureIDs), forKey: kDisabledKeys)
+        defaults.set(Array(seeded), forKey: kSeededCautionIDs)
     }
 
     // MARK: - 原始快照记录（用于关闭开关精准还原）
@@ -507,10 +650,14 @@ final class WCLabStore: ObservableObject {
         let mapped: [ExptKeyRecord] = snap.entries.map {
             ExptKeyRecord(key: $0.key, value: $0.value, exptId: $0.exptId, isLabManaged: $0.isLabManaged)
         }
+        if snap.ok {
+            captureCleanBaselineIfEligible(dir: dir, entries: mapped)
+        }
         await MainActor.run {
             if snap.ok {
                 self.allEntries = mapped
                 self.keyValues = snap.keyValues
+                self.refreshSnapshotKeys(for: dir)
                 self.appendLog(snap.log)
             } else {
                 self.appendLog(String(localized: "Read failed: \(snap.log)"))
@@ -525,6 +672,8 @@ final class WCLabStore: ObservableObject {
     // MARK: - 动态配置
 
     private nonisolated func topMenuOriginalKey(_ dir: String) -> String { "wclab.topmenu.orig.\(dir)" }
+    private nonisolated func dynaCustomOriginalKey(_ dir: String) -> String { "wclab.dynacfg.orig.\(dir)" }
+    private nonisolated static let absentSentinel = "__WCLAB_ABSENT__"
 
     /// split 在 xml 之后加载，同名时以 split 为准。
     var dynaCfgItems: [String: String] {
@@ -628,19 +777,70 @@ final class WCLabStore: ObservableObject {
         }
     }
 
+    /// 同步单个动态配置键（dynacfg.xml / DynaCfg_split.archive），供非 clicfg_ 驼峰键按需联动，首次写入前自动记录原值快照。
+    func setDynamicConfigValue(_ value: String?, forKey key: String) {
+        let dirs = targetDirectories
+        guard !dirs.isEmpty, !key.isEmpty, !isBusy else { return }
+        let shouldLock = (value != nil) && lockAfterWrite
+        runTask {
+            var succeeded = 0
+            var failure: String?
+            for dir in dirs {
+                guard let cfg = WCLabDynaCfg.load(forExptDirectory: dir) else {
+                    failure = failure ?? String(localized: "Account directory not found")
+                    continue
+                }
+                let recordKey = self.dynaCustomOriginalKey(dir)
+                var record = UserDefaults.standard.dictionary(forKey: recordKey) ?? [
+                    "xmlExisted": cfg.xmlExists,
+                    "xml": [String: String](),
+                    "split": [String: String]()
+                ]
+                var origXml = (record["xml"] as? [String: String]) ?? [:]
+                var origSplit = (record["split"] as? [String: String]) ?? [:]
+                if origXml[key] == nil {
+                    origXml[key] = cfg.xmlItems[key] ?? Self.absentSentinel
+                }
+                if origSplit[key] == nil {
+                    origSplit[key] = cfg.splitItems[key] ?? Self.absentSentinel
+                }
+                record["xml"] = origXml
+                record["split"] = origSplit
+                UserDefaults.standard.set(record, forKey: recordKey)
+
+                let payload: Any = value ?? NSNull()
+                let xmlItems: [String: Any] = [key: payload]
+                let splitItems: [String: Any] = cfg.splitItems[key] != nil ? [key: payload] : [:]
+                var error: NSString?
+                if WCLabDynaCfg.writeXmlItems(xmlItems, splitItems: splitItems, forExptDirectory: dir, lock: shouldLock, error: &error) {
+                    succeeded += 1
+                } else if failure == nil {
+                    failure = error as String?
+                }
+            }
+            let logText = value.map { String(localized: "Wrote dynacfg \(key) = \($0)") }
+                ?? String(localized: "Removed dynacfg \(key)")
+            await self.finishDynaCfgWrite(dirs, succeeded: succeeded, failure: failure, log: logText)
+        }
+    }
+
     // MARK: - 单个实验开关操作
 
-    private func valueMatches(_ cur: String?, target: String) -> Bool {
+    /// 严格键值匹配：
+    /// - 修复原先 `target == "1"` 时把枚举值 `"2"`（例如部分开关中 2 代表关闭/隐藏）误判为已开启的问题；
+    /// - 同时支持 `"1"/"true"` 与 `"0"/"false"` 等价布尔语义及任意精确值匹配。
+    nonisolated static func valueMatches(_ cur: String?, target: String) -> Bool {
         guard let cur else { return false }
-        if target == "1" {
-            return cur != "0" && !cur.isEmpty && cur.lowercased() != "false"
-        }
-        return cur == target
+        let trimmed = cur.trimmingCharacters(in: .whitespacesAndNewlines)
+        if trimmed == target { return true }
+        if target == "1" { return trimmed.caseInsensitiveCompare("true") == .orderedSame }
+        if target == "0" { return trimmed.caseInsensitiveCompare("false") == .orderedSame }
+        return false
     }
 
     /// 功能里的键全部到位才算开启。
     func isExperimentEnabled(_ exp: LabExperiment) -> Bool {
-        !exp.keys.isEmpty && exp.keys.allSatisfy { valueMatches(keyValues[$0.key], target: $0.value) }
+        !exp.keys.isEmpty && exp.keys.allSatisfy { Self.valueMatches(keyValues[$0.key], target: $0.value) }
     }
 
     func setExperiment(_ exp: LabExperiment, enabled: Bool) {
@@ -653,12 +853,20 @@ final class WCLabStore: ObservableObject {
         guard !isBusy else { return }
         // 先把开关状态就地更新，避免写完回读时开关回弹造成闪烁。
         for kv in exp.keys {
+            let snapshot = loadOriginalSnapshot(dir: dirs[0], key: kv.key)
             if enabled {
                 keyValues[kv.key] = kv.value
-            } else if let snapshot = loadOriginalSnapshot(dir: dirs[0], key: kv.key) {
-                keyValues[kv.key] = snapshot.existed ? snapshot.originalValue : nil
+            } else if let snapshot {
+                if !snapshot.existed {
+                    keyValues[kv.key] = nil
+                } else if !Self.valueMatches(snapshot.originalValue, target: kv.value) {
+                    keyValues[kv.key] = snapshot.originalValue
+                } else {
+                    keyValues[kv.key] = kv.effectiveOffValue
+                }
             } else {
-                keyValues[kv.key] = "0"
+                let isLab = allEntries.first(where: { $0.key == kv.key })?.isLabManaged ?? true
+                keyValues[kv.key] = isLab ? nil : kv.effectiveOffValue
             }
         }
 
@@ -689,14 +897,22 @@ final class WCLabStore: ObservableObject {
         }
     }
 
-    /// 开启时记下原始状态再写目标值；关闭时按记下的原始状态还原。
+    /// 开启时记下原始状态再写目标值；关闭时按原始状态精准还原，并对原生开启或反向开关（target == "0"）回写正确的 effectiveOffValue。
     private nonisolated func writeExperimentKey(_ kv: ExptKeyValue, enabled: Bool, dir: String) async -> WCLabWriteResult {
+        let snapshot = loadOriginalSnapshot(dir: dir, key: kv.key)
         if enabled {
+            if let snapshot, snapshot.existed, Self.valueMatches(snapshot.originalValue, target: kv.value) {
+                return await restoreFromSnapshot(dir: dir, key: kv.key)
+            }
             self.saveOriginalSnapshotIfNeeded(dir: dir, key: kv.key)
             return WCLabExptEngine.writeKey(kv.key, value: kv.value, inDirectory: dir)
         }
-        if loadOriginalSnapshot(dir: dir, key: kv.key) != nil {
-            return await restoreFromSnapshot(dir: dir, key: kv.key)
+        if let snapshot {
+            if !snapshot.existed || !Self.valueMatches(snapshot.originalValue, target: kv.value) {
+                return await restoreFromSnapshot(dir: dir, key: kv.key)
+            }
+            // 原生在微信缓存中本来就处于开启状态（例如整包写入前保存的快照）：保留原快照，显式写入关闭值。
+            return WCLabExptEngine.writeKey(kv.key, value: kv.effectiveOffValue, inDirectory: dir)
         }
         let isLab = await MainActor.run {
             self.allEntries.first(where: { $0.key == kv.key })?.isLabManaged ?? true
@@ -704,7 +920,8 @@ final class WCLabStore: ObservableObject {
         if isLab {
             return WCLabExptEngine.restoreKey(kv.key, exptId: nil, itemBytes: nil, inDirectory: dir)
         }
-        return WCLabExptEngine.writeKey(kv.key, value: "0", inDirectory: dir)
+        self.saveOriginalSnapshotIfNeeded(dir: dir, key: kv.key)
+        return WCLabExptEngine.writeKey(kv.key, value: kv.effectiveOffValue, inDirectory: dir)
     }
 
     /// 有快照就按快照还原，没有就把键删掉；成功后清掉快照。
@@ -826,9 +1043,69 @@ final class WCLabStore: ObservableObject {
 
     func updateRemoteURL(_ url: String) {
         let trimmed = url.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !trimmed.isEmpty else { return }
+        if trimmed.isEmpty {
+            remoteURL = Self.defaultRemoteURL
+            defaults.removeObject(forKey: kRemoteURL)
+            return
+        }
         remoteURL = trimmed
         defaults.set(trimmed, forKey: kRemoteURL)
+    }
+
+    /// 恢复为内置 466 项清单并套用默认风险项过滤。
+    func resetToBundledCatalog() {
+        catalog = CuratedCatalog.bundled
+        defaults.removeObject(forKey: kCatalog)
+        seedDefaultBatchExclusionsIfNeeded()
+        if let ts = catalog.timestamp {
+            let df = DateFormatter()
+            df.dateFormat = "yyyy-MM-dd HH:mm"
+            remoteTimestamp = df.string(from: Date(timeIntervalSince1970: ts))
+            defaults.set(remoteTimestamp, forKey: kRemoteTimestamp)
+        }
+        appendLog(String(localized: "Restored built-in catalog (\(experiments.count) features)"))
+    }
+
+    /// 批量过滤快捷策略：默认安全（仅跳过「建议保持原状」）、严格安全（跳过待验证+保持原状）、仅精选推荐、全部允许。
+    func applyBatchFilterPreset(_ preset: BatchFilterPreset) {
+        switch preset {
+        case .excludeCaution:
+            disabledFeatureIDs = Set(experiments.filter { $0.tier == .caution }.map(\.id))
+        case .excludeUnverifiedAndCaution:
+            disabledFeatureIDs = Set(experiments.filter { $0.tier == .caution || $0.tier == .unverified }.map(\.id))
+        case .onlyRecommended:
+            disabledFeatureIDs = Set(experiments.filter { $0.tier != .recommended }.map(\.id))
+        case .allowAll:
+            disabledFeatureIDs.removeAll()
+        }
+        let cautionIDs = Set(experiments.filter(\.defaultExcludedFromBatch).map(\.id))
+        defaults.set(Array(cautionIDs), forKey: kSeededCautionIDs)
+        defaults.set(Array(disabledFeatureIDs), forKey: kDisabledKeys)
+    }
+
+    enum BatchFilterPreset {
+        case excludeCaution
+        case excludeUnverifiedAndCaution
+        case onlyRecommended
+        case allowAll
+    }
+
+    /// 一键将当前清单中的「精选推荐」项（44 项）打包进待写入队列，避免整包误写实验诊断开关。
+    func stageRecommendedExperiments() {
+        let recommended = experiments.filter { $0.tier == .recommended }
+        guard !recommended.isEmpty else { return }
+        var entries: [String: String] = [:]
+        for exp in recommended {
+            for kv in exp.keys { entries[kv.key] = kv.value }
+        }
+        stagedPack = StagedConfigPack(
+            sourceName: String(localized: "Recommended Selection"),
+            entries: entries,
+            featureCount: recommended.count,
+            timestampText: remoteTimestamp,
+            isRemote: true
+        )
+        appendLog(String(localized: "Staged \(recommended.count) recommended features (\(entries.count) keys)"))
     }
 
     func toggleDisabledFeature(_ id: String) {
@@ -850,8 +1127,7 @@ final class WCLabStore: ObservableObject {
         return pack.entries.filter { !excluded.contains($0.key) }
     }
 
-    /// 拉远程功能清单。启动时静默同步只更新清单；手动同步时再把清单里的键放进待写入。
-    /// 远程只写清单里列出的键。
+    /// 拉远程功能清单。启动时静默同步只更新清单；手动同步时再把清单里的键放进待写入（自动应用「建议保持原状」默认排除）。
     func syncCatalog(stageForWrite: Bool = false) {
         guard let url = URL(string: remoteURL) else {
             if stageForWrite { message = String(localized: "The remote URL is invalid.") }
@@ -875,18 +1151,26 @@ final class WCLabStore: ObservableObject {
                 }
                 return
             }
+            // 启动静默同步时，若默认源返回的条目反而少于内置清单且时间戳不更新，不降级覆盖内置 466 项清单。
+            if !stageForWrite,
+               remoteURL == Self.defaultRemoteURL,
+               fetched.features.count < CuratedCatalog.bundled.features.count,
+               (fetched.timestamp ?? 0) <= (CuratedCatalog.bundled.timestamp ?? 0) {
+                return
+            }
             catalog = fetched
             if let encoded = try? JSONEncoder().encode(fetched) {
                 defaults.set(encoded, forKey: kCatalog)
             }
             disabledFeatureIDs.formIntersection(experiments.map(\.id))
+            seedDefaultBatchExclusionsIfNeeded()
             defaults.set(Array(disabledFeatureIDs), forKey: kDisabledKeys)
-            if let ts = fetched.timestamp {
-                let df = DateFormatter()
-                df.dateFormat = "yyyy-MM-dd HH:mm"
-                remoteTimestamp = df.string(from: Date(timeIntervalSince1970: ts))
-                defaults.set(remoteTimestamp, forKey: kRemoteTimestamp)
-            }
+            let df = DateFormatter()
+            df.dateFormat = "yyyy-MM-dd HH:mm"
+            let tsDate = fetched.timestamp.map { Date(timeIntervalSince1970: $0) } ?? Date()
+            remoteTimestamp = df.string(from: tsDate)
+            defaults.set(remoteTimestamp, forKey: kRemoteTimestamp)
+
             let keyCount = Set(experiments.flatMap { $0.keys.map(\.key) }).count
             appendLog(String(localized: "Remote sync done (\(sourceFile)): \(experiments.count) features, \(keyCount) keys"))
             guard stageForWrite else { return }
@@ -902,7 +1186,11 @@ final class WCLabStore: ObservableObject {
                 timestampText: remoteTimestamp,
                 isRemote: true
             )
-            message = String(localized: "Synced \(experiments.count) features with \(entries.count) keys. Confirm to write them to WeChat.")
+            let activeWriteCount = filteredEntries(of: stagedPack!).count
+            let skippedCount = entries.count - activeWriteCount
+            message = skippedCount > 0
+                ? String(localized: "Synced \(experiments.count) features (\(activeWriteCount) keys ready, \(skippedCount) caution keys skipped by default). Confirm to write them to WeChat.")
+                : String(localized: "Synced \(experiments.count) features with \(entries.count) keys. Confirm to write them to WeChat.")
         }
     }
 
@@ -979,8 +1267,8 @@ final class WCLabStore: ObservableObject {
             var added = 0
             var updated = 0
             let outcome = await self.writeEach(dirs, relock: shouldLock) { dir in
-                if pack.isRemote {
-                    // 记下原始状态，之后在功能页单独关掉时能还原。
+                if !replace {
+                    // 合并模式（含远程与本地导入包）均记下首次修改前快照，便于一键撤销。
                     for key in filtered.keys { self.saveOriginalSnapshotIfNeeded(dir: dir, key: key) }
                 }
                 let result = WCLabExptEngine.applyBatch(filtered, replaceAll: replace, inDirectory: dir)
@@ -1225,6 +1513,300 @@ final class WCLabStore: ObservableObject {
 
     func clearLog() {
         activityLogs.removeAll()
+    }
+
+    // MARK: - 全模块一键恢复原始配置（支持有快照精准回滚 + 无快照官方彻底重置）
+
+    private var activeAppBundleID: String {
+        let current = selectedContainerPath ?? containerPath
+        let bid = wechatApps.first { $0.containerPath == current }?.bundleID
+        return (bid?.isEmpty == false) ? bid! : "com.tencent.xin"
+    }
+
+    /// 扫描当前容器与账号目录下 5 大模块的修改状态、快照数量与容器内 .bak 备份情况。
+    func inspectRestoreState() async -> RestoreInspectionReport {
+        #if targetEnvironment(simulator)
+        if ProcessInfo.processInfo.arguments.contains("--preview-demo") {
+            return RestoreInspectionReport(
+                accountCount: accounts.count,
+                snapshotKeyCount: snapshotKeys.count,
+                syntheticKeyCount: allEntries.filter(\.isLabManaged).count,
+                cacheLocked: cacheLocked,
+                hasCleanBaseline: false,
+                hasCacheFiles: !allEntries.isEmpty,
+                dynaCfgHasSnapshot: topMenuModified,
+                dynaCfgHasCustomTopMenu: false,
+                dynaCfgLocked: false,
+                eggHasBackup: false,
+                eggCustomImageCount: 0,
+                eggLocked: false,
+                launchRestorable: true,
+                soundRestorableCount: 1
+            )
+        }
+        #endif
+
+        let dirs = targetDirectories
+        let activeContainer = selectedContainerPath ?? containerPath ?? ""
+        let appID = activeAppBundleID
+
+        return await Task.detached(priority: .userInitiated) {
+            var report = RestoreInspectionReport()
+            report.accountCount = dirs.count
+
+            var totalSnapshots = Set<String>()
+            var totalSynthetics = 0
+            var anyLocked = false
+            var allHaveBaseline = !dirs.isEmpty
+            var anyCacheFiles = false
+
+            var anyDynaSnap = false
+            var anyCustomMenu = false
+            var anyDynaLocked = false
+
+            for dir in dirs {
+                for k in self.snapshotKeyNames(for: dir) { totalSnapshots.insert("\(dir)|\(k)") }
+                if WCCacheFilesLocked(dir) { anyLocked = true }
+                if !self.hasCleanBaseline(for: dir) { allHaveBaseline = false }
+
+                let snap = WCLabExptEngine.readAll(inDirectory: dir)
+                if snap.ok && !snap.entries.isEmpty {
+                    anyCacheFiles = true
+                    totalSynthetics += snap.entries.filter(\.isLabManaged).count
+                }
+
+                if UserDefaults.standard.dictionary(forKey: self.topMenuOriginalKey(dir)) != nil
+                    || UserDefaults.standard.dictionary(forKey: self.dynaCustomOriginalKey(dir)) != nil {
+                    anyDynaSnap = true
+                }
+                if let cfg = WCLabDynaCfg.load(forExptDirectory: dir) {
+                    if cfg.locked { anyDynaLocked = true }
+                    let merged = cfg.xmlItems.merging(cfg.splitItems) { $1 }
+                    if merged.keys.contains(where: { $0.hasPrefix("TopRightMenu") }) {
+                        anyCustomMenu = true
+                    }
+                }
+            }
+
+            report.snapshotKeyCount = totalSnapshots.count
+            report.syntheticKeyCount = totalSynthetics
+            report.cacheLocked = anyLocked
+            report.hasCleanBaseline = allHaveBaseline
+            report.hasCacheFiles = anyCacheFiles
+            report.dynaCfgHasSnapshot = anyDynaSnap
+            report.dynaCfgHasCustomTopMenu = anyCustomMenu
+            report.dynaCfgLocked = anyDynaLocked
+
+            if !activeContainer.isEmpty {
+                let eggProbe = await WCEggStore().probeRestoreState(container: activeContainer)
+                report.eggHasBackup = eggProbe.hasBackup
+                report.eggCustomImageCount = eggProbe.customImageCount
+                report.eggLocked = eggProbe.isLocked
+
+                if let launchState = try? await WCLaunchStore().state(container: activeContainer, app: appID) {
+                    report.launchRestorable = launchState.canRestore
+                }
+                report.soundRestorableCount = await WCSoundStore().restorableCount(container: activeContainer, app: appID)
+            }
+            return report
+        }.value
+    }
+
+    /// 执行全模块一键恢复原始配置。
+    func performOneClickRestore(
+        mode: OriginalRestoreMode,
+        modules: Set<RestoreModule>,
+        onFinished: (() -> Void)? = nil
+    ) {
+        guard !modules.isEmpty, !isBusy else { return }
+        let dirs = targetDirectories
+        let activeContainer = selectedContainerPath ?? containerPath ?? ""
+        let appID = activeAppBundleID
+
+        runTask(showsActivity: true, then: onFinished) {
+            var summaries: [String] = []
+            var errors: [String] = []
+
+            // 1. 灰度实验缓存 (mmexpt)
+            if modules.contains(.experiments), !dirs.isEmpty {
+                var okDirs = 0
+                for dir in dirs {
+                    _ = WCSetCacheFilesLocked(dir, false)
+                    if mode == .officialReset {
+                        let res = WCLabExptEngine.resetCacheForOfficialSync(inDirectory: dir)
+                        if res.ok {
+                            for key in self.snapshotKeyNames(for: dir) {
+                                self.clearOriginalSnapshot(dir: dir, key: key)
+                            }
+                            try? FileManager.default.removeItem(at: self.baselineFolder(for: dir))
+                            okDirs += 1
+                        } else {
+                            errors.append(res.log)
+                        }
+                    } else {
+                        let keys = self.snapshotKeyNames(for: dir)
+                        if keys.isEmpty, self.hasCleanBaseline(for: dir) {
+                            let folder = self.baselineFolder(for: dir)
+                            if let kData = try? Data(contentsOf: folder.appendingPathComponent("exptappkey.cache")),
+                               let iData = try? Data(contentsOf: folder.appendingPathComponent("exptappitem.cache")) {
+                                _ = WCLabExptEngine.createManualBackup(forDirectory: dir, log: nil)
+                                let ok1 = WCExptStore.write(iData, toPath: (dir as NSString).appendingPathComponent("exptappitem.cache"), diagnostic: nil)
+                                let ok2 = WCExptStore.write(kData, toPath: (dir as NSString).appendingPathComponent("exptappkey.cache"), diagnostic: nil)
+                                if ok1 && ok2 { okDirs += 1 }
+                                else { errors.append(String(localized: "Baseline restore failed")) }
+                                continue
+                            }
+                        }
+                        var restoreItems: [String: [String: Any]] = [:]
+                        var removeKeys = Set<String>()
+                        for key in keys {
+                            if let snap = self.loadOriginalSnapshot(dir: dir, key: key) {
+                                if snap.existed,
+                                   let eid = snap.exptId, !eid.isEmpty,
+                                   let b64 = snap.itemBytesBase64,
+                                   let bytes = Data(base64Encoded: b64) {
+                                    restoreItems[key] = ["exptId": eid, "itemBytes": bytes]
+                                } else {
+                                    removeKeys.insert(key)
+                                }
+                            }
+                        }
+                        let res = WCLabExptEngine.restoreBatch(
+                            withItems: restoreItems,
+                            removeKeys: removeKeys,
+                            purgeSynthetic: true,
+                            inDirectory: dir
+                        )
+                        if res.ok {
+                            for key in keys { self.clearOriginalSnapshot(dir: dir, key: key) }
+                            okDirs += 1
+                        } else {
+                            errors.append(res.log)
+                        }
+                    }
+                }
+                if okDirs > 0 {
+                    summaries.append(mode == .officialReset
+                        ? String(localized: "Experiments cleared & unlocked (\(okDirs) accounts, WeChat will re-sync online)")
+                        : String(localized: "Experiments reverted & unlocked (\(okDirs) accounts)"))
+                }
+            }
+
+            // 2. 动态配置与 + 号菜单 (dynacfg.xml / DynaCfg_split.archive)
+            if modules.contains(.dynaCfg), !dirs.isEmpty {
+                var okDirs = 0
+                for dir in dirs {
+                    WCLabDynaCfg.setLocked(false, forExptDirectory: dir)
+                    guard let cfg = WCLabDynaCfg.load(forExptDirectory: dir) else { okDirs += 1; continue }
+
+                    var xmlPatch: [String: Any] = [:]
+                    var splitPatch: [String: Any] = [:]
+                    var removeXmlIfEmpty = false
+
+                    let topKey = self.topMenuOriginalKey(dir)
+                    if let topOrig = UserDefaults.standard.dictionary(forKey: topKey) {
+                        for k in cfg.xmlItems.keys where k.hasPrefix("TopRightMenu") { xmlPatch[k] = NSNull() }
+                        for k in cfg.splitItems.keys where k.hasPrefix("TopRightMenu") { splitPatch[k] = NSNull() }
+                        for (k, v) in (topOrig["xml"] as? [String: String] ?? [:]) { xmlPatch[k] = v }
+                        for (k, v) in (topOrig["split"] as? [String: String] ?? [:]) { splitPatch[k] = v }
+                    } else if mode == .officialReset {
+                        for k in cfg.xmlItems.keys where k.hasPrefix("TopRightMenu") { xmlPatch[k] = NSNull() }
+                        for k in cfg.splitItems.keys where k.hasPrefix("TopRightMenu") { splitPatch[k] = NSNull() }
+                    }
+
+                    let customKey = self.dynaCustomOriginalKey(dir)
+                    if let customOrig = UserDefaults.standard.dictionary(forKey: customKey) {
+                        if (customOrig["xmlExisted"] as? Bool) == false { removeXmlIfEmpty = true }
+                        for (k, v) in (customOrig["xml"] as? [String: String] ?? [:]) {
+                            xmlPatch[k] = (v == Self.absentSentinel) ? NSNull() : v
+                        }
+                        for (k, v) in (customOrig["split"] as? [String: String] ?? [:]) {
+                            splitPatch[k] = (v == Self.absentSentinel) ? NSNull() : v
+                        }
+                    }
+
+                    var err: NSString?
+                    var wroteOK = true
+                    if !xmlPatch.isEmpty || !splitPatch.isEmpty {
+                        wroteOK = WCLabDynaCfg.writeXmlItems(xmlPatch, splitItems: splitPatch, forExptDirectory: dir, lock: false, error: &err)
+                    }
+                    if wroteOK && (removeXmlIfEmpty || mode == .officialReset),
+                       let after = WCLabDynaCfg.load(forExptDirectory: dir),
+                       after.xmlExists && after.xmlItems.isEmpty && !after.splitExists {
+                        _ = WCLabDynaCfg.removeXml(forExptDirectory: dir, error: nil)
+                    }
+                    if wroteOK {
+                        UserDefaults.standard.removeObject(forKey: topKey)
+                        UserDefaults.standard.removeObject(forKey: customKey)
+                        okDirs += 1
+                    } else if let e = err as String? {
+                        errors.append(e)
+                    }
+                }
+                if okDirs > 0 {
+                    summaries.append(String(localized: "Dynamic config & + menu restored"))
+                }
+            }
+
+            // 3. 聊天彩蛋 (EmojiEggConfig/egg.xml)
+            if modules.contains(.easterEggs), !activeContainer.isEmpty {
+                do {
+                    let changed = try await WCEggStore().restoreOrClean(
+                        container: activeContainer,
+                        allowHeuristicClean: true
+                    )
+                    if changed {
+                        summaries.append(String(localized: "Chat Easter eggs restored"))
+                    }
+                } catch {
+                    errors.append(error.localizedDescription)
+                }
+            }
+
+            // 4. 启动图 (SplashBoard/Snapshots/*.bak)
+            if modules.contains(.launchImage), !activeContainer.isEmpty {
+                do {
+                    let count = try await WCLaunchStore().restore(container: activeContainer, app: appID)
+                    if count > 0 {
+                        summaries.append(String(localized: "Restored \(count) launch snapshots"))
+                    }
+                } catch {
+                    // 未修改过时无 .bak，不视为失败；仅在确实存在可还原项却报错时提示
+                }
+            }
+
+            // 5. 通知与提示音 (Library/Sounds/*.bak)
+            if modules.contains(.notificationSounds), !activeContainer.isEmpty {
+                do {
+                    let count = try await WCSoundStore().restoreAll(container: activeContainer, app: appID)
+                    if count > 0 {
+                        summaries.append(String(localized: "Restored \(count) sound files"))
+                    }
+                } catch {
+                    errors.append(error.localizedDescription)
+                }
+            }
+
+            if let dir = dirs.first {
+                await self.reloadActiveSnapshotAsync(dir: dir, refreshBackupList: true)
+            }
+            await MainActor.run {
+                self.refreshCacheLockState()
+                self.appliedSource = "official"
+                self.defaults.set("official", forKey: self.kAppliedSource)
+                let summaryText = summaries.isEmpty
+                    ? String(localized: "No modified items required changes.")
+                    : summaries.joined(separator: "\n• ")
+                self.appendLog(String(localized: "One-click restore done: \(summaries.joined(separator: "; "))"))
+                if errors.isEmpty {
+                    self.message = summaries.isEmpty
+                        ? summaryText
+                        : String(localized: "Original configuration restored:\n• \(summaryText)\n\nRestart WeChat to apply.")
+                } else {
+                    self.message = String(localized: "Completed with warnings:\n\(errors.joined(separator: "\n"))")
+                }
+            }
+        }
     }
 
     // MARK: - 通用工具

@@ -1,20 +1,148 @@
 // SPDX-License-Identifier: GPL-3.0-only
 // Copyright (C) 2026 huamidev
 import Foundation
+import SwiftUI
+
+/// 分类所属的大组：用于实验中心分区展示，避免 28 个分类平铺成一长串。
+enum CategorySectionGroup: Int, CaseIterable, Identifiable {
+    case curated = 0
+    case wechat81 = 1
+    case advanced = 2
+
+    var id: Int { rawValue }
+
+    var title: String {
+        switch self {
+        case .curated: return String(localized: "Featured Curated")
+        case .wechat81: return String(localized: "WeChat 8.0.81 Modules")
+        case .advanced: return String(localized: "Unverified & Diagnostics")
+        }
+    }
+
+    var subtitle: String {
+        switch self {
+        case .curated: return String(localized: "Verified high-frequency interface and experience enhancements.")
+        case .wechat81: return String(localized: "Functional gray-release switches extracted from WeChat 8.0.81.")
+        case .advanced: return String(localized: "Static boolean reads, telemetry and compatibility flags. Keep defaults unless testing.")
+        }
+    }
+}
 
 /// 精选实验的分类，由功能清单下发。
 struct LabCategory: Codable, Hashable, Identifiable {
+    static let curatedIDs: Set<String> = ["visual", "chat", "moments", "utility", "experimental"]
+
     let id: String
     let title: String
     let symbol: String
     var i18n: [String: CatalogText]? = nil
 
     var localizedTitle: String { CatalogText.pick(i18n)?.title ?? title }
+
+    var sectionGroup: CategorySectionGroup {
+        if Self.curatedIDs.contains(id) { return .curated }
+        if id.hasPrefix("wx81_new_") { return .advanced }
+        return .wechat81
+    }
+
+    /// 分类图标语义色：在浅色/深色模式下保持高辨识度。
+    var accentColor: Color {
+        switch id {
+        case "visual", "wx81_ai": return Color(red: 0.03, green: 0.76, blue: 0.38)
+        case "chat", "wx81_messages", "wx81_new_everyday": return .blue
+        case "moments", "wx81_mom": return .pink
+        case "utility", "wx81_home": return .teal
+        case "experimental": return .purple
+        case "wx81_groups", "wx81_status": return .indigo
+        case "wx81_alarm": return .orange
+        case "wx81_search": return .cyan
+        case "wx81_call", "wx81_new_live": return .green
+        case "wx81_talk", "wx81_dictate": return .mint
+        case "wx81_camera", "wx81_new_scan": return .blue
+        case "wx81_album": return .pink
+        case "wx81_emoji": return .yellow
+        case "wx81_fav": return .orange
+        case "wx81_video", "wx81_new_finder": return .red
+        case "wx81_backup": return .brown
+        case "wx81_new_commerce": return .orange
+        case "wx81_new_tech": return .gray
+        default: return .accentColor
+        }
+    }
 }
 
 struct ExptKeyValue: Codable, Hashable {
     let key: String
     let value: String
+    /// 反向开关（如目标值为 "0"）在无快照关闭时应回写的值；缺省自动按目标值推导。
+    var offValue: String? = nil
+
+    var effectiveOffValue: String {
+        if let offValue, !offValue.isEmpty { return offValue }
+        return value == "0" ? "1" : "0"
+    }
+}
+
+/// 实验成熟度与风险等级。
+enum ExperimentTier: String, CaseIterable, Identifiable {
+    case recommended
+    case standard
+    case unverified
+    case caution
+
+    var id: String { rawValue }
+
+    var badgeTitle: String {
+        switch self {
+        case .recommended: return String(localized: "Recommended")
+        case .standard: return String(localized: "On Demand")
+        case .unverified: return String(localized: "Unverified")
+        case .caution: return String(localized: "Keep Default")
+        }
+    }
+
+    var badgeColor: Color {
+        switch self {
+        case .recommended: return Color(red: 0.03, green: 0.76, blue: 0.38)
+        case .standard: return .blue
+        case .unverified: return .orange
+        case .caution: return .red
+        }
+    }
+}
+
+/// 实验列表筛选维度。
+enum ExperimentFilterScope: String, CaseIterable, Identifiable {
+    case all
+    case enabled
+    case recommended
+    case new8081
+    case reverse
+    case caution
+
+    var id: String { rawValue }
+
+    var title: String {
+        switch self {
+        case .all: return String(localized: "All")
+        case .enabled: return String(localized: "Active")
+        case .recommended: return String(localized: "Recommended")
+        case .new8081: return String(localized: "8.0.81 New")
+        case .reverse: return String(localized: "Reverse")
+        case .caution: return String(localized: "Unverified")
+        }
+    }
+
+    var symbol: String {
+        switch self {
+        case .all: return "square.grid.2x2"
+        case .enabled: return "checkmark.circle.fill"
+        case .recommended: return "star.fill"
+        case .new8081: return "sparkles"
+        case .reverse: return "arrow.left.arrow.right"
+        case .caution: return "exclamationmark.triangle"
+        }
+    }
 }
 
 /// 一个功能可能要同时改好几个键，开关时按整组写入和还原。
@@ -25,9 +153,64 @@ struct LabExperiment: Codable, Hashable, Identifiable {
     let category: String?
     let keys: [ExptKeyValue]
     var i18n: [String: CatalogText]? = nil
+    var tierOverride: String? = nil
+
+    enum CodingKeys: String, CodingKey {
+        case id, title, desc, category, keys, i18n
+        case tierOverride = "tier"
+    }
 
     var localizedTitle: String { CatalogText.pick(i18n)?.title ?? title }
     var localizedDesc: String? { CatalogText.pick(i18n)?.desc ?? desc }
+
+    /// 结合清单分类与描述关键词自动分级，兼容任意外部远程清单。
+    var tier: ExperimentTier {
+        if let tierOverride, let parsed = ExperimentTier(rawValue: tierOverride) {
+            return parsed
+        }
+        let rawDesc = desc ?? ""
+        if rawDesc.contains("建议保持原状") {
+            return .caution
+        }
+        if rawDesc.contains("待验证") {
+            return .unverified
+        }
+        if rawDesc.contains("可优先试用") || (category.map { LabCategory.curatedIDs.contains($0) } ?? false) {
+            return .recommended
+        }
+        return .standard
+    }
+
+    var isNewIn8081: Bool {
+        (desc ?? "").contains("8.0.81")
+    }
+
+    var isReverseSwitch: Bool {
+        keys.contains { $0.value == "0" } || (desc ?? "").contains("反向")
+    }
+
+    /// 非 clicfg_ 前缀键（如 VOIPCallType、VoiceNoiseSuppression 等），部分路径可能读取 dynacfg。
+    var hasDynamicConfigStyleKey: Bool {
+        keys.contains { !$0.key.hasPrefix("clicfg_") }
+    }
+
+    /// 批量整包写入时默认跳过「建议保持原状」项，避免误开埋点或禁用 WebGPU 等降级开关。
+    var defaultExcludedFromBatch: Bool {
+        tier == .caution
+    }
+
+    /// 去掉已被徽章表达的重复前缀/尾注，使卡片说明更干净易读。
+    var displayDesc: String? {
+        guard var text = localizedDesc?.trimmingCharacters(in: .whitespacesAndNewlines), !text.isEmpty else {
+            return nil
+        }
+        text = text.replacingOccurrences(of: "〔8.0.81 新见〕", with: "")
+        if text.hasPrefix("可优先试用 · ") {
+            text = String(text.dropFirst("可优先试用 · ".count))
+        }
+        text = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        return text.isEmpty ? localizedDesc : text
+    }
 }
 
 /// 清单里一种语言的文案，按语言代码（en、zh-Hant、vi）放在 i18n 里。
@@ -52,7 +235,7 @@ enum AppLanguage {
     static var listSeparator: String { code.hasPrefix("zh") ? "、" : ", " }
 }
 
-/// WCLabFeatures.json：分类 + 功能。App 里打包一份作为默认，启动时用远程的覆盖。
+/// WCLabFeatures.json：分类 + 功能。App 里打包一份作为默认，也可同步远程源。
 struct FeatureCatalog: Codable {
     let timestamp: Double?
     let categories: [LabCategory]?
@@ -70,6 +253,34 @@ struct RemoteDescItem: Codable, Hashable {
 struct RemoteDescPayload: Codable {
     let timestamp: Double?
     let items: [RemoteDescItem]
+}
+
+enum RemoteCatalogPreset: CaseIterable, Identifiable {
+    case extended8081
+    case officialCurated
+
+    var id: String { url }
+
+    var title: String {
+        switch self {
+        case .extended8081: return String(localized: "Extended 8.0.81 Catalog (466 items)")
+        case .officialCurated: return String(localized: "Official Curated Catalog (33 items)")
+        }
+    }
+
+    var subtitle: String {
+        switch self {
+        case .extended8081: return "allenjhon.github.io/wclab-config"
+        case .officialCurated: return "huami1314/WCABTestConfig"
+        }
+    }
+
+    var url: String {
+        switch self {
+        case .extended8081: return "https://allenjhon.github.io/wclab-config/WCLabFeatures.json"
+        case .officialCurated: return "https://github.com/huami1314/WCABTestConfig/releases/download/wclab/WCLabFeatures.json"
+        }
+    }
 }
 
 enum ConfigApplyMode: Int, CaseIterable, Identifiable {
@@ -156,6 +367,184 @@ struct HotUpdateInfo {
     let hasExtractedDir: Bool
 }
 
+// MARK: - 一键恢复原始配置模型
+
+enum OriginalRestoreMode: Int, CaseIterable, Identifiable {
+    /// 精准回滚：按本地快照恢复被修改键值、剥离合成项并解锁，保留微信其余未改动缓存。
+    case revertRecorded = 0
+    /// 官方彻底重置：专门应对「安装前已被改过 / 重装丢快照」，备份后清空实验缓存让微信冷启动联网重新拉取官方表。
+    case officialReset = 1
+
+    var id: Int { rawValue }
+
+    var title: String {
+        switch self {
+        case .revertRecorded: return String(localized: "Revert Recorded Changes")
+        case .officialReset: return String(localized: "Full Official Reset")
+        }
+    }
+
+    var subtitle: String {
+        switch self {
+        case .revertRecorded:
+            return String(localized: "Rolls back switches recorded by WCLab, removes synthetic entries and unlocks caches while keeping other WeChat data intact.")
+        case .officialReset:
+            return String(localized: "Best when WeChat was already modified before installing WCLab: backs up first, unlocks and clears mmexpt cache so WeChat re-pulls official server config on next launch.")
+        }
+    }
+}
+
+enum RestoreModule: String, CaseIterable, Identifiable {
+    case experiments
+    case dynaCfg
+    case easterEggs
+    case launchImage
+    case notificationSounds
+
+    var id: String { rawValue }
+
+    var title: String {
+        switch self {
+        case .experiments: return String(localized: "Gray-Release Experiments (mmexpt)")
+        case .dynaCfg: return String(localized: "Dynamic Config & + Menu")
+        case .easterEggs: return String(localized: "Chat Easter Eggs")
+        case .launchImage: return String(localized: "Launch Image")
+        case .notificationSounds: return String(localized: "Notification Sounds")
+        }
+    }
+
+    var symbol: String {
+        switch self {
+        case .experiments: return "testtube.2"
+        case .dynaCfg: return "plus.circle.fill"
+        case .easterEggs: return "sparkles"
+        case .launchImage: return "photo.fill"
+        case .notificationSounds: return "bell.badge.fill"
+        }
+    }
+
+    var accentColor: Color {
+        switch self {
+        case .experiments: return Color(red: 0.03, green: 0.76, blue: 0.38)
+        case .dynaCfg: return .teal
+        case .easterEggs: return .purple
+        case .launchImage: return .blue
+        case .notificationSounds: return .orange
+        }
+    }
+}
+
+struct RestoreInspectionReport: Sendable {
+    var accountCount: Int = 0
+    var snapshotKeyCount: Int = 0
+    var syntheticKeyCount: Int = 0
+    var cacheLocked: Bool = false
+    var hasCleanBaseline: Bool = false
+    var hasCacheFiles: Bool = false
+
+    var dynaCfgHasSnapshot: Bool = false
+    var dynaCfgHasCustomTopMenu: Bool = false
+    var dynaCfgLocked: Bool = false
+
+    var eggHasBackup: Bool = false
+    var eggCustomImageCount: Int = false ? 0 : 0
+    var eggLocked: Bool = false
+
+    var launchRestorable: Bool = false
+    var soundRestorableCount: Int = 0
+
+    /// 检测到容器在此前已被修改（加锁/有合成ID/自定义菜单/自定义彩蛋），但本地没有单键快照（例如重装过 WCLab 或用其它工具改过）。
+    var hasPreExistingUnrecordedChanges: Bool {
+        let dirtySignals = cacheLocked || syntheticKeyCount > 0 || dynaCfgHasCustomTopMenu || dynaCfgLocked || eggCustomImageCount > 0 || eggLocked
+        let hasExptSnapshots = snapshotKeyCount > 0 || hasCleanBaseline
+        return dirtySignals && !hasExptSnapshots
+    }
+
+    func hasDetectedChanges(in module: RestoreModule) -> Bool {
+        switch module {
+        case .experiments:
+            return snapshotKeyCount > 0 || syntheticKeyCount > 0 || cacheLocked
+        case .dynaCfg:
+            return dynaCfgHasSnapshot || dynaCfgHasCustomTopMenu || dynaCfgLocked
+        case .easterEggs:
+            return eggHasBackup || eggCustomImageCount > 0 || eggLocked
+        case .launchImage:
+            return launchRestorable
+        case .notificationSounds:
+            return soundRestorableCount > 0
+        }
+    }
+
+    func isActionable(_ module: RestoreModule, mode: OriginalRestoreMode) -> Bool {
+        switch module {
+        case .experiments:
+            return mode == .officialReset ? (hasCacheFiles || cacheLocked || snapshotKeyCount > 0) : hasDetectedChanges(in: .experiments)
+        case .dynaCfg:
+            return mode == .officialReset ? (accountCount > 0) : hasDetectedChanges(in: .dynaCfg)
+        case .easterEggs:
+            return eggHasBackup || eggCustomImageCount > 0 || eggLocked
+        case .launchImage:
+            return launchRestorable
+        case .notificationSounds:
+            return soundRestorableCount > 0
+        }
+    }
+
+    func defaultSelection(for mode: OriginalRestoreMode) -> Set<RestoreModule> {
+        var selected = Set<RestoreModule>()
+        for mod in RestoreModule.allCases {
+            if mode == .officialReset {
+                if mod == .experiments || mod == .dynaCfg || hasDetectedChanges(in: mod) {
+                    if isActionable(mod, mode: mode) { selected.insert(mod) }
+                }
+            } else if hasDetectedChanges(in: mod) {
+                selected.insert(mod)
+            }
+        }
+        return selected
+    }
+
+    func statusText(for module: RestoreModule, mode: OriginalRestoreMode) -> String {
+        switch module {
+        case .experiments:
+            var parts: [String] = []
+            if snapshotKeyCount > 0 { parts.append(String(localized: "\(snapshotKeyCount) snapshots")) }
+            if syntheticKeyCount > 0 { parts.append(String(localized: "\(syntheticKeyCount) synthetic keys")) }
+            if cacheLocked { parts.append(String(localized: "Locked")) }
+            if parts.isEmpty {
+                return mode == .officialReset && hasCacheFiles
+                    ? String(localized: "Clear cache & let WeChat re-sync from server")
+                    : String(localized: "No recorded changes")
+            }
+            return parts.joined(separator: " · ")
+        case .dynaCfg:
+            var parts: [String] = []
+            if dynaCfgHasSnapshot { parts.append(String(localized: "Snapshot available")) }
+            else if dynaCfgHasCustomTopMenu { parts.append(String(localized: "+ menu customized")) }
+            if dynaCfgLocked { parts.append(String(localized: "Locked")) }
+            if parts.isEmpty {
+                return mode == .officialReset
+                    ? String(localized: "Reset + menu to official 4 items & unlock")
+                    : String(localized: "No recorded changes")
+            }
+            return parts.joined(separator: " · ")
+        case .easterEggs:
+            if eggHasBackup { return String(localized: "Official egg.xml backup ready") }
+            if eggCustomImageCount > 0 { return String(localized: "\(eggCustomImageCount) custom images detected") }
+            if eggLocked { return String(localized: "Locked · unlock egg.xml") }
+            return String(localized: "Unmodified")
+        case .launchImage:
+            return launchRestorable
+                ? String(localized: "In-container .bak found · lossless restore")
+                : String(localized: "No .bak backup found")
+        case .notificationSounds:
+            return soundRestorableCount > 0
+                ? String(localized: "\(soundRestorableCount) original sound .bak found")
+                : String(localized: "No .bak backup found")
+        }
+    }
+}
+
 enum CuratedCatalog {
     static let bundled: FeatureCatalog = {
         guard let url = Bundle.main.url(forResource: "WCLabFeatures", withExtension: "json"),
@@ -167,10 +556,11 @@ enum CuratedCatalog {
     }()
 
     /// 新格式直接解；旧版 desc（{items:[...]} 或数组）一键一项，分类按键名推断。
+    /// 若远程清单缺少分类/条目 i18n 或 offValue，自动从内置清单补齐。
     static func decode(_ data: Data) -> FeatureCatalog? {
         let decoder = JSONDecoder()
         if let catalog = try? decoder.decode(FeatureCatalog.self, from: data), !catalog.features.isEmpty {
-            return catalog
+            return enrichWithBundled(catalog)
         }
         let legacy = (try? decoder.decode(RemoteDescPayload.self, from: data))
             ?? (try? decoder.decode([RemoteDescItem].self, from: data)).map { RemoteDescPayload(timestamp: nil, items: $0) }
@@ -185,7 +575,50 @@ enum CuratedCatalog {
                 keys: [ExptKeyValue(key: item.key, value: item.value ?? "1")]
             )
         }
-        return FeatureCatalog(timestamp: legacy.timestamp, categories: nil, features: features)
+        return enrichWithBundled(FeatureCatalog(timestamp: legacy.timestamp, categories: nil, features: features))
+    }
+
+    static func enrichWithBundled(_ catalog: FeatureCatalog) -> FeatureCatalog {
+        let bundledCats = Dictionary(uniqueKeysWithValues: (bundled.categories ?? []).map { ($0.id, $0) })
+        let bundledFeats = Dictionary(uniqueKeysWithValues: bundled.features.map { ($0.id, $0) })
+
+        let enrichedCats = catalog.categories?.map { cat -> LabCategory in
+            var copy = cat
+            if copy.i18n == nil, let bCat = bundledCats[cat.id] {
+                copy.i18n = bCat.i18n
+            }
+            return copy
+        }
+
+        let enrichedFeats = catalog.features.map { feat -> LabExperiment in
+            var copy = feat
+            if copy.i18n == nil, let bFeat = bundledFeats[feat.id] {
+                copy.i18n = bFeat.i18n
+            }
+            let bKeys = Dictionary(uniqueKeysWithValues: (bundledFeats[feat.id]?.keys ?? []).map { ($0.key, $0) })
+            let updatedKeys = copy.keys.map { kv -> ExptKeyValue in
+                var kCopy = kv
+                if kCopy.offValue == nil, let bkv = bKeys[kv.key] {
+                    kCopy.offValue = bkv.offValue
+                }
+                return kCopy
+            }
+            return LabExperiment(
+                id: copy.id,
+                title: copy.title,
+                desc: copy.desc,
+                category: copy.category,
+                keys: updatedKeys,
+                i18n: copy.i18n,
+                tierOverride: copy.tierOverride
+            )
+        }
+
+        return FeatureCatalog(
+            timestamp: catalog.timestamp,
+            categories: enrichedCats,
+            features: enrichedFeats
+        )
     }
 
     private static func inferCategory(for text: String) -> String {

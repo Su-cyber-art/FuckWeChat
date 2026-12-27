@@ -80,6 +80,42 @@ actor WCSoundStore {
         }
     }
 
+    /// 统计当前容器内存在有效 .bak 且内容已被替换的音频数量（卸载重装 WCLab 后仍可识别）。
+    func restorableCount(container: String, app: String) -> Int {
+        (try? withDirectory(container) { directory in
+            let files = try directory.scan().files
+            var count = 0
+            for entry in files {
+                guard let current = try? directory.read(entry.path),
+                      let saved = try? directory.original(entry.path, app: app) else { continue }
+                if saved.originallyAbsent || (saved.matches(current.data) && current.data != saved.data) {
+                    count += 1
+                }
+            }
+            return count
+        }) ?? 0
+    }
+
+    /// 一次性还原容器内所有带 .bak 原始备份的被修改提示音。
+    func restoreAll(container: String, app: String) throws -> Int {
+        try withDirectory(container) { directory in
+            let files = try directory.scan().files
+            var restored = 0
+            for entry in files {
+                guard let current = try? directory.read(entry.path),
+                      let saved = try? directory.original(entry.path, app: app) else { continue }
+                if saved.originallyAbsent {
+                    try directory.removeAddedSound(entry.path, expected: current)
+                    restored += 1
+                } else if saved.matches(current.data), current.data != saved.data {
+                    try directory.replace(entry.path, expected: current, data: saved.data, mode: saved.mode, protection: saved.protection)
+                    restored += 1
+                }
+            }
+            return restored
+        }
+    }
+
     private func readImport(_ url: URL) throws -> (Data, String) {
         let scoped = url.startAccessingSecurityScopedResource()
         defer { if scoped { url.stopAccessingSecurityScopedResource() } }

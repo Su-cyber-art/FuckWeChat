@@ -211,7 +211,7 @@ struct SandboxTokenView: View {
         .navigationTitle("Sandbox Token")
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { paths = WCActiveSandboxTokenPaths() }
-        .alert("WCLab", isPresented: Binding(
+        .alert("FuckWeChat", isPresented: Binding(
             get: { statusMessage != nil },
             set: { if !$0 { statusMessage = nil } }
         )) {

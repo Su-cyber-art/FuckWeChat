@@ -18,7 +18,7 @@ command -v ldid >/dev/null || { echo "缺少 ldid（巨魔 tipa 要用它伪签�
 
 version="$(sed -n 's/^ *MARKETING_VERSION: "\(.*\)"/\1/p' project.yml)"
 build="$(TZ=Asia/Shanghai date +%m%d%H%M)"
-echo "==> Building WCLab $version ($build)"
+echo "==> Building FuckWeChat $version ($build)"
 
 # 本地装了 xcodegen 就按 project.yml 重新生成，CI 直接用提交的工程。
 if command -v xcodegen >/dev/null; then
@@ -65,7 +65,7 @@ if "Signature=adhoc" not in meta or "TeamIdentifier=not set" not in meta:
     raise SystemExit("应为不带开发者身份的 ad-hoc 签名")
 print("App Group:", ", ".join(groups))
 VERIFY
-ipa="$out/WCLab_$version.ipa"
+ipa="$out/FuckWeChat_$version.ipa"
 (cd "$ipa_dir" && zip -qry "$ipa_dir/pack.ipa" Payload)
 mv -f "$ipa_dir/pack.ipa" "$ipa"
 rm -rf "$ipa_dir"
@@ -96,7 +96,7 @@ if not ent.get("com.apple.security.application-groups"):
 print("巨魔 entitlements: no-sandbox + platform-application + 容器访问, App Group:",
       ", ".join(ent["com.apple.security.application-groups"]))
 VERIFY
-tipa="$out/WCLab_$version.tipa"
+tipa="$out/FuckWeChat_$version.tipa"
 (cd "$tipa_dir" && zip -qry "$tipa_dir/pack.tipa" Payload)
 mv -f "$tipa_dir/pack.tipa" "$tipa"
 rm -rf "$tipa_dir"

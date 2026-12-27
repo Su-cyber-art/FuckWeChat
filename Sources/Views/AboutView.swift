@@ -10,14 +10,24 @@ struct AboutView: View {
     var body: some View {
         List {
             Section {
-                HStack(spacing: 10) {
-                    BrandMark(size: 40)
-                    Text("WCLab")
-                        .font(.headline)
+                HStack(spacing: 14) {
+                    BrandMark(size: 52)
+                    VStack(alignment: .leading, spacing: 4) {
+                        HStack(spacing: 6) {
+                            Text("FuckWeChat")
+                                .font(.title3.weight(.bold))
+                            TagPill(text: "v\(store.appVersion)", color: .accentColor)
+                        }
+                        Text("WeChat 8.0.81 Extended · \(store.experiments.count) Experiments")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                    }
                 }
-                .padding(.vertical, 2)
+                .padding(.vertical, 4)
 
-                GitHubRow(title: "WCLab", url: "https://github.com/huami1314/WCLab")
+                GitHubRow(title: "FuckWeChat", url: "https://github.com/Su-cyber-art/FuckWeChat")
+                GitHubRow(title: "WCLab (Upstream)", url: "https://github.com/huami1314/WCLab")
+                GitHubRow(title: "wclab-config (8.0.81 Catalog)", url: "https://github.com/AllenJhon/wclab-config")
             }
 
             Section {
@@ -113,9 +123,9 @@ struct AboutView: View {
         return VStack(spacing: 5) {
             Text("Version: \(store.appVersion) (\(Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "1"))")
                 .foregroundStyle(.secondary)
-            Text("Developed by huamidev")
+            Text("Based on WCLab by huamidev · Customized by Yuesaki")
                 .foregroundStyle(.secondary.opacity(0.7))
-            Text("© \(String(year)) huamidev. All rights reserved.")
+            Text("© \(String(year)) Yuesaki & huamidev · GNU GPL v3")
                 .foregroundStyle(.secondary.opacity(0.5))
         }
         .font(.caption)
@@ -202,10 +212,13 @@ struct CreditsView: View {
             }
 
             Section("Credits") {
+                credit("hotd0g", author: "lostfnm", url: "https://github.com/lostfnm/hotd0g")
+                credit("blobswap", author: "rooootdev", url: "https://github.com/rooootdev/blobswap")
                 credit("WCDuoGlass", author: "PIE-xu", url: "https://github.com/PIE-xu/WCDuoGlass")
                 credit("worse_query", author: "forcequitOS · Taj C", url: "https://github.com/forcequitOS/worse_query")
                 credit("GestaltX", author: "huami1314", url: "https://github.com/huami1314/GestaltX")
                 credit("WCABTestConfig", author: "huami1314", url: "https://github.com/huami1314/WCABTestConfig")
+                credit("wclab-config", author: "AllenJhon", url: "https://github.com/AllenJhon/wclab-config")
             }
         }
         .navigationTitle("Credits & Licenses")

@@ -507,6 +507,28 @@
         }
       }
     },
+    "%lld Modules": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mô-đun"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共 %lld 个模块"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共 %lld 個模組"
+          }
+        }
+      }
+    },
     "%lld New / %lld Updated": {
       "localizations": {
         "vi": {
@@ -573,6 +595,72 @@
         }
       }
     },
+    "%lld custom images detected": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phát hiện %lld ảnh tùy chỉnh"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检测到 %lld 张自定义彩蛋图"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "偵測到 %lld 張自訂彩蛋圖"
+          }
+        }
+      }
+    },
+    "%lld enabled": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã bật %lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已开启 %lld 项"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已開啟 %lld 項"
+          }
+        }
+      }
+    },
+    "%lld features across %lld modules": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld tính năng trong %2$lld mô-đun"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共 %2$lld 个模块 · %1$lld 项实验开关"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共 %2$lld 個模組 · %1$lld 項實驗開關"
+          }
+        }
+      }
+    },
     "%lld files": {
       "localizations": {
         "en": {
@@ -609,6 +697,116 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld 個檔案"
+          }
+        }
+      }
+    },
+    "%lld items shown": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiện %lld mục"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前显示 %lld 项"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前顯示 %lld 項"
+          }
+        }
+      }
+    },
+    "%lld original sound .bak found": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm thấy %lld bản .bak âm thanh gốc"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检测到 %lld 个原始音频 .bak 备份"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "偵測到 %lld 個原始音訊 .bak 備份"
+          }
+        }
+      }
+    },
+    "%lld snapshots": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld bản ghi nhanh"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已记录 %lld 项快照"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已記錄 %lld 項快照"
+          }
+        }
+      }
+    },
+    "%lld switches": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld công tắc"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个开关"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個開關"
+          }
+        }
+      }
+    },
+    "%lld synthetic keys": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld khóa tổng hợp"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个合成项"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個合成項"
           }
         }
       }
@@ -767,6 +965,28 @@
         }
       }
     },
+    "+ menu customized": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã tùy chỉnh menu +"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加号菜单已自定义"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加號選單已自訂"
+          }
+        }
+      }
+    },
     "+ menu set to %@": {
       "localizations": {
         "vi": {
@@ -895,6 +1115,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "5 橫穿螢幕"
+          }
+        }
+      }
+    },
+    "8.0.81 New": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mới ở 8.0.81"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "8.0.81 新见"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "8.0.81 新見"
           }
         }
       }
@@ -1097,6 +1339,72 @@
         }
       }
     },
+    "Activation Helper": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "激活助手"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "啟用助手"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trình kích hoạt"
+          }
+        }
+      }
+    },
+    "Active": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang bật"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已开启"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已開啟"
+          }
+        }
+      }
+    },
+    "Active Token Paths": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已生效路径"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已生效路徑"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đường dẫn Token đang hoạt động"
+          }
+        }
+      }
+    },
     "Add": {
       "localizations": {
         "vi": {
@@ -1251,6 +1559,28 @@
         }
       }
     },
+    "All": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tất cả"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部"
+          }
+        }
+      }
+    },
     "All (%lld accounts)": {
       "localizations": {
         "en": {
@@ -1357,6 +1687,50 @@
         }
       }
     },
+    "Allow All Features": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho phép tất cả"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许全部写入"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允許全部寫入"
+          }
+        }
+      }
+    },
+    "Allowed %lld · Excluded %lld": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho phép %1$lld · Loại trừ %2$lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许写入 %1$lld 项 · 已排除 %2$lld 项"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允許寫入 %1$lld 項 · 已排除 %2$lld 項"
+          }
+        }
+      }
+    },
     "Animation ID": {
       "localizations": {
         "vi": {
@@ -1401,6 +1775,28 @@
         }
       }
     },
+    "App Group": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Group"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Group"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Group"
+          }
+        }
+      }
+    },
     "App Group set manually: %@": {
       "localizations": {
         "vi": {
@@ -1419,6 +1815,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "已手動指定 App Group：%@"
+          }
+        }
+      }
+    },
+    "App Group unavailable (not needed by hotd0g)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Group 不可用（hotd0g 不需要它）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Group 不可用（hotd0g 不需要它）"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Group không khả dụng (hotd0g không cần)"
           }
         }
       }
@@ -1595,6 +2013,72 @@
         }
       }
     },
+    "Based on WCLab by huamidev · Customized by Yuesaki": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dựa trên WCLab của huamidev · Tùy biến bởi Yuesaki"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "基于 huamidev/WCLab · Yuesaki 定制重构"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "基於 huamidev/WCLab · Yuesaki 定製重構"
+          }
+        }
+      }
+    },
+    "Baseline restore failed": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục bản gốc thất bại"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原始基线还原失败"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原始基線還原失敗"
+          }
+        }
+      }
+    },
+    "Batch Write Filter": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bộ lọc ghi hàng loạt"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "批量写入过滤"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "批次寫入過濾"
+          }
+        }
+      }
+    },
     "Batch encoding failed": {
       "localizations": {
         "vi": {
@@ -1639,6 +2123,28 @@
         }
       }
     },
+    "Best when WeChat was already modified before installing WCLab: backs up first, unlocks and clears mmexpt cache so WeChat re-pulls official server config on next launch.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phù hợp khi WeChat đã bị sửa trước khi cài WCLab: tự động sao lưu trước, mở khóa và xóa bộ đệm mmexpt để WeChat tải lại cấu hình gốc từ máy chủ khi mở lại."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "适合安装或重装本应用前微信就已被改过的情况：先自动备份当前缓存防后悔，再解锁并清空实验缓存，重启微信联网后会自动从腾讯服务器重拉纯净官方配置。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "適合安裝或重裝本應用前微信就已被改過的情況：先自動備份目前快取防後悔，再解鎖並清空實驗快取，重啟微信連網後會自動從騰訊伺服器重拉純淨官方設定。"
+          }
+        }
+      }
+    },
     "Birthday": {
       "localizations": {
         "vi": {
@@ -1679,6 +2185,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "廣播助手"
+          }
+        }
+      }
+    },
+    "Built-in": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tích hợp sẵn"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内置清单"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "內建清單"
+          }
+        }
+      }
+    },
+    "Cache Keys": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khóa bộ đệm"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缓存键值"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取鍵值"
           }
         }
       }
@@ -1859,6 +2409,50 @@
         }
       }
     },
+    "Catalog Size": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Số lượng mục"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清单规模"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清單規模"
+          }
+        }
+      }
+    },
+    "Caution: Large catalogs include experimental switches. \"Keep Default\" items are excluded automatically, or you can stage only the 44 Recommended items below.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu ý: Danh sách mở rộng có nhiều công tắc thử nghiệm. Các mục “Giữ mặc định” đã tự động bị loại trừ, hoặc bạn có thể chỉ chọn gói Đề xuất bên dưới."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "注意：扩展清单包含大量测试开关，系统已自动排除「建议保持原状」项；若只需稳妥功能，可点击下方「仅打包精选推荐」。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "注意：擴充清單包含大量測試開關，系統已自動排除「建議保持原狀」項；若只需穩妥功能，可點擊下方「僅打包精選推薦」。"
+          }
+        }
+      }
+    },
     "Change": {
       "localizations": {
         "vi": {
@@ -1877,6 +2471,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "換圖"
+          }
+        }
+      }
+    },
+    "Changes are written to WeChat's own experiment cache. Quit WeChat completely before writing, and back up before you start.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "改动写进微信自己的实验缓存。写入前请彻底退出微信，并先做好备份。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "改動寫進微信自己的實驗快取。寫入前請徹底退出微信，並先做好備份。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thay đổi được ghi vào bộ nhớ đệm thử nghiệm của chính WeChat. Hãy thoát hẳn WeChat trước khi ghi và sao lưu trước."
           }
         }
       }
@@ -1939,6 +2555,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "聊天彩蛋"
+          }
+        }
+      }
+    },
+    "Chat Easter eggs restored": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khôi phục Trứng Phục sinh chat"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聊天彩蛋已还原并清理"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聊天彩蛋已還原並清理"
           }
         }
       }
@@ -2207,6 +2845,28 @@
         }
       }
     },
+    "Clear Imported Tokens": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除已导入 Token"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除已匯入 Token"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xoá Token đã nhập"
+          }
+        }
+      }
+    },
     "Clear Manual Group": {
       "localizations": {
         "vi": {
@@ -2251,6 +2911,50 @@
         }
       }
     },
+    "Clear Selection": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bỏ chọn tất cả"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消全选"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消全選"
+          }
+        }
+      }
+    },
+    "Clear cache & let WeChat re-sync from server": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa & mở khóa bộ đệm để WeChat tải lại từ máy chủ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清空并解锁缓存，交由微信联网重建官方表"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清空並解鎖快取，交由微信連網重建官方表"
+          }
+        }
+      }
+    },
     "Clear failed": {
       "localizations": {
         "vi": {
@@ -2273,6 +2977,28 @@
         }
       }
     },
+    "Cleared %lu mmexpt cache files and unlocked directory": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xóa %lu tệp bộ đệm mmexpt và mở khóa"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已清空 %lu 个实验缓存文件并解除目录锁定"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已清空 %lu 個實驗快取檔案並解除目錄鎖定"
+          }
+        }
+      }
+    },
     "Clears the experiment cache and rebuilds it from the config. The original is backed up before writing.": {
       "localizations": {
         "vi": {
@@ -2291,6 +3017,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "清空原實驗快取，完全以新配置包重建（寫入前自動備份）。"
+          }
+        }
+      }
+    },
+    "Clipboard is empty.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剪贴板为空。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剪貼簿為空。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bảng nhớ tạm trống."
           }
         }
       }
@@ -2335,6 +3083,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "相容性"
+          }
+        }
+      }
+    },
+    "Completed with warnings:\n%@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoàn tất kèm cảnh báo:\n%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "部分操作已完成（附提示）：\n%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "部分操作已完成（附提示）：\n%@"
+          }
+        }
+      }
+    },
+    "Config & Maintenance": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cấu hình & Bảo trì"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "配置与维护"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定與維護"
           }
         }
       }
@@ -2599,6 +3391,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "複製診斷文字"
+          }
+        }
+      }
+    },
+    "Couldn't access mmexpt directory": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể truy cập thư mục mmexpt"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法访问 mmexpt 实验目录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法存取 mmexpt 實驗目錄"
           }
         }
       }
@@ -3219,6 +4033,50 @@
         }
       }
     },
+    "Curated": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuyển chọn"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精选"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精選"
+          }
+        }
+      }
+    },
+    "Curated: Keep Recommended Only": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuyển chọn: Chỉ giữ mục đề xuất"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精选模式：仅保留推荐项"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精選模式：僅保留推薦項"
+          }
+        }
+      }
+    },
     "Current": {
       "localizations": {
         "vi": {
@@ -3307,6 +4165,28 @@
         }
       }
     },
+    "Current mmexpt cache will be backed up automatically first, then unlocked and cleared so WeChat pulls a fresh official config online on next launch. Make sure WeChat is fully closed.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bộ đệm mmexpt hiện tại sẽ được tự động sao lưu trước, sau đó mở khóa và xóa để WeChat tải lại cấu hình gốc khi mở lại. Hãy đóng hoàn toàn WeChat trước."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "执行前会先自动备份当前实验缓存到「备份」页，随后解锁并清空本地缓存，微信下次冷启动联网时将自动重新拉取官方灰度表。操作前请确认微信已彻底退出后台。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行前會先自動備份目前實驗快取到「備份」頁，隨後解鎖並清空本地快取，微信下次冷啟動連網時將自動重新拉取官方灰度表。操作前請確認微信已徹底退出背景。"
+          }
+        }
+      }
+    },
     "Custom Value": {
       "localizations": {
         "vi": {
@@ -3325,6 +4205,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "自訂寫入"
+          }
+        }
+      }
+    },
+    "Custom Value (mmexpt)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giá trị tùy chỉnh (mmexpt)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自定义键值 (mmexpt)"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自訂鍵值 (mmexpt)"
+          }
+        }
+      }
+    },
+    "Custom splash screen": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ảnh khởi động tùy chỉnh"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自定义启动快照"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自訂啟動快照"
           }
         }
       }
@@ -3351,6 +4275,28 @@
         }
       }
     },
+    "Default": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "默认"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預設"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mặc định"
+          }
+        }
+      }
+    },
     "Default Account": {
       "localizations": {
         "vi": {
@@ -3369,6 +4315,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "預設帳號"
+          }
+        }
+      }
+    },
+    "Default: Skip \"Keep Default\"": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mặc định: Bỏ qua “Giữ mặc định”"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "默认保护：跳过「保持原状」"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預設保護：跳過「保持原狀」"
           }
         }
       }
@@ -3589,6 +4557,28 @@
         }
       }
     },
+    "Detect": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dò tìm"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检测读取"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "偵測讀取"
+          }
+        }
+      }
+    },
     "Detect and Read Cache": {
       "localizations": {
         "vi": {
@@ -3629,6 +4619,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "診斷"
+          }
+        }
+      }
+    },
+    "Disclaimer": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "免责声明"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "免責聲明"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuyên bố miễn trừ trách nhiệm"
           }
         }
       }
@@ -3743,6 +4755,72 @@
         }
       }
     },
+    "Dynamic Config & + Menu": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cấu hình động & Menu +"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动态配置与 + 号菜单"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動態設定與 + 號選單"
+          }
+        }
+      }
+    },
+    "Dynamic Config Bridge": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cầu nối Dynamic Config"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动态配置联动 (dynacfg)"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動態設定連動 (dynacfg)"
+          }
+        }
+      }
+    },
+    "Dynamic config & + menu restored": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khôi phục cấu hình động & menu +"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "动态配置与加号菜单已恢复"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動態設定與加號選單已恢復"
+          }
+        }
+      }
+    },
     "Each cloned WeChat has its own container. Switching only changes which cache directory you work on.": {
       "localizations": {
         "vi": {
@@ -3849,6 +4927,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "結束"
+          }
+        }
+      }
+    },
+    "Enjoying FuckWeChat?": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bạn thấy FuckWeChat hữu ích?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "觉得 FuckWeChat 好用吗？"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "覺得 FuckWeChat 好用嗎？"
+          }
+        }
+      }
+    },
+    "Enjoying WCLab?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "喜欢 WCLab 吗？"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "喜歡 WCLab 嗎？"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bạn thấy WCLab hữu ích chứ?"
           }
         }
       }
@@ -4051,6 +5173,50 @@
         }
       }
     },
+    "Experiment cache cleared. Launch WeChat online to re-sync official experiments.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xóa và mở khóa bộ đệm thử nghiệm. Mở WeChat có mạng để tải lại cấu hình gốc."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实验缓存已清空并解锁，启动微信联网后将自动重建官方实验表。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "實驗快取已清空並解鎖，啟動微信連網後將自動重建官方實驗表。"
+          }
+        }
+      }
+    },
+    "Experiment cache is already empty": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bộ đệm thử nghiệm đã trống"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实验缓存当前已为空"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "實驗快取目前已為空"
+          }
+        }
+      }
+    },
     "Experiment folder %@ contents: %@": {
       "localizations": {
         "vi": {
@@ -4069,6 +5235,72 @@
           "stringUnit": {
             "state": "translated",
             "value": "實驗目錄 %@ 內容：%@"
+          }
+        }
+      }
+    },
+    "Experiments": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kho thử nghiệm"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实验库"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "實驗庫"
+          }
+        }
+      }
+    },
+    "Experiments cleared & unlocked (%lld accounts, WeChat will re-sync online)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xóa & mở khóa bộ đệm thử nghiệm (%lld tài khoản, WeChat sẽ tự đồng bộ lại)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实验缓存已清空并解锁（%lld 个账号，启动微信联网自动重拉官方表）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "實驗快取已清空並解鎖（%lld 個帳號，啟動微信連網自動重拉官方表）"
+          }
+        }
+      }
+    },
+    "Experiments reverted & unlocked (%lld accounts)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã hoàn tác thử nghiệm & mở khóa (%lld tài khoản)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已回滚实验修改并解锁缓存（%lld 个账号）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已回滾實驗修改並解鎖快取（%lld 個帳號）"
           }
         }
       }
@@ -4113,6 +5345,72 @@
           "stringUnit": {
             "state": "translated",
             "value": "已過期，把結束日期往後改才會再觸發。"
+          }
+        }
+      }
+    },
+    "Exploit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "利用链"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "利用鏈"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chuỗi khai thác"
+          }
+        }
+      }
+    },
+    "Exploit switched to %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "利用链已切换为 %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "利用鏈已切換為 %@"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã chuyển chuỗi khai thác sang %@"
+          }
+        }
+      }
+    },
+    "Explore %lld Experiments": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khám phá %lld thử nghiệm"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "探索全部 %lld 项实验"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "探索全部 %lld 項實驗"
           }
         }
       }
@@ -4205,6 +5503,28 @@
         }
       }
     },
+    "Extended 8.0.81 Catalog (466 items)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Danh sách mở rộng 8.0.81 (466 mục)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "微信 8.0.81 扩展清单（466 项）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "微信 8.0.81 擴充清單（466 項）"
+          }
+        }
+      }
+    },
     "Extracted Folder": {
       "localizations": {
         "vi": {
@@ -4245,6 +5565,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "檢測到已解壓熱更新目錄（%@）"
+          }
+        }
+      }
+    },
+    "Failed to remove some mmexpt cache files": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không xóa được một số tệp bộ đệm mmexpt"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "部分实验缓存文件未能移除"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "部分實驗快取檔案未能移除"
           }
         }
       }
@@ -4337,6 +5679,28 @@
         }
       }
     },
+    "Featured Curated": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuyển chọn nổi bật"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "官方精选"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "官方精選"
+          }
+        }
+      }
+    },
     "Featured Experiments": {
       "localizations": {
         "vi": {
@@ -4377,6 +5741,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "關閉的功能在批次寫入時整組跳過。"
+          }
+        }
+      }
+    },
+    "Features turned off here are skipped in batch writes. \"Keep Default\" items are excluded automatically.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các mục tắt ở đây sẽ được bỏ qua khi ghi hàng loạt. Mục “Giữ mặc định” tự động được loại trừ."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在此处关闭的功能会在批量整包写入时跳过；标注「建议保持原状」的项目默认已自动排除。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在此處關閉的功能會在批次整包寫入時跳過；標註「建議保持原狀」的項目預設已自動排除。"
           }
         }
       }
@@ -4491,6 +5877,28 @@
         }
       }
     },
+    "Full Official Reset": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại hoàn toàn về mặc định gốc"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "彻底重置回官方状态"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "徹底重置回官方狀態"
+          }
+        }
+      }
+    },
     "Full-Screen Animation": {
       "localizations": {
         "vi": {
@@ -4535,6 +5943,50 @@
         }
       }
     },
+    "Fully close WeChat before writing. Unlock the cache once the feature takes effect so WeChat can sync normally.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy đóng hoàn toàn WeChat trước khi ghi. Mở khóa bộ đệm sau khi tính năng có hiệu lực để WeChat đồng bộ bình thường."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写入前请彻底退出微信后台；新功能生效后建议解锁缓存，以便微信恢复正常同步。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寫入前請徹底退出微信背景；新功能生效後建議解鎖快取，以便微信恢復正常同步。"
+          }
+        }
+      }
+    },
+    "Functional gray-release switches extracted from WeChat 8.0.81.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các công tắc thử nghiệm theo mô-đun trích xuất từ WeChat 8.0.81."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从微信 8.0.81 提取的各模块灰度开关，建议按需单项开启。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從微信 8.0.81 提取的各模組灰度開關，建議按需單項開啟。"
+          }
+        }
+      }
+    },
     "Games": {
       "localizations": {
         "vi": {
@@ -4575,6 +6027,72 @@
           "stringUnit": {
             "state": "translated",
             "value": "開始使用"
+          }
+        }
+      }
+    },
+    "Global search, reverse switch handling & risk badges": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm kiếm toàn cục, xử lý công tắc đảo ngược & nhãn rủi ro"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支持全局搜键名、反向开关精准回写与风险分级筛选"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支援全域搜鍵名、反向開關精準回寫與風險分級篩選"
+          }
+        }
+      }
+    },
+    "Gray-Release Experiments (mmexpt)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thử nghiệm (mmexpt)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "灰度实验开关 (mmexpt)"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "灰度實驗開關 (mmexpt)"
+          }
+        }
+      }
+    },
+    "Gray-Release Matrix": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ma trận thử nghiệm"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "灰度实验矩阵"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "灰度實驗矩陣"
           }
         }
       }
@@ -4799,6 +6317,72 @@
         }
       }
     },
+    "I Understand, Continue": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我已了解，继续"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我已瞭解，繼續"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tôi đã hiểu, tiếp tục"
+          }
+        }
+      }
+    },
+    "If FuckWeChat is useful to you, a GitHub star helps a lot.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nếu dự án hữu ích với bạn, hãy tặng một ngôi sao trên GitHub nhé."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果这个项目对你有帮助，欢迎去仓库点一颗 Star。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果這個專案對你有幫助，歡迎去倉庫點一顆 Star。"
+          }
+        }
+      }
+    },
+    "If WCLab is useful to you, a GitHub star helps a lot.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果 WCLab 对你有帮助，去 GitHub 点个 star 会很有帮助。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果 WCLab 對你有幫助，去 GitHub 點個 star 會很有幫助。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nếu WCLab hữu ích, một star trên GitHub sẽ giúp ích rất nhiều."
+          }
+        }
+      }
+    },
     "If there's a snapshot from before the first change, the original entry is restored. Otherwise the key is deleted from the cache.": {
       "localizations": {
         "vi": {
@@ -4887,6 +6471,28 @@
         }
       }
     },
+    "Imported tokens cleared.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已清除导入的 Token。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已清除匯入的 Token。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xoá các Token đã nhập."
+          }
+        }
+      }
+    },
     "In Use": {
       "localizations": {
         "vi": {
@@ -4931,6 +6537,28 @@
         }
       }
     },
+    "In-container .bak found · lossless restore": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Có bản .bak trong vùng chứa · khôi phục nguyên vẹn"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "容器内存在 .bak 原图备份 · 可无损还原"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "容器內存在 .bak 原圖備份 · 可無損還原"
+          }
+        }
+      }
+    },
     "Install & Compatibility": {
       "localizations": {
         "vi": {
@@ -4971,6 +6599,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "安裝指南"
+          }
+        }
+      }
+    },
+    "Instance": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phiên bản"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "微信实例"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "微信實例"
+          }
+        }
+      }
+    },
+    "Invalid or expired sandbox token.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无效或已失效的沙盒 Token。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無效或已失效的沙盒 Token。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token hộp cát không hợp lệ hoặc đã hết hạn."
           }
         }
       }
@@ -5037,6 +6709,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "私密群組"
+          }
+        }
+      }
+    },
+    "Keep Default": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữ mặc định"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持原状"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持原狀"
           }
         }
       }
@@ -5173,6 +6867,28 @@
         }
       }
     },
+    "Keyword drop effects": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiệu ứng rơi theo từ khóa"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关键词触发掉落特效"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關鍵字觸發掉落特效"
+          }
+        }
+      }
+    },
     "Keywords": {
       "localizations": {
         "vi": {
@@ -5257,6 +6973,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "啟動圖"
+          }
+        }
+      }
+    },
+    "Launch images and notification sounds store .bak originals directly inside the WeChat container, so they remain restorable even after reinstalling WCLab.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mẹo: Ảnh khởi động và âm báo lưu bản gốc .bak ngay trong vùng chứa WeChat nên vẫn khôi phục được kể cả sau khi cài lại WCLab."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提示：启动图与通知提示音的 .bak 原始备份直接保存在微信容器内，即使卸载重装过 WCLab 也依然可以无损还原。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提示：啟動圖與通知提示音的 .bak 原始備份直接保存在微信容器內，即使卸載重裝過 WCLab 也依然可以無損還原。"
           }
         }
       }
@@ -5503,6 +7241,72 @@
         }
       }
     },
+    "Locked": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khóa"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已锁定"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已鎖定"
+          }
+        }
+      }
+    },
+    "Locked · unlock egg.xml": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khóa · sẽ mở khóa egg.xml"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已加锁 · 将解除 egg.xml 锁定"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已加鎖 · 將解除 egg.xml 鎖定"
+          }
+        }
+      }
+    },
+    "Locking the cache stops WeChat from writing its experiment table back. Unlock it once the feature works, so WeChat can sync normally again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "锁定缓存会阻止微信把实验表写回。确认功能生效后请解锁，让微信恢复正常同步。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "鎖定快取會阻止微信把實驗表寫回。確認功能生效後請解鎖，讓微信恢復正常同步。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khoá bộ nhớ đệm ngăn WeChat ghi đè lại bảng thử nghiệm. Hãy mở khoá khi tính năng đã chạy, để WeChat đồng bộ lại bình thường."
+          }
+        }
+      }
+    },
     "Log": {
       "localizations": {
         "vi": {
@@ -5657,6 +7461,28 @@
         }
       }
     },
+    "Merge mode keeps existing keys and writes the allowed values from the config. Make sure WeChat is fully closed.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chế độ gộp giữ nguyên các khóa hiện có và chỉ ghi các giá trị được phép. Hãy đóng hoàn toàn WeChat trước."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合并模式会保留微信原有实验，仅写入配置中未被过滤排除的键值。操作前请确认微信已完全退出。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合併模式會保留微信原有實驗，僅寫入設定中未被過濾排除的鍵值。操作前請確認微信已完全退出。"
+          }
+        }
+      }
+    },
     "Merge mode keeps existing keys and writes the new values from the config. Make sure WeChat is fully closed.": {
       "localizations": {
         "vi": {
@@ -5785,6 +7611,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "模式：%@，待寫入 %lu 項（新增 %lu / 覆寫 %lu）\n"
+          }
+        }
+      }
+    },
+    "Modified": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã sửa"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已修改"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已修改"
+          }
+        }
+      }
+    },
+    "Modules to Restore": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn mô-đun cần khôi phục"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择要恢复的模块"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇要恢復的模組"
           }
         }
       }
@@ -6009,6 +7879,50 @@
         }
       }
     },
+    "No .bak backup found": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có bản .bak (chưa sửa)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未检测到 .bak 备份（未修改）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未偵測到 .bak 備份（未修改）"
+          }
+        }
+      }
+    },
+    "No Active Experiments": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có thử nghiệm nào bật"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无已开启的实验"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫無已開啟的實驗"
+          }
+        }
+      }
+    },
     "No App Group Available": {
       "localizations": {
         "vi": {
@@ -6115,6 +8029,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "沒有啟動圖"
+          }
+        }
+      }
+    },
+    "No Matching Experiments": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy thử nghiệm phù hợp"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到匹配的实验"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到相符的實驗"
           }
         }
       }
@@ -6383,6 +8319,72 @@
         }
       }
     },
+    "No modified experiment entries needed changes": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có mục thử nghiệm nào cần hoàn tác"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有需要回滚的实验修改项"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有需要回滾的實驗修改項"
+          }
+        }
+      }
+    },
+    "No modified items required changes.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có mục đã sửa nào cần khôi phục."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未检测到需要还原的修改项。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未偵測到需要還原的修改項。"
+          }
+        }
+      }
+    },
+    "No recorded changes": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có thay đổi được ghi"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未记录到修改"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未記錄到修改"
+          }
+        }
+      }
+    },
     "No saved original was found for this launch image.": {
       "localizations": {
         "vi": {
@@ -6445,6 +8447,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "沒有可用的 App Group（簽名裡沒有 group，或容器不存在）"
+          }
+        }
+      }
+    },
+    "Non-Zero": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khác 0"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非零开启"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非零開啟"
+          }
+        }
+      }
+    },
+    "Non-clicfg keys may be read by MMConfigMgr from dynacfg.xml / DynaCfg_split.archive. Use this if writing mmexpt alone doesn't take effect.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các khóa không có tiền tố clicfg_ có thể được MMConfigMgr đọc từ dynacfg.xml. Hãy dùng tùy chọn này nếu chỉ ghi mmexpt chưa có tác dụng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非 clicfg_ 前缀的驼峰键可能由微信 MMConfigMgr 从 dynacfg.xml / DynaCfg_split.archive 读取；若仅写 mmexpt 未生效，可点此同步写入动态配置。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非 clicfg_ 前綴的駝峰鍵可能由微信 MMConfigMgr 從 dynacfg.xml / DynaCfg_split.archive 讀取；若僅寫 mmexpt 未生效，可點此同步寫入動態設定。"
           }
         }
       }
@@ -6735,6 +8781,28 @@
         }
       }
     },
+    "Official Curated Catalog (33 items)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Danh sách tuyển chọn gốc (33 mục)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上游精选清单（33 项）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上游精選清單（33 項）"
+          }
+        }
+      }
+    },
     "Official Easter eggs restored. Restart WeChat to apply.": {
       "localizations": {
         "vi": {
@@ -6753,6 +8821,94 @@
           "stringUnit": {
             "state": "translated",
             "value": "已還原官方彩蛋，重啟微信後生效。"
+          }
+        }
+      }
+    },
+    "Official egg.xml backup ready": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã có bản sao lưu egg.xml gốc"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存官方 egg.xml 备份 · 可完整还原"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存官方 egg.xml 備份 · 可完整還原"
+          }
+        }
+      }
+    },
+    "On Demand": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Theo nhu cầu"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按需开启"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按需開啟"
+          }
+        }
+      }
+    },
+    "One-click restore done: %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khôi phục cấu hình gốc: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一键恢复原始配置完成：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一鍵恢復原始設定完成：%@"
+          }
+        }
+      }
+    },
+    "One-click rollback or full official WeChat reset": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoàn tác nhanh hoặc đặt lại hoàn toàn về cấu hình gốc WeChat"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一键撤销修改记录，或彻底重置让微信联网重拉官方配置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一鍵撤銷修改記錄，或徹底重置讓微信連網重拉官方設定"
           }
         }
       }
@@ -6823,6 +8979,28 @@
         }
       }
     },
+    "Original configuration restored:\n• %@\n\nRestart WeChat to apply.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khôi phục cấu hình gốc:\n• %@\n\nHãy khởi động lại WeChat để áp dụng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已恢复原始配置：\n• %@\n\n请重新启动微信使更改生效。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已恢復原始設定：\n• %@\n\n請重新啟動微信使更改生效。"
+          }
+        }
+      }
+    },
     "Original sound restored. Restart WeChat to apply.": {
       "localizations": {
         "vi": {
@@ -6841,6 +9019,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "已還原原始鈴聲，重啟微信後生效。"
+          }
+        }
+      }
+    },
+    "Paste Token from Clipboard": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从剪贴板粘贴 Token"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從剪貼簿貼上 Token"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dán Token từ bảng nhớ tạm"
+          }
+        }
+      }
+    },
+    "Paste a sandbox token copied from Facet or YangJiiii/blobswap (hotd0g helper) so WCLab can run with any Bundle ID without needing the exact profile App ID.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "粘贴从 Facet 或 YangJiiii/blobswap（hotd0g 激活助手）复制的沙盒 Token，即可让 WCLab 使用任意 Bundle ID 侧载运行，无需占用证书绑定的精确 App ID。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "貼上從 Facet 或 YangJiiii/blobswap（hotd0g 啟用助手）複製的沙盒 Token，即可讓 WCLab 使用任意 Bundle ID 側載執行，無需佔用憑證綁定的精確 App ID。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dán token hộp cát sao chép từ Facet hoặc YangJiiii/blobswap (trình kích hoạt hotd0g) để WCLab chạy với bất kỳ Bundle ID nào mà không cần đúng App ID của chứng chỉ."
           }
         }
       }
@@ -6885,6 +9107,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pay"
+          }
+        }
+      }
+    },
+    "Pending": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chờ ghi"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待写入"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待寫入"
           }
         }
       }
@@ -6955,6 +9199,28 @@
         }
       }
     },
+    "Personalization & Menu": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cá nhân hóa & Menu"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "个性化与菜单"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "個人化與選單"
+          }
+        }
+      }
+    },
     "Plain JSON": {
       "localizations": {
         "vi": {
@@ -6999,6 +9265,28 @@
         }
       }
     },
+    "Pre-existing Modifications Detected": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phát hiện chỉnh sửa có sẵn từ trước"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检测到安装前已有历史修改"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "偵測到安裝前已有歷史修改"
+          }
+        }
+      }
+    },
     "Present": {
       "localizations": {
         "vi": {
@@ -7021,6 +9309,28 @@
         }
       }
     },
+    "Presets": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nguồn mẫu"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预设源"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預設源"
+          }
+        }
+      }
+    },
     "Processing…": {
       "localizations": {
         "vi": {
@@ -7039,6 +9349,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "處理中…"
+          }
+        }
+      }
+    },
+    "Protected / Excluded": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã bảo vệ / Loại trừ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保护跳过 / 已排除"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保護跳過 / 已排除"
+          }
+        }
+      }
+    },
+    "Quick Curated Pack": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gói đề xuất nhanh"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精选推荐一键打包"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精選推薦一鍵打包"
           }
         }
       }
@@ -7175,6 +9529,28 @@
         }
       }
     },
+    "Recommended": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đề xuất"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精选推荐"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精選推薦"
+          }
+        }
+      }
+    },
     "Recommended %@ · Current %@": {
       "localizations": {
         "vi": {
@@ -7193,6 +9569,72 @@
           "stringUnit": {
             "state": "translated",
             "value": "推薦值 %@ · 目前值 %@"
+          }
+        }
+      }
+    },
+    "Recommended Selection": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bộ chọn lọc đề xuất"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精选推荐合集"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精選推薦合集"
+          }
+        }
+      }
+    },
+    "Recorded switches, synthetic keys and selected resources will be restored to their original states and unlocked. Make sure WeChat is fully closed.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các công tắc đã ghi, khóa tổng hợp và tài nguyên đã chọn sẽ được khôi phục về trạng thái gốc và mở khóa. Hãy đóng hoàn toàn WeChat trước."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已记录的开关快照、外部合成项及所选个性化资源将还原至修改前状态并自动解锁。操作前请确认微信已彻底退出后台。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已記錄的開關快照、外部合成項及所選個人化資源將還原至修改前狀態並自動解鎖。操作前請確認微信已徹底退出背景。"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Làm mới"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刷新"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新整理"
           }
         }
       }
@@ -7417,6 +9859,28 @@
         }
       }
     },
+    "Remove from dynacfg.xml": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa khỏi dynacfg.xml"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从 dynacfg.xml 移除"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從 dynacfg.xml 移除"
+          }
+        }
+      }
+    },
     "Removed %@ (%lu from the key table, %lu from the item table)\n": {
       "localizations": {
         "vi": {
@@ -7435,6 +9899,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "移除 %@（key 表刪 %lu 條，item 表刪 %lu 條）\n"
+          }
+        }
+      }
+    },
+    "Removed dynacfg %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xóa dynacfg %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已从动态配置移除 %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已從動態設定移除 %@"
+          }
+        }
+      }
+    },
+    "Reorder Chats + menu": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sắp xếp menu + trang chat"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自定义首页右上角菜单"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自訂首頁右上角選單"
           }
         }
       }
@@ -7527,6 +10035,28 @@
         }
       }
     },
+    "Replace alert audio": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thay âm báo tin nhắn"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "试听并替换消息提示音"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試聽並替換訊息提示音"
+          }
+        }
+      }
+    },
     "Replace mode rebuilds the whole local experiment cache. The original files are backed up first.": {
       "localizations": {
         "vi": {
@@ -7611,6 +10141,116 @@
         }
       }
     },
+    "Reset + menu to official 4 items & unlock": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại menu + về 4 mục mặc định & mở khóa"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复官方默认 4 项加号菜单并解锁"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢復官方預設 4 項加號選單並解鎖"
+          }
+        }
+      }
+    },
+    "Reset Filter": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại bộ lọc"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置筛选"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置篩選"
+          }
+        }
+      }
+    },
+    "Reset Now": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại ngay"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即重置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即重置"
+          }
+        }
+      }
+    },
+    "Reset Selected Modules (%lld)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại mô-đun đã chọn (%lld)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "彻底重置选中模块（%lld 项）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "徹底重置選中模組（%lld 項）"
+          }
+        }
+      }
+    },
+    "Reset to Official WeChat State?": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại hoàn toàn về trạng thái gốc WeChat?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "确认彻底重置回微信官方状态？"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確認徹底重置回微信官方狀態？"
+          }
+        }
+      }
+    },
     "Restore": {
       "localizations": {
         "vi": {
@@ -7651,6 +10291,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "還原 / 移除"
+          }
+        }
+      }
+    },
+    "Restore Built-in Catalog (%lld)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục danh sách tích hợp (%lld)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复内置扩展清单（%lld 项）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢復內建擴充清單（%lld 項）"
           }
         }
       }
@@ -7721,6 +10383,28 @@
         }
       }
     },
+    "Restore Mode": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chế độ khôi phục"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复模式"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢復模式"
+          }
+        }
+      }
+    },
     "Restore Official Easter Eggs": {
       "localizations": {
         "vi": {
@@ -7761,6 +10445,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "還原官方彩蛋？"
+          }
+        }
+      }
+    },
+    "Restore Original Config": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục cấu hình gốc"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一键恢复原始配置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一鍵恢復原始設定"
           }
         }
       }
@@ -7981,6 +10687,50 @@
         }
       }
     },
+    "Restored %lld launch snapshots": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khôi phục %lld ảnh khởi động gốc"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已还原 %lld 张原始启动快照"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已還原 %lld 張原始啟動快照"
+          }
+        }
+      }
+    },
+    "Restored %lld sound files": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khôi phục %lld tệp âm báo gốc"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已还原 %lld 个原始提示音文件"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已還原 %lld 個原始提示音檔案"
+          }
+        }
+      }
+    },
     "Restored backup %@ to account %@. Restart WeChat to apply.": {
       "localizations": {
         "vi": {
@@ -8003,6 +10753,28 @@
         }
       }
     },
+    "Restored built-in catalog (%lld features)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khôi phục danh sách tích hợp (%lld mục)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已恢复内置功能清单（%lld 项）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已恢復內建功能清單（%lld 項）"
+          }
+        }
+      }
+    },
     "Restored the + menu": {
       "localizations": {
         "vi": {
@@ -8021,6 +10793,160 @@
           "stringUnit": {
             "state": "translated",
             "value": "還原加號選單"
+          }
+        }
+      }
+    },
+    "Results (%lld)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kết quả (%lld)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "筛选结果（%lld）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "篩選結果（%lld）"
+          }
+        }
+      }
+    },
+    "Reverse": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đảo ngược"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "反向开关"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "反向開關"
+          }
+        }
+      }
+    },
+    "Revert Now": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoàn tác ngay"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即撤销"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即撤銷"
+          }
+        }
+      }
+    },
+    "Revert Recorded Changes": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoàn tác thay đổi đã ghi"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤销已记录修改"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤銷已記錄修改"
+          }
+        }
+      }
+    },
+    "Revert Recorded Changes?": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoàn tác các thay đổi đã ghi?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "确认撤销已记录的修改？"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確認撤銷已記錄的修改？"
+          }
+        }
+      }
+    },
+    "Revert Selected Modules (%lld)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục mô-đun đã chọn (%lld)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一键恢复选中模块（%lld 项）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一鍵恢復選中模組（%lld 項）"
+          }
+        }
+      }
+    },
+    "Rolls back switches recorded by WCLab, removes synthetic entries and unlocks caches while keeping other WeChat data intact.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoàn tác chính xác các khóa do WCLab ghi nhận, xóa mục tổng hợp và mở khóa bộ đệm mà vẫn giữ nguyên dữ liệu khác."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按本地快照精准回滚 WCLab 改过的键值、剥离外部合成项并自动解锁，同时保留微信其余未改动的实验缓存。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按本地快照精準回滾 WCLab 改過的鍵值、剝離外部合成項並自動解鎖，同時保留微信其餘未改動的實驗快取。"
           }
         }
       }
@@ -8069,6 +10995,28 @@
         }
       }
     },
+    "Safe: Skip All Unverified": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An toàn: Bỏ qua mọi mục chưa kiểm chứng"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安全模式：跳过待验证与保持原状"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安全模式：跳過待驗證與保持原狀"
+          }
+        }
+      }
+    },
     "Sample entries with expt in the name: %@": {
       "localizations": {
         "vi": {
@@ -8109,6 +11057,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "沙盒"
+          }
+        }
+      }
+    },
+    "Sandbox Settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沙盒设置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沙盒設定"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt hộp cát"
+          }
+        }
+      }
+    },
+    "Sandbox Token": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沙盒 Token"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沙盒 Token"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token hộp cát"
           }
         }
       }
@@ -8223,6 +11215,28 @@
         }
       }
     },
+    "Scanning WeChat container & modification state…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang quét vùng chứa WeChat & trạng thái chỉnh sửa…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在扫描微信容器与各模块修改痕迹…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在掃描微信容器與各模組修改痕跡…"
+          }
+        }
+      }
+    },
     "Search features or keys": {
       "localizations": {
         "vi": {
@@ -8245,6 +11259,50 @@
         }
       }
     },
+    "Search features, descriptions or clicfg keys": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm tên tính năng, mô tả hoặc khóa clicfg"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索功能名、说明或 clicfg 键名"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜尋功能名、說明或 clicfg 鍵名"
+          }
+        }
+      }
+    },
+    "Search in %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm trong %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在「%@」中搜索"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在「%@」中搜尋"
+          }
+        }
+      }
+    },
     "Search keys or values": {
       "localizations": {
         "vi": {
@@ -8263,6 +11321,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "搜尋 Key 或 Value"
+          }
+        }
+      }
+    },
+    "Search keys, values or exptId": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm khóa, giá trị hoặc exptId"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索键名、值或 exptId"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜尋鍵名、值或 exptId"
+          }
+        }
+      }
+    },
+    "Select All": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn tất cả"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全选可恢复项"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全選可恢復項"
           }
         }
       }
@@ -8443,6 +11545,72 @@
         }
       }
     },
+    "Snapshot available": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Có bản ghi trước khi sửa"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存修改前快照"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存修改前快照"
+          }
+        }
+      }
+    },
+    "Snapshot current mmexpt cache files": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sao lưu nhanh bộ đệm mmexpt hiện tại"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即备份当前账号的实验缓存文件"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即備份目前帳號的實驗快取檔案"
+          }
+        }
+      }
+    },
+    "Snapshots (%lld)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bản sao lưu (%lld)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "历史快照（%lld）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歷史快照（%lld）"
+          }
+        }
+      }
+    },
     "Snapshots: %lld, resolution %lld×%lld.": {
       "localizations": {
         "vi": {
@@ -8461,6 +11629,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "共 %lld 張快照，解析度 %lld×%lld。"
+          }
+        }
+      }
+    },
+    "Some experiments can change WeChat's behaviour or cause instability. Revert the switch if anything goes wrong.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有些实验会改变微信的行为或导致不稳定，出问题就把开关关掉还原。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有些實驗會改變微信的行為或導致不穩定，出問題就把開關關掉還原。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Một số thử nghiệm có thể đổi hành vi WeChat hoặc gây bất ổn. Hãy tắt lại nếu có vấn đề."
           }
         }
       }
@@ -8575,6 +11765,94 @@
         }
       }
     },
+    "Stage Recommended Only (%lld)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ chuẩn bị mục đề xuất (%lld)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅打包精选推荐（%lld 项）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "僅打包精選推薦（%lld 項）"
+          }
+        }
+      }
+    },
+    "Staged %lld recommended features (%lld keys)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã chuẩn bị %1$lld mục đề xuất (%2$lld khóa)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已打包 %1$lld 项精选推荐（共 %2$lld 个键）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已打包 %1$lld 項精選推薦（共 %2$lld 個鍵）"
+          }
+        }
+      }
+    },
+    "Stages only verified curated features and top 8.0.81 picks without touching diagnostic or unverified switches.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ đưa các tính năng đã kiểm chứng và mục nổi bật 8.0.81 vào hàng chờ ghi, không đụng tới công tắc chẩn đoán."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅将已验证的官方精选与 8.0.81 优先试用项加入待写入队列，不触碰任何诊断或待验证开关。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "僅將已驗證的官方精選與 8.0.81 優先試用項加入待寫入佇列，不觸碰任何診斷或待驗證開關。"
+          }
+        }
+      }
+    },
+    "Star on GitHub": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "去 GitHub 点 Star"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "去 GitHub 點 Star"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Star trên GitHub"
+          }
+        }
+      }
+    },
     "Start": {
       "localizations": {
         "vi": {
@@ -8593,6 +11871,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "開始"
+          }
+        }
+      }
+    },
+    "Static boolean reads, telemetry and compatibility flags. Keep defaults unless testing.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các cờ thống kê, chẩn đoán hoặc chưa kiểm chứng. Nên giữ mặc định."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅确认静态读取、统计上报或底层兼容项，非测试不建议改动（已默认排除批量写入）。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "僅確認靜態讀取、統計上報或底層相容項，非測試不建議改動（已預設排除批次寫入）。"
           }
         }
       }
@@ -8707,6 +12007,28 @@
         }
       }
     },
+    "Switches On": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang bật"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已开实验"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已開實驗"
+          }
+        }
+      }
+    },
     "Sync Remote Config": {
       "localizations": {
         "vi": {
@@ -8729,6 +12051,50 @@
         }
       }
     },
+    "Sync to dynacfg.xml (%@)": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đồng bộ vào dynacfg.xml (%@)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步写入 dynacfg.xml (%@)"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步寫入 dynacfg.xml (%@)"
+          }
+        }
+      }
+    },
+    "Synced %lld features (%lld keys ready, %lld caution keys skipped by default). Confirm to write them to WeChat.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã đồng bộ %1$lld tính năng (%2$lld khóa sẵn sàng, tự động bỏ qua %3$lld khóa rủi ro). Xác nhận để ghi vào WeChat."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已同步 %1$lld 项功能（%2$lld 个键待写入，默认保护跳过 %3$lld 个「保持原状」键），确认后写入微信。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已同步 %1$lld 項功能（%2$lld 個鍵待寫入，預設保護跳過 %3$lld 個「保持原狀」鍵），確認後寫入微信。"
+          }
+        }
+      }
+    },
     "Synced %lld features with %lld keys. Confirm to write them to WeChat.": {
       "localizations": {
         "vi": {
@@ -8747,6 +12113,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "已同步 %lld 個功能，共 %lld 個鍵，確認後可寫入微信。"
+          }
+        }
+      }
+    },
+    "System access and available features vary by OS version, device and signing.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系统访问能力和可用功能随系统版本、设备和签名方式而不同。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統存取能力和可用功能隨系統版本、裝置和簽名方式而不同。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khả năng truy cập hệ thống và tính năng có sẵn tuỳ phiên bản hệ điều hành, thiết bị và cách ký."
+          }
+        }
+      }
+    },
+    "Target %@ · Off %@ · Current %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đích %1$@ · Tắt %2$@ · Hiện tại %3$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目标值 %1$@ · 关闭值 %2$@ · 当前 %3$@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目標值 %1$@ · 關閉值 %2$@ · 目前 %3$@"
           }
         }
       }
@@ -9169,6 +12579,28 @@
         }
       }
     },
+    "This WeChat container already has locked caches, synthetic keys or customized configs without local pre-edit snapshots (e.g. modified before installing or reinstalling WCLab). Switched to \"Full Official Reset\" so WeChat can re-sync clean official tables online.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phát hiện vùng chứa WeChat đã có bộ đệm bị khóa hoặc khóa tổng hợp nhưng không có bản ghi cục bộ (ví dụ đã sửa trước khi cài lại WCLab). Đã tự chuyển sang “Đặt lại hoàn toàn về mặc định gốc” để WeChat tải lại bảng gốc khi mở mạng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检测到当前微信容器已存在缓存锁、外部合成项或自定义配置，但本地没有早期快照（例如此前重装过 WCLab 或用其它工具修改过）。已自动为您预选「彻底重置回官方状态」，重启微信联网即可自动拉取官方纯净配置。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "偵測到目前微信容器已存在快取鎖、外部合成項或自訂設定，但本地沒有早期快照（例如此前重裝過 WCLab 或用其它工具修改過）。已自動為您預選「徹底重置回官方狀態」，重啟微信連網即可自動拉取官方純淨設定。"
+          }
+        }
+      }
+    },
     "This audio format is not supported.": {
       "localizations": {
         "vi": {
@@ -9407,6 +12839,72 @@
         }
       }
     },
+    "This software is provided without warranty. Read the included license before use.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本软件不提供任何担保，使用前请阅读随附的许可证。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本軟體不提供任何擔保，使用前請閱讀隨附的許可證。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phần mềm không kèm bảo hành. Hãy đọc giấy phép đi kèm trước khi dùng."
+          }
+        }
+      }
+    },
+    "Tier": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân loại"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "风险分级"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "風險分級"
+          }
+        }
+      }
+    },
+    "Token imported and activated.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 已导入并激活。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 已匯入並啟用。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã nhập và kích hoạt Token."
+          }
+        }
+      }
+    },
     "Triggers when a message contains a keyword, whether you send it or receive it.\nPlays only on this phone. Restart WeChat after editing.": {
       "localizations": {
         "vi": {
@@ -9473,6 +12971,72 @@
         }
       }
     },
+    "Try another keyword or switch the filter chip above.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy thử từ khóa khác hoặc đổi bộ lọc phía trên."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请尝试更换关键词，或切换上方筛选标签。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請嘗試更換關鍵字，或切換上方篩選標籤。"
+          }
+        }
+      }
+    },
+    "Try clearing the search text or switching the filter above.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy xóa từ khóa tìm kiếm hoặc đổi bộ lọc phía trên."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请尝试清空搜索词，或切换上方的筛选条件。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請嘗試清空搜尋詞，或切換上方的篩選條件。"
+          }
+        }
+      }
+    },
+    "Turn on switches or read WeChat's local cache on the Lab tab first.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy đọc bộ đệm WeChat ở thẻ Tổng quan hoặc bật công tắc trước."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先在「概览」页读取微信缓存，或开启需要的实验开关。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先在「概覽」頁讀取微信快取，或開啟需要的實驗開關。"
+          }
+        }
+      }
+    },
     "Turned off %@ (%@): %lld/%lld accounts succeeded": {
       "localizations": {
         "vi": {
@@ -9535,6 +13099,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "關閉開關時會自動還原為首次修改前的原始狀態。"
+          }
+        }
+      }
+    },
+    "Turning a switch off restores the original state from before the first change. Reverse switches (target 0) automatically write back 1 when turned off.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tắt công tắc sẽ khôi phục trạng thái gốc trước lần sửa đầu tiên; công tắc đảo ngược (đích 0) sẽ tự ghi lại 1 khi tắt."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭开关会自动还原首次修改前的原始状态；反向开关（目标值 0）关闭时会自动回写 1。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關閉開關會自動還原首次修改前的原始狀態；反向開關（目標值 0）關閉時會自動回寫 1。"
           }
         }
       }
@@ -9627,6 +13213,28 @@
         }
       }
     },
+    "Unmodified": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa sửa"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未修改"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未修改"
+          }
+        }
+      }
+    },
     "Unrecognized config format. WCCC encrypted, Base64 and plain JSON are supported.": {
       "localizations": {
         "vi": {
@@ -9671,6 +13279,50 @@
         }
       }
     },
+    "Unverified": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa kiểm chứng"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待验证"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待驗證"
+          }
+        }
+      }
+    },
+    "Unverified & Diagnostics": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa kiểm chứng & Chẩn đoán"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待验证与系统诊断"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待驗證與系統診斷"
+          }
+        }
+      }
+    },
     "Use My Own Image": {
       "localizations": {
         "vi": {
@@ -9689,6 +13341,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "換成自選圖片"
+          }
+        }
+      }
+    },
+    "Use only devices and accounts you own or are authorized to manage. You are responsible for the changes you choose to apply.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅在你拥有或获得授权管理的设备和账号上使用，改动后果由你承担。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "僅在你擁有或獲得授權管理的裝置和帳號上使用，改動後果由你承擔。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ dùng trên thiết bị và tài khoản bạn sở hữu hoặc được phép quản lý. Bạn tự chịu trách nhiệm về thay đổi mình áp dụng."
           }
         }
       }
@@ -9777,6 +13451,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "校驗結果"
+          }
+        }
+      }
+    },
+    "Verified high-frequency interface and experience enhancements.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các cải tiến giao diện và trải nghiệm đã được kiểm chứng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经过实测验证的高频界面改版与日常体验增强。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "經過實測驗證的高頻介面改版與日常體驗增強。"
           }
         }
       }
@@ -9935,6 +13631,28 @@
         }
       }
     },
+    "WCLab Written": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Do WCLab ghi"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WCLab 写入"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WCLab 寫入"
+          }
+        }
+      }
+    },
     "WCLab hasn't changed this feature, so there's nothing to restore.": {
       "localizations": {
         "vi": {
@@ -10001,6 +13719,50 @@
         }
       }
     },
+    "WeChat 8.0.81 Extended · %lld Experiments": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bản mở rộng WeChat 8.0.81 · %lld thử nghiệm"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "微信 8.0.81 扩展版 · 内置 %lld 项实验"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "微信 8.0.81 擴充版 · 內建 %lld 項實驗"
+          }
+        }
+      }
+    },
+    "WeChat 8.0.81 Modules": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mô-đun WeChat 8.0.81"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "微信 8.0.81 功能模块"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "微信 8.0.81 功能模組"
+          }
+        }
+      }
+    },
     "WeChat Container": {
       "localizations": {
         "vi": {
@@ -10019,6 +13781,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "微信容器"
+          }
+        }
+      }
+    },
+    "WeChat Lab": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "微信实验室"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "微信實驗室"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phòng thí nghiệm WeChat"
           }
         }
       }
@@ -10089,6 +13873,72 @@
         }
       }
     },
+    "Welcome": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "欢迎"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歡迎"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chào mừng"
+          }
+        }
+      }
+    },
+    "Welcome to FuckWeChat": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chào mừng đến với FuckWeChat"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "欢迎使用 FuckWeChat"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歡迎使用 FuckWeChat"
+          }
+        }
+      }
+    },
+    "Welcome to WCLab": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "欢迎使用 WCLab"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歡迎使用 WCLab"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chào mừng đến với WCLab"
+          }
+        }
+      }
+    },
     "With TrollStore, install the .tipa to read and write the WeChat container directly. When sideloading, install the .ipa, which uses worse_query.": {
       "localizations": {
         "vi": {
@@ -10107,6 +13957,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "巨魔裝 .tipa 直接讀寫微信容器；側載裝 .ipa 走 worse_query。"
+          }
+        }
+      }
+    },
+    "With TrollStore, install the .tipa to read and write the WeChat container directly. When sideloading, install the .ipa: it defaults to hotd0g, which needs no App Group, and falls back to worse_query.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "巨魔用户装 .tipa 可以直接读写微信容器。侧载装 .ipa：默认 hotd0g，不需要 App Group，失败会退回 worse_query。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "巨魔使用者裝 .tipa 可以直接讀寫微信容器。側載裝 .ipa：預設 hotd0g，不需要 App Group，失敗會退回 worse_query。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Người dùng TrollStore cài .tipa để đọc/ghi trực tiếp vùng chứa WeChat. Bản sideload cài .ipa: mặc định hotd0g, không cần App Group, sẽ tự lùi về worse_query."
           }
         }
       }
@@ -10375,6 +14247,28 @@
         }
       }
     },
+    "Writing remote catalogs always uses Merge mode and automatically skips features marked \"Keep Default\" unless re-enabled in Batch Write Filter.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ghi danh sách từ xa luôn dùng chế độ Gộp và tự động bỏ qua các mục “Giữ mặc định”."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远程清单写入固定采用合并模式，且默认自动跳过所有标注「建议保持原状」的项目（可在批量写入过滤中调整）。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "遠端清單寫入固定採用合併模式，且預設自動跳過所有標註「建議保持原狀」的項目（可在批次寫入過濾中調整）。"
+          }
+        }
+      }
+    },
     "Written by WCLab (%lld)": {
       "localizations": {
         "vi": {
@@ -10481,6 +14375,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "寫入 clicfg_ios26_redesign_enabled = 1 並校驗通過"
+          }
+        }
+      }
+    },
+    "Wrote dynacfg %@ = %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã ghi dynacfg %1$@ = %2$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已写入动态配置 %1$@ = %2$@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已寫入動態設定 %1$@ = %2$@"
           }
         }
       }
@@ -10877,6 +14793,138 @@
           "stringUnit": {
             "state": "translated",
             "value": "已定位"
+          }
+        }
+      }
+    },
+    "hotd0g asks siriactionsd to resolve a forged File Provider bookmark. It needs no App Group, so it also works when sideloading.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g 让 siriactionsd 解析伪造的 File Provider 书签，不需要 App Group，所以自签名也能用。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g 讓 siriactionsd 解析偽造的 File Provider 書籤，不需要 App Group，所以自簽也能用。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g nhờ siriactionsd phân giải một bookmark File Provider giả, không cần App Group nên bản tự ký cũng dùng được."
+          }
+        }
+      }
+    },
+    "hotd0g bootstraps through iCloud Drive, so keep iCloud Drive available on the device. worse_query was fixed from iOS 27.3 beta 2.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g 靠 iCloud Drive 做引导，设备上要能用到 iCloud Drive。worse_query 从 iOS 27.3 beta 2 起被修。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g 靠 iCloud Drive 做引導，裝置上要能用到 iCloud Drive。worse_query 從 iOS 27.3 beta 2 起被修。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g dùng iCloud Drive để khởi tạo, hãy đảm bảo iCloud Drive dùng được trên máy. worse_query đã bị vá từ iOS 27.3 beta 2."
+          }
+        }
+      }
+    },
+    "hotd0g needs no App Group and reaches the WeChat container": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g 不需要 App Group，能直接到微信容器"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g 不需要 App Group，能直接到微信容器"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g không cần App Group và truy cập trực tiếp vùng chứa WeChat"
+          }
+        }
+      }
+    },
+    "hotd0g needs no App Group and reaches the WeChat container and Media; it is the default. worse_query goes through an App Group container query and is fixed from iOS 27.3 beta 2. The other one is still tried as a fallback.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g 不需要 App Group，能到微信容器和 Media，是默认通道；worse_query 走 App Group 容器查询，从 iOS 27.3 beta 2 起被修。没选中的那条仍会自动兜底。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g 不需要 App Group，能到微信容器和 Media，是預設通道；worse_query 走 App Group 容器查詢，從 iOS 27.3 beta 2 起被修。沒選中的那條仍會自動備援。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g không cần App Group, tới được vùng chứa WeChat và Media, là mặc định; worse_query dùng truy vấn vùng chứa App Group và đã bị vá từ iOS 27.3 beta 2. Cách còn lại vẫn được thử làm dự phòng."
+          }
+        }
+      }
+    },
+    "hotd0g needs no App Group and reaches the WeChat container directly. worse_query goes through an App Group container query and stops working from iOS 27.3 beta 2; whichever is not selected is still tried as a fallback.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g 不需要 App Group，能直接到微信容器；worse_query 走 App Group 容器查询，从 iOS 27.3 beta 2 起失效。没选中的那条仍会自动兜底。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g 不需要 App Group，能直接到微信容器；worse_query 走 App Group 容器查詢，從 iOS 27.3 beta 2 起失效。沒選中的那條仍會自動備援。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hotd0g không cần App Group và truy cập trực tiếp vùng chứa WeChat; worse_query dùng truy vấn vùng chứa App Group và hỏng từ iOS 27.3 beta 2. Cách còn lại vẫn được thử làm dự phòng."
+          }
+        }
+      }
+    },
+    "iOS 15.0 and later": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 15.0 及更高版本"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 15.0 及以上版本"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 15.0 trở lên"
           }
         }
       }
@@ -11299,6 +15347,28 @@
         }
       }
     },
+    "worse_query (App Group container query) can be selected in About ▸ Sandbox, and is still tried as a fallback.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "worse_query（App Group 容器查询）可以在「关于 → 沙盒」里切换，另一条仍会自动兜底。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "worse_query（App Group 容器查詢）可以在「關於 → 沙盒」裡切換，另一條仍會自動備援。"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "worse_query (truy vấn vùng chứa App Group) có thể chọn trong Giới thiệu ▸ Hộp cát, và vẫn được thử làm phương án dự phòng."
+          }
+        }
+      }
+    },
     "worse_query Compatibility": {
       "localizations": {
         "vi": {
@@ -11343,292 +15413,6 @@
         }
       }
     },
-    "Welcome to WCLab": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "欢迎使用 WCLab"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "歡迎使用 WCLab"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chào mừng đến với WCLab"
-          }
-        }
-      }
-    },
-    "WeChat Lab": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "微信实验室"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "微信實驗室"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Phòng thí nghiệm WeChat"
-          }
-        }
-      }
-    },
-    "Welcome": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "欢迎"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "歡迎"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chào mừng"
-          }
-        }
-      }
-    },
-    "I Understand, Continue": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "我已了解，继续"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "我已瞭解，繼續"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tôi đã hiểu, tiếp tục"
-          }
-        }
-      }
-    },
-    "Disclaimer": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "免责声明"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "免責聲明"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tuyên bố miễn trừ trách nhiệm"
-          }
-        }
-      }
-    },
-    "Exploit": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "利用链"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "利用鏈"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chuỗi khai thác"
-          }
-        }
-      }
-    },
-    "Sandbox Settings": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "沙盒设置"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "沙盒設定"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cài đặt hộp cát"
-          }
-        }
-      }
-    },
-    "Default": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "默认"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "預設"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mặc định"
-          }
-        }
-      }
-    },
-    "App Group": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "App Group"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "App Group"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "App Group"
-          }
-        }
-      }
-    },
-    "App Group unavailable (not needed by hotd0g)": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "App Group 不可用（hotd0g 不需要它）"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "App Group 不可用（hotd0g 不需要它）"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "App Group không khả dụng (hotd0g không cần)"
-          }
-        }
-      }
-    },
-    "Exploit switched to %@": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "利用链已切换为 %@"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "利用鏈已切換為 %@"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đã chuyển chuỗi khai thác sang %@"
-          }
-        }
-      }
-    },
-    "iOS 15.0 and later": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iOS 15.0 及更高版本"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iOS 15.0 及以上版本"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iOS 15.0 trở lên"
-          }
-        }
-      }
-    },
-    "hotd0g needs no App Group and reaches the WeChat container": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g 不需要 App Group，能直接到微信容器"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g 不需要 App Group，能直接到微信容器"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g không cần App Group và truy cập trực tiếp vùng chứa WeChat"
-          }
-        }
-      }
-    },
     "worse_query stays available as a fallback": {
       "localizations": {
         "zh-Hans": {
@@ -11647,556 +15431,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "worse_query vẫn là phương án dự phòng"
-          }
-        }
-      }
-    },
-    "hotd0g bootstraps through iCloud Drive, so keep iCloud Drive available on the device. worse_query was fixed from iOS 27.3 beta 2.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g 靠 iCloud Drive 做引导，设备上要能用到 iCloud Drive。worse_query 从 iOS 27.3 beta 2 起被修。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g 靠 iCloud Drive 做引導，裝置上要能用到 iCloud Drive。worse_query 從 iOS 27.3 beta 2 起被修。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g dùng iCloud Drive để khởi tạo, hãy đảm bảo iCloud Drive dùng được trên máy. worse_query đã bị vá từ iOS 27.3 beta 2."
-          }
-        }
-      }
-    },
-    "hotd0g asks siriactionsd to resolve a forged File Provider bookmark. It needs no App Group, so it also works when sideloading.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g 让 siriactionsd 解析伪造的 File Provider 书签，不需要 App Group，所以自签名也能用。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g 讓 siriactionsd 解析偽造的 File Provider 書籤，不需要 App Group，所以自簽也能用。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g nhờ siriactionsd phân giải một bookmark File Provider giả, không cần App Group nên bản tự ký cũng dùng được."
-          }
-        }
-      }
-    },
-    "worse_query (App Group container query) can be selected in About ▸ Sandbox, and is still tried as a fallback.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "worse_query（App Group 容器查询）可以在「关于 → 沙盒」里切换，另一条仍会自动兜底。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "worse_query（App Group 容器查詢）可以在「關於 → 沙盒」裡切換，另一條仍會自動備援。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "worse_query (truy vấn vùng chứa App Group) có thể chọn trong Giới thiệu ▸ Hộp cát, và vẫn được thử làm phương án dự phòng."
-          }
-        }
-      }
-    },
-    "System access and available features vary by OS version, device and signing.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "系统访问能力和可用功能随系统版本、设备和签名方式而不同。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "系統存取能力和可用功能隨系統版本、裝置和簽名方式而不同。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Khả năng truy cập hệ thống và tính năng có sẵn tuỳ phiên bản hệ điều hành, thiết bị và cách ký."
-          }
-        }
-      }
-    },
-    "Changes are written to WeChat's own experiment cache. Quit WeChat completely before writing, and back up before you start.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "改动写进微信自己的实验缓存。写入前请彻底退出微信，并先做好备份。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "改動寫進微信自己的實驗快取。寫入前請徹底退出微信，並先做好備份。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thay đổi được ghi vào bộ nhớ đệm thử nghiệm của chính WeChat. Hãy thoát hẳn WeChat trước khi ghi và sao lưu trước."
-          }
-        }
-      }
-    },
-    "Locking the cache stops WeChat from writing its experiment table back. Unlock it once the feature works, so WeChat can sync normally again.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "锁定缓存会阻止微信把实验表写回。确认功能生效后请解锁，让微信恢复正常同步。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "鎖定快取會阻止微信把實驗表寫回。確認功能生效後請解鎖，讓微信恢復正常同步。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Khoá bộ nhớ đệm ngăn WeChat ghi đè lại bảng thử nghiệm. Hãy mở khoá khi tính năng đã chạy, để WeChat đồng bộ lại bình thường."
-          }
-        }
-      }
-    },
-    "Some experiments can change WeChat's behaviour or cause instability. Revert the switch if anything goes wrong.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "有些实验会改变微信的行为或导致不稳定，出问题就把开关关掉还原。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "有些實驗會改變微信的行為或導致不穩定，出問題就把開關關掉還原。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Một số thử nghiệm có thể đổi hành vi WeChat hoặc gây bất ổn. Hãy tắt lại nếu có vấn đề."
-          }
-        }
-      }
-    },
-    "Use only devices and accounts you own or are authorized to manage. You are responsible for the changes you choose to apply.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "仅在你拥有或获得授权管理的设备和账号上使用，改动后果由你承担。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "僅在你擁有或獲得授權管理的裝置和帳號上使用，改動後果由你承擔。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chỉ dùng trên thiết bị và tài khoản bạn sở hữu hoặc được phép quản lý. Bạn tự chịu trách nhiệm về thay đổi mình áp dụng."
-          }
-        }
-      }
-    },
-    "This software is provided without warranty. Read the included license before use.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "本软件不提供任何担保，使用前请阅读随附的许可证。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "本軟體不提供任何擔保，使用前請閱讀隨附的許可證。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Phần mềm không kèm bảo hành. Hãy đọc giấy phép đi kèm trước khi dùng."
-          }
-        }
-      }
-    },
-    "Enjoying WCLab?": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "喜欢 WCLab 吗？"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "喜歡 WCLab 嗎？"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bạn thấy WCLab hữu ích chứ?"
-          }
-        }
-      }
-    },
-    "If WCLab is useful to you, a GitHub star helps a lot.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "如果 WCLab 对你有帮助，去 GitHub 点个 star 会很有帮助。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "如果 WCLab 對你有幫助，去 GitHub 點個 star 會很有幫助。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nếu WCLab hữu ích, một star trên GitHub sẽ giúp ích rất nhiều."
-          }
-        }
-      }
-    },
-    "Star on GitHub": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "去 GitHub 点 Star"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "去 GitHub 點 Star"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Star trên GitHub"
-          }
-        }
-      }
-    },
-    "hotd0g needs no App Group and reaches the WeChat container directly. worse_query goes through an App Group container query and stops working from iOS 27.3 beta 2; whichever is not selected is still tried as a fallback.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g 不需要 App Group，能直接到微信容器；worse_query 走 App Group 容器查询，从 iOS 27.3 beta 2 起失效。没选中的那条仍会自动兜底。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g 不需要 App Group，能直接到微信容器；worse_query 走 App Group 容器查詢，從 iOS 27.3 beta 2 起失效。沒選中的那條仍會自動備援。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g không cần App Group và truy cập trực tiếp vùng chứa WeChat; worse_query dùng truy vấn vùng chứa App Group và hỏng từ iOS 27.3 beta 2. Cách còn lại vẫn được thử làm dự phòng."
-          }
-        }
-      }
-    },
-    "hotd0g needs no App Group and reaches the WeChat container and Media; it is the default. worse_query goes through an App Group container query and is fixed from iOS 27.3 beta 2. The other one is still tried as a fallback.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g 不需要 App Group，能到微信容器和 Media，是默认通道；worse_query 走 App Group 容器查询，从 iOS 27.3 beta 2 起被修。没选中的那条仍会自动兜底。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g 不需要 App Group，能到微信容器和 Media，是預設通道；worse_query 走 App Group 容器查詢，從 iOS 27.3 beta 2 起被修。沒選中的那條仍會自動備援。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "hotd0g không cần App Group, tới được vùng chứa WeChat và Media, là mặc định; worse_query dùng truy vấn vùng chứa App Group và đã bị vá từ iOS 27.3 beta 2. Cách còn lại vẫn được thử làm dự phòng."
-          }
-        }
-      }
-    },
-    "With TrollStore, install the .tipa to read and write the WeChat container directly. When sideloading, install the .ipa: it defaults to hotd0g, which needs no App Group, and falls back to worse_query.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "巨魔用户装 .tipa 可以直接读写微信容器。侧载装 .ipa：默认 hotd0g，不需要 App Group，失败会退回 worse_query。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "巨魔使用者裝 .tipa 可以直接讀寫微信容器。側載裝 .ipa：預設 hotd0g，不需要 App Group，失敗會退回 worse_query。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Người dùng TrollStore cài .tipa để đọc/ghi trực tiếp vùng chứa WeChat. Bản sideload cài .ipa: mặc định hotd0g, không cần App Group, sẽ tự lùi về worse_query."
-          }
-        }
-      }
-    },
-    "Sandbox Token": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "沙盒 Token"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "沙盒 Token"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Token hộp cát"
-          }
-        }
-      }
-    },
-    "Paste Token from Clipboard": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "从剪贴板粘贴 Token"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "從剪貼簿貼上 Token"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dán Token từ bảng nhớ tạm"
-          }
-        }
-      }
-    },
-    "Clear Imported Tokens": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "清除已导入 Token"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "清除已匯入 Token"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Xoá Token đã nhập"
-          }
-        }
-      }
-    },
-    "Activation Helper": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "激活助手"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "啟用助手"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Trình kích hoạt"
-          }
-        }
-      }
-    },
-    "Paste a sandbox token copied from Facet or YangJiiii/blobswap (hotd0g helper) so WCLab can run with any Bundle ID without needing the exact profile App ID.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "粘贴从 Facet 或 YangJiiii/blobswap（hotd0g 激活助手）复制的沙盒 Token，即可让 WCLab 使用任意 Bundle ID 侧载运行，无需占用证书绑定的精确 App ID。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "貼上從 Facet 或 YangJiiii/blobswap（hotd0g 啟用助手）複製的沙盒 Token，即可讓 WCLab 使用任意 Bundle ID 側載執行，無需佔用憑證綁定的精確 App ID。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dán token hộp cát sao chép từ Facet hoặc YangJiiii/blobswap (trình kích hoạt hotd0g) để WCLab chạy với bất kỳ Bundle ID nào mà không cần đúng App ID của chứng chỉ."
-          }
-        }
-      }
-    },
-    "Active Token Paths": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已生效路径"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已生效路徑"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đường dẫn Token đang hoạt động"
-          }
-        }
-      }
-    },
-    "Imported tokens cleared.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已清除导入的 Token。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已清除匯入的 Token。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đã xoá các Token đã nhập."
-          }
-        }
-      }
-    },
-    "Clipboard is empty.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "剪贴板为空。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "剪貼簿為空。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bảng nhớ tạm trống."
-          }
-        }
-      }
-    },
-    "Token imported and activated.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Token 已导入并激活。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Token 已匯入並啟用。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Đã nhập và kích hoạt Token."
-          }
-        }
-      }
-    },
-    "Invalid or expired sandbox token.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "无效或已失效的沙盒 Token。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "無效或已失效的沙盒 Token。"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Token hộp cát không hợp lệ hoặc đã hết hạn."
           }
         }
       }

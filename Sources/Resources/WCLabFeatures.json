@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797263003,
+  "timestamp": 1798376400,
   "categories": [
     {
       "id": "visual",
@@ -78,6 +78,374 @@
         },
         "vi": {
           "title": "Đang thử nghiệm"
+        }
+      }
+    },
+    {
+      "id": "wx81_home",
+      "title": "首页与通知",
+      "symbol": "house",
+      "i18n": {
+        "en": {
+          "title": "Home & Notifications"
+        },
+        "zh-Hant": {
+          "title": "首頁與通知"
+        },
+        "vi": {
+          "title": "Trang chủ & Thông báo"
+        }
+      }
+    },
+    {
+      "id": "wx81_messages",
+      "title": "聊天与转发",
+      "symbol": "message",
+      "i18n": {
+        "en": {
+          "title": "Messages & Forwarding"
+        },
+        "zh-Hant": {
+          "title": "聊天與轉發"
+        },
+        "vi": {
+          "title": "Tin nhắn & Chuyển tiếp"
+        }
+      }
+    },
+    {
+      "id": "wx81_groups",
+      "title": "群聊与联系人",
+      "symbol": "person.2",
+      "i18n": {
+        "en": {
+          "title": "Groups & Contacts"
+        },
+        "zh-Hant": {
+          "title": "群聊與聯絡人"
+        },
+        "vi": {
+          "title": "Nhóm & Danh bạ"
+        }
+      }
+    },
+    {
+      "id": "wx81_alarm",
+      "title": "提醒与闹钟",
+      "symbol": "alarm",
+      "i18n": {
+        "en": {
+          "title": "Reminders & Alarms"
+        },
+        "zh-Hant": {
+          "title": "提醒與鬧鐘"
+        },
+        "vi": {
+          "title": "Nhắc nhở & Báo thức"
+        }
+      }
+    },
+    {
+      "id": "wx81_search",
+      "title": "搜索与翻译",
+      "symbol": "magnifyingglass",
+      "i18n": {
+        "en": {
+          "title": "Search & Translation"
+        },
+        "zh-Hant": {
+          "title": "搜尋與翻譯"
+        },
+        "vi": {
+          "title": "Tìm kiếm & Dịch"
+        }
+      }
+    },
+    {
+      "id": "wx81_call",
+      "title": "语音与视频通话",
+      "symbol": "phone",
+      "i18n": {
+        "en": {
+          "title": "Voice & Video Calls"
+        },
+        "zh-Hant": {
+          "title": "語音與視訊通話"
+        },
+        "vi": {
+          "title": "Cuộc gọi thoại & Video"
+        }
+      }
+    },
+    {
+      "id": "wx81_talk",
+      "title": "录音与转文字",
+      "symbol": "waveform",
+      "i18n": {
+        "en": {
+          "title": "Voice & Transcription"
+        },
+        "zh-Hant": {
+          "title": "錄音與轉文字"
+        },
+        "vi": {
+          "title": "Ghi âm & Chuyển văn bản"
+        }
+      }
+    },
+    {
+      "id": "wx81_dictate",
+      "title": "听写与方言",
+      "symbol": "mic",
+      "i18n": {
+        "en": {
+          "title": "Dictation & Dialects"
+        },
+        "zh-Hant": {
+          "title": "聽寫與方言"
+        },
+        "vi": {
+          "title": "Đọc chính tả & Phương ngữ"
+        }
+      }
+    },
+    {
+      "id": "wx81_camera",
+      "title": "相机与扫一扫",
+      "symbol": "camera",
+      "i18n": {
+        "en": {
+          "title": "Camera & Scan"
+        },
+        "zh-Hant": {
+          "title": "相機與掃一掃"
+        },
+        "vi": {
+          "title": "Máy ảnh & Quét mã"
+        }
+      }
+    },
+    {
+      "id": "wx81_album",
+      "title": "相册与图片编辑",
+      "symbol": "photo",
+      "i18n": {
+        "en": {
+          "title": "Albums & Photo Edit"
+        },
+        "zh-Hant": {
+          "title": "相簿與圖片編輯"
+        },
+        "vi": {
+          "title": "Album & Sửa ảnh"
+        }
+      }
+    },
+    {
+      "id": "wx81_emoji",
+      "title": "表情管理",
+      "symbol": "face.smiling",
+      "i18n": {
+        "en": {
+          "title": "Stickers"
+        },
+        "zh-Hant": {
+          "title": "表情管理"
+        },
+        "vi": {
+          "title": "Nhãn dán"
+        }
+      }
+    },
+    {
+      "id": "wx81_ai",
+      "title": "问小微",
+      "symbol": "sparkles",
+      "i18n": {
+        "en": {
+          "title": "Ask Xiaowei AI"
+        },
+        "zh-Hant": {
+          "title": "問小微"
+        },
+        "vi": {
+          "title": "Hỏi Xiaowei AI"
+        }
+      }
+    },
+    {
+      "id": "wx81_fav",
+      "title": "收藏与笔记",
+      "symbol": "bookmark",
+      "i18n": {
+        "en": {
+          "title": "Favorites & Notes"
+        },
+        "zh-Hant": {
+          "title": "收藏與筆記"
+        },
+        "vi": {
+          "title": "Yêu thích & Ghi chú"
+        }
+      }
+    },
+    {
+      "id": "wx81_mom",
+      "title": "朋友圈与实况照片",
+      "symbol": "photo.on.rectangle",
+      "i18n": {
+        "en": {
+          "title": "Moments & Live Photos"
+        },
+        "zh-Hant": {
+          "title": "朋友圈與原況照片"
+        },
+        "vi": {
+          "title": "Khoảnh khắc & Live Photo"
+        }
+      }
+    },
+    {
+      "id": "wx81_status",
+      "title": "微信状态",
+      "symbol": "person.crop.circle",
+      "i18n": {
+        "en": {
+          "title": "WeChat Status"
+        },
+        "zh-Hant": {
+          "title": "微信狀態"
+        },
+        "vi": {
+          "title": "Trạng thái WeChat"
+        }
+      }
+    },
+    {
+      "id": "wx81_video",
+      "title": "视频号与直播",
+      "symbol": "play.rectangle",
+      "i18n": {
+        "en": {
+          "title": "Channels & Live"
+        },
+        "zh-Hant": {
+          "title": "影音號與直播"
+        },
+        "vi": {
+          "title": "Channels & Phát trực tiếp"
+        }
+      }
+    },
+    {
+      "id": "wx81_backup",
+      "title": "存储与迁移",
+      "symbol": "externaldrive",
+      "i18n": {
+        "en": {
+          "title": "Storage & Migration"
+        },
+        "zh-Hant": {
+          "title": "儲存與遷移"
+        },
+        "vi": {
+          "title": "Lưu trữ & Di chuyển"
+        }
+      }
+    },
+    {
+      "id": "wx81_new_everyday",
+      "title": "聊天、收藏与发现",
+      "symbol": "bubble.left.and.bubble.right",
+      "i18n": {
+        "en": {
+          "title": "Chats, Favorites & Discover"
+        },
+        "zh-Hant": {
+          "title": "聊天、收藏與發現"
+        },
+        "vi": {
+          "title": "Trò chuyện, Yêu thích & Khám phá"
+        }
+      }
+    },
+    {
+      "id": "wx81_new_finder",
+      "title": "视频号与秒剪",
+      "symbol": "play.rectangle",
+      "i18n": {
+        "en": {
+          "title": "Channels & Miaojian"
+        },
+        "zh-Hant": {
+          "title": "影音號與秒剪"
+        },
+        "vi": {
+          "title": "Channels & Miaojian"
+        }
+      }
+    },
+    {
+      "id": "wx81_new_live",
+      "title": "直播与镜头",
+      "symbol": "video",
+      "i18n": {
+        "en": {
+          "title": "Live & Camera"
+        },
+        "zh-Hant": {
+          "title": "直播與鏡頭"
+        },
+        "vi": {
+          "title": "Phát trực tiếp & Ống kính"
+        }
+      }
+    },
+    {
+      "id": "wx81_new_scan",
+      "title": "扫一扫与识别",
+      "symbol": "viewfinder",
+      "i18n": {
+        "en": {
+          "title": "Scan & Recognition"
+        },
+        "zh-Hant": {
+          "title": "掃一掃與辨識"
+        },
+        "vi": {
+          "title": "Quét & Nhận diện"
+        }
+      }
+    },
+    {
+      "id": "wx81_new_commerce",
+      "title": "广告与交易组件",
+      "symbol": "cart",
+      "i18n": {
+        "en": {
+          "title": "Ads & Commerce"
+        },
+        "zh-Hant": {
+          "title": "廣告與交易元件"
+        },
+        "vi": {
+          "title": "Quảng cáo & Thương mại"
+        }
+      }
+    },
+    {
+      "id": "wx81_new_tech",
+      "title": "系统、统计与诊断",
+      "symbol": "gearshape",
+      "i18n": {
+        "en": {
+          "title": "System, Telemetry & Diagnostics"
+        },
+        "zh-Hant": {
+          "title": "系統、統計與診斷"
+        },
+        "vi": {
+          "title": "Hệ thống, Thống kê & Chẩn đoán"
         }
       }
     }
@@ -920,7 +1288,7 @@
     {
       "id": "clicfg_inviter_user_all_member_can_see",
       "title": "群成员进群方式可见",
-      "desc": "非群主与管理员也可在群成员资料中查看邀请人或扫码进群方式。",
+      "desc": "非群主与管理员也可在群成员资料中查看进群方式与进群时间（8.0.79+）。",
       "category": "utility",
       "keys": [
         {
@@ -931,15 +1299,15 @@
       "i18n": {
         "en": {
           "title": "See How Members Joined",
-          "desc": "Members who aren't the owner or an admin can also see on a member's profile who invited them or whether they joined by QR code."
+          "desc": "Members who aren't the owner or an admin can also see how and when each member joined on their profile (8.0.79+)."
         },
         "zh-Hant": {
           "title": "群組成員入群方式可見",
-          "desc": "非群主與管理員也可在群組成員資料中查看邀請人或掃碼入群方式。"
+          "desc": "非群主與管理員也可在群組成員資料中查看入群方式與入群時間（8.0.79+）。"
         },
         "vi": {
           "title": "Xem cách thành viên vào nhóm",
-          "desc": "Thành viên không phải chủ nhóm hay quản trị viên cũng xem được người mời hoặc việc vào nhóm bằng mã QR trong hồ sơ thành viên."
+          "desc": "Thành viên không phải chủ nhóm hay quản trị viên cũng xem được cách thức và thời điểm vào nhóm trong hồ sơ thành viên (8.0.79+)."
         }
       }
     },
@@ -968,6 +1336,5213 @@
           "desc": "Tài khoản đăng ký ở Trung Quốc đại lục cũng tạo được mật mã trong “Bảo mật tài khoản”."
         }
       }
+    },
+    {
+      "id": "clicfg_c2c_sight_auto_macro_switch_function_enabled",
+      "title": "聊天拍摄：自动微距",
+      "category": "wx81_camera",
+      "desc": "可优先试用 · 开启写入 1。仅影响微信拍摄。需后置镜头、机型和拍摄模式支持微距。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_auto_macro_switch_function_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_zoom_factor_control_function_enabled",
+      "title": "聊天拍摄：变焦倍率控件（iOS 18 起）",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_zoom_factor_control_function_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_auto_macro_use_normal_session_enable",
+      "title": "聊天拍摄：普通拍摄会话使用自动微距",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_auto_macro_use_normal_session_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_opt_use_triple_camera",
+      "title": "聊天拍摄：双摄或三摄自动切换",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。针对聊天拍照，依赖镜头组合。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_use_triple_camera",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_camera_enable_auto_switch_camera_when_focusing",
+      "title": "对焦自动切镜头：iPhone 13 及以上分支",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。按微信的 isiPhone13OrAbove 判断选择配置。",
+      "keys": [
+        {
+          "key": "clicfg_camera_enable_auto_switch_camera_when_focusing",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_camera_enable_auto_switch_camera_when_focusing_others",
+      "title": "对焦自动切镜头：其他机型分支",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。用于未命中 iPhone 13 及以上分支的设备。",
+      "keys": [
+        {
+          "key": "clicfg_camera_enable_auto_switch_camera_when_focusing_others",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_lens_switch_transition_enable",
+      "title": "聊天拍摄：镜头切换过渡动画",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。只影响镜头切换时的画面过渡。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_lens_switch_transition_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_opt_lock_3a_enable",
+      "title": "聊天拍摄：拍照锁定对焦、曝光及白平衡",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_lock_3a_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_opt_focus_only_macro_mode_v1",
+      "title": "扫一扫：仅在微距模式下优化对焦",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅调整扫一扫对焦，不负责聊天拍照的微距按钮。",
+      "keys": [
+        {
+          "key": "clicfg_scan_opt_focus_only_macro_mode_v1",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_default_camera_opt_enable_auto_switch",
+      "title": "扫一扫：自动切换相机镜头",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。微信扫码时自动选择镜头。建议先单独测试，保留下一项原值。",
+      "keys": [
+        {
+          "key": "clicfg_scan_default_camera_opt_enable_auto_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_default_camera_opt_close_sys_auto_switch",
+      "title": "扫一扫：关闭系统自动切换镜头",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。打开此项会停用系统自动切镜头。与微信的自动选镜头分开控制。",
+      "keys": [
+        {
+          "key": "clicfg_scan_default_camera_opt_close_sys_auto_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voip_magnify_and_camera_zoom_ios",
+      "title": "视频通话：双指放大画面与相机变焦",
+      "category": "wx81_call",
+      "desc": "开启写入 1。受当前摄像头支持的变焦范围限制。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_voip_magnify_and_camera_zoom_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "VOIPCallType",
+      "title": "首页「+」通话项切换为视频通话",
+      "category": "wx81_home",
+      "desc": "开启写入 1。仅值 1 选择视频，显示列表还需 ID 4。列表为空时默认包含 4。",
+      "keys": [
+        {
+          "key": "VOIPCallType",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fts_search_box_long_press_ask_xiaowei_ios",
+      "title": "首页搜索框：长按语音入口",
+      "category": "wx81_search",
+      "desc": "开启写入 1。长按首页搜索框使用语音。提示文案由下一项控制。",
+      "keys": [
+        {
+          "key": "clicfg_fts_search_box_long_press_ask_xiaowei_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_global_search_voice_entry_style",
+      "title": "首页搜索框显示「可按住 找人发消息」",
+      "category": "wx81_search",
+      "desc": "开启写入 3。先启用首页搜索框长按语音入口，样式 3 才能显示此提示。",
+      "keys": [
+        {
+          "key": "clicfg_global_search_voice_entry_style",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_global_search_voice_entry_guide_enabled",
+      "title": "全局搜索语音入口引导",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_global_search_voice_entry_guide_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatroom_join_info_display_switch",
+      "title": "群成员资料显示进群时间和进群方式",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。进群时间和方式共用此键，显示内容取决于微信提供的数据。",
+      "keys": [
+        {
+          "key": "clicfg_chatroom_join_info_display_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_schedule_v3",
+      "title": "聊天消息新版「设置提醒」面板",
+      "category": "wx81_alarm",
+      "desc": "可优先试用 · 开启写入 1。想编辑或重复设置提醒，可先试这项。改动后重新启动微信。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_enable_schedule_v3",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_schedule_alarm",
+      "title": "设置提醒：使用闹钟提醒我（iOS 26 起）",
+      "category": "wx81_alarm",
+      "desc": "开启写入 1。需新版提醒面板与 iOS 26 或更高版本。首次使用要授权系统闹钟。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_enable_schedule_alarm",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_schedule_new",
+      "title": "提醒管理页显示「新建提醒」",
+      "category": "wx81_alarm",
+      "desc": "开启写入 1。需新版提醒面板。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_enable_schedule_new",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_schedule_repeat_alarm",
+      "title": "重复提醒：使用系统闹钟（iOS 26 起）",
+      "category": "wx81_alarm",
+      "desc": "开启写入 1。需同时支持重复提醒和系统闹钟。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_enable_schedule_repeat_alarm",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_audio_optimize_enable",
+      "title": "聊天拍摄：快门与拍摄音频优化",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_audio_optimize_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_capture_config_report_enable",
+      "title": "聊天拍摄：采集配置统计",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。涉及诊断、内部流程或迁移，日常使用建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_capture_config_report_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_capture_tombstone_enable",
+      "title": "聊天拍摄：异常退出诊断记录",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。涉及诊断、内部流程或迁移，日常使用建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_capture_tombstone_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_exclude_sightfacade_singleton",
+      "title": "聊天拍摄：使用独立拍摄实例",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_exclude_sightfacade_singleton",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_force_takepictureopt",
+      "title": "聊天拍摄：强制使用拍照优化流程",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。涉及诊断、内部流程或迁移，日常使用建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_force_takepictureopt",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_photo_opt_freeze_frame_quick_return_en",
+      "title": "聊天拍摄：拍照后定格画面并快速返回",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_photo_opt_freeze_frame_quick_return_en",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_photo_return_hold_frame_enable",
+      "title": "聊天拍摄：返回时暂留上一帧",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_photo_return_hold_frame_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_ask_xiaowei",
+      "title": "拍照后显示「问小微」入口",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_ask_xiaowei",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_ask_xiaowei_label",
+      "title": "拍照后「问小微」的调试标签",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。调试标签。日常使用建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_ask_xiaowei_label",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_fallback_enable",
+      "title": "聊天拍摄：拍照异常时改用备用流程",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_fallback_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_first",
+      "title": "聊天拍摄：优先执行拍照流程",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_first",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_opt_save_original_enable",
+      "title": "聊天拍摄：保存原始照片",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_save_original_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_opt_use_4k_enable",
+      "title": "聊天拍摄：使用 4K 采集预设",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_use_4k_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_opt_use_new_api_enable",
+      "title": "聊天拍摄：使用新版拍照接口",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_use_new_api_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_opt_ws_enable",
+      "title": "聊天拍摄：拍照 WS 优化",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_opt_ws_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_prepare_enable",
+      "title": "聊天拍摄：提前准备拍照流程",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_prepare_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_photo_use_highest_resolution_enable",
+      "title": "聊天拍摄：尝试使用相机最高照片分辨率",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_photo_use_highest_resolution_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_video_opt_enable_1080p",
+      "title": "聊天拍摄：1080p 视频",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_video_opt_enable_1080p",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_c2c_sight_take_video_opt_use_original_enable",
+      "title": "聊天拍摄：使用原始录制视频",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_c2c_sight_take_video_opt_use_original_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_camera_enable_finder_pro_mode",
+      "title": "视频号：相机专业模式",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_camera_enable_finder_pro_mode",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_camera_enable_pro_mode",
+      "title": "相机专业模式（按场景判断）",
+      "category": "wx81_camera",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_camera_enable_pro_mode",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_album_cache_enable_ios",
+      "title": "iOS 相册缓存",
+      "category": "wx81_album",
+      "desc": "开启写入 1。仅确认按布尔值读取，效果待验证。建议保持原状。",
+      "keys": [
+        {
+          "key": "clicfg_album_cache_enable_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_album_send_batch_session_refresh",
+      "title": "相册批量发送时合并刷新会话",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_album_send_batch_session_refresh",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_album_send_cached_video_thumb",
+      "title": "从相册发送视频时使用缓存缩略图",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_album_send_cached_video_thumb",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_album_send_concurrent_videoinfo",
+      "title": "从相册发送时并行准备视频信息",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_album_send_concurrent_videoinfo",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_album_send_defer_image_compress",
+      "title": "相册发送时延后压缩图片",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_album_send_defer_image_compress",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_album_send_defer_select_fetch",
+      "title": "相册发送时延后读取所选素材",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_album_send_defer_select_fetch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_album_send_defer_video_fetch",
+      "title": "相册发送时延后读取视频",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_album_send_defer_video_fetch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_album_send_instant_dismiss",
+      "title": "从相册发送后立即关闭选择面板",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_album_send_instant_dismiss",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_album_send_precompute_masked_thumb",
+      "title": "相册发送前预生成带遮罩的缩略图",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_album_send_precompute_masked_thumb",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_album_send_suspend_upload_while_inserting",
+      "title": "插入相册消息时暂停上传",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_album_send_suspend_upload_while_inserting",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_album_swipe_confirm_enable",
+      "title": "滑动关闭相册选择页时要求确认",
+      "category": "wx81_album",
+      "desc": "开启写入 1。MMAssetPickerController 判断是否需要确认。",
+      "keys": [
+        {
+          "key": "clicfg_album_swipe_confirm_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ipad_multiwindow_ios26_enable",
+      "title": "iPadOS 26 多窗口",
+      "category": "wx81_home",
+      "desc": "开启写入 1。仅适用于支持多窗口的 iPad。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ipad_multiwindow_ios26_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ipad_main_window_inactive_notification_enable",
+      "title": "iPad 主窗口未激活时显示通知",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ipad_main_window_inactive_notification_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_notification_enable_multi_level_ios",
+      "title": "iOS 分级通知",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_notification_enable_multi_level_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_setting_device_version_preview",
+      "title": "设置页预览设备版本",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_enable_setting_device_version_preview",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_main_session_aggregation_longpress",
+      "title": "首页长按会话聚合入口",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_main_session_aggregation_longpress",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_unread_aggregation_filter_enable",
+      "title": "首页筛选聚合的未读聊天",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_unread_aggregation_filter_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_message_box_session_top_enable",
+      "title": "会话盒子置顶",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_message_box_session_top_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_homepage_top_righe_add_note_entry",
+      "title": "首页「+」菜单添加笔记入口",
+      "category": "wx81_home",
+      "desc": "开启写入 1。还需微信支持新版笔记编辑模式。",
+      "keys": [
+        {
+          "key": "clicfg_homepage_top_righe_add_note_entry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_global_search_native_teach_v2",
+      "title": "全局搜索新版原生引导页",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_global_search_native_teach_v2",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_fts_home_image_msg_search_enabled",
+      "title": "首页搜索聊天中的图片消息",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按字符串的 boolValue 判断，另有配置来源。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ios_fts_home_image_msg_search_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_fts_feature_revamp_enabled",
+      "title": "搜索结果中的功能分区改版",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_fts_feature_revamp_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_fts_biz_merge_section_enabled",
+      "title": "搜索结果合并公众号分区",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_fts_biz_merge_section_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_fts_weclaw_msg_search_enabled",
+      "title": "搜索 WeClaw 机器人消息",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_fts_weclaw_msg_search_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_fts_enable_multi_msg_show_details",
+      "title": "搜索结果展开多条消息详情",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_fts_enable_multi_msg_show_details",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_global_search_hot_search_enable",
+      "title": "全局搜索显示热搜",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_global_search_hot_search_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_global_search_new_voice_v3_can_local_search",
+      "title": "新版语音搜索支持本地搜索",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_global_search_new_voice_v3_can_local_search",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_global_search_new_voice_v3_search_bar_top",
+      "title": "新版语音搜索框放在顶部",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_global_search_new_voice_v3_search_bar_top",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_global_search_show_ai_search",
+      "title": "全局搜索显示 AI 搜索",
+      "category": "wx81_search",
+      "desc": "开启写入 1。当前值 2 代表关闭。WCLab 可能仍显示已开启，请以下方数值为准。",
+      "keys": [
+        {
+          "key": "clicfg_ios_global_search_show_ai_search",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_global_search_show_list_icon",
+      "title": "全局搜索结果显示列表图标",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_global_search_show_list_icon",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_global_search_show_timeline_result",
+      "title": "全局搜索显示朋友圈结果",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_global_search_show_timeline_result",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_global_search_use_img_search",
+      "title": "全局搜索支持以图搜图",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_global_search_use_img_search",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_local_search_aihistory_enabled",
+      "title": "本地搜索 AI 历史记录",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_local_search_aihistory_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_local_search_setting_enabled",
+      "title": "本地搜索微信设置项",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_local_search_setting_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_local_search_weshop_enabled",
+      "title": "本地搜索微信小店",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_local_search_weshop_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_websearch_duo_new_style",
+      "title": "搜索页新版 Duo 样式",
+      "category": "wx81_search",
+      "desc": "开启写入 1。FTSWebSearchMgr 读取布尔值，默认开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ios_websearch_duo_new_style",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_websearch_teach_flutter",
+      "title": "搜索引导页使用 Flutter 界面",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ios_websearch_teach_flutter",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_websearch_always_show_cancel_button",
+      "title": "网页搜索始终显示取消按钮",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_websearch_always_show_cancel_button",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_webview_select_text_translate",
+      "title": "网页中选中文字后翻译",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_webview_select_text_translate",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_search_use_new_voice_input",
+      "title": "搜索页新版语音输入",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_search_use_new_voice_input",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_search_green_mic_ios",
+      "title": "搜索页绿色麦克风入口",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_search_green_mic_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_search_comment_use_auto_load_emojis_ios",
+      "title": "搜索评论时自动加载表情",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_search_comment_use_auto_load_emojis_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fts_taskbar_desktop_search_sticky_ios",
+      "title": "下拉任务栏的搜索框吸顶",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_fts_taskbar_desktop_search_sticky_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fts_xiaowei_guide_word_enabled_ios",
+      "title": "搜索页显示小微引导词",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_fts_xiaowei_guide_word_enabled_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fts_xiaowei_guide_word_skip_cache_ttl_ios",
+      "title": "小微搜索引导词忽略缓存有效期",
+      "category": "wx81_search",
+      "desc": "开启写入 1。涉及诊断、内部流程或迁移，日常使用建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_fts_xiaowei_guide_word_skip_cache_ttl_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_contact_tag_optimize_open_switch",
+      "title": "联系人标签功能优化",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_contact_tag_optimize_open_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_recommend_remark_backend_prompt",
+      "title": "联系人推荐备注提示",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_recommend_remark_backend_prompt",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_search_chat_room_management_open_switch",
+      "title": "搜索群管理入口",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_search_chat_room_management_open_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatroom_at_info_copy_enable",
+      "title": "复制群消息时保留 @ 成员信息",
+      "category": "wx81_groups",
+      "desc": "可优先试用 · 开启写入 1。需要复制群消息时保留 @ 信息，可以单独试用。",
+      "keys": [
+        {
+          "key": "clicfg_chatroom_at_info_copy_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatroom_new_at_enable",
+      "title": "群聊新版 @ 成员选择页",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_chatroom_new_at_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatroom_at_minitool_entry",
+      "title": "群聊 @ 列表显示小工具入口",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_chatroom_at_minitool_entry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatroom_tool_minitool_enable",
+      "title": "群工具页显示小工具",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_chatroom_tool_minitool_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatroom_xiaowei_clone",
+      "title": "群聊资料中显示小微分身",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_chatroom_xiaowei_clone",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_minitool_siderbar",
+      "title": "小工具侧边栏",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_minitool_siderbar",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_minitool_voice_bubble",
+      "title": "小工具语音气泡",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_minitool_voice_bubble",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_schedule_edit",
+      "title": "编辑已创建的微信提醒",
+      "category": "wx81_alarm",
+      "desc": "开启写入 1。需新版提醒面板。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_enable_schedule_edit",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_schedule_repeat",
+      "title": "设置重复提醒",
+      "category": "wx81_alarm",
+      "desc": "开启写入 1。需新版提醒面板。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_enable_schedule_repeat",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_schedule_biz_recommend_date",
+      "title": "设置提醒时推荐日期",
+      "category": "wx81_alarm",
+      "desc": "开启写入 1。需新版提醒面板。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_enable_schedule_biz_recommend_date",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_schedule_wa",
+      "title": "小程序菜单显示「添加到提醒」",
+      "category": "wx81_alarm",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_schedule_wa",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_trans_server_emoji_recommend",
+      "title": "语音转文字时使用服务器推荐的表情",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。VoiceTransMgr 另外读取服务端推荐开关。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_server_emoji_recommend",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_trans_keyboard_up_only_mic_enabled",
+      "title": "语音转文字时键盘上方只显示麦克风",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_keyboard_up_only_mic_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_trans_press_guide_hide_sheet_show_once",
+      "title": "语音转文字长按引导的隐藏提示只显示一次",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_press_guide_hide_sheet_show_once",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_trans_xiaowei",
+      "title": "语音转文字时使用小微",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。还需小微服务可用。",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_xiaowei",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_trans_xiaowei_sug",
+      "title": "语音转文字时显示小微建议",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。还需开启语音输入的小微支持。",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_xiaowei_sug",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_trans_tail_diff_show_selection",
+      "title": "语音输入尾部文字有变化时显示选区",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_tail_diff_show_selection",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_trans_tail_diff_simultaneous",
+      "title": "语音输入同步处理尾部文字差异",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_voice_trans_tail_diff_simultaneous",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_voice_trans_newstyle",
+      "title": "新版聊天语音转文字界面",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_chat_voice_trans_newstyle",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_input_round_style",
+      "title": "语音输入圆角样式",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_voice_input_round_style",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_record_button_border_v2",
+      "title": "语音录制按钮新版边框",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。如果想显示新版边框，先检查「隐藏语音录制按钮边框」。",
+      "keys": [
+        {
+          "key": "clicfg_voice_record_button_border_v2",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_record_button_border_disabled",
+      "title": "隐藏语音录制按钮边框",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。打开后隐藏边框，可能看不到上一项的新样式。",
+      "keys": [
+        {
+          "key": "clicfg_voice_record_button_border_disabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_msg_session_auto_translate",
+      "title": "手动转文字后自动转写本会话后续收到的语音",
+      "category": "wx81_talk",
+      "desc": "可优先试用 · 开启写入 1。先手动转写一条语音，再观察本会话收到的新语音。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_voice_msg_session_auto_translate",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voicetrans_translate_entry",
+      "title": "语音消息转文字后显示翻译入口",
+      "category": "wx81_search",
+      "desc": "开启写入 1。非零值且文字满足语言判断时可显示。",
+      "keys": [
+        {
+          "key": "clicfg_voicetrans_translate_entry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_show_translate_entry",
+      "title": "聊天消息始终显示翻译入口",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_chat_show_translate_entry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_speak_msg_open",
+      "title": "聊天消息朗读入口",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_chat_speak_msg_open",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_speak_text_setting_open",
+      "title": "设置页显示文字朗读选项",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_speak_text_setting_open",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_speak_msg_ilink_tts",
+      "title": "聊天消息使用 iLink 语音合成朗读",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。影响朗读引擎，不是朗读入口。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_chat_speak_msg_ilink_tts",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_dictation_attachment_enabled",
+      "title": "聊天输入区的听写功能",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_attachment_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_dictation_command",
+      "title": "聊天听写支持语音指令",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_command",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_dictation_keep_icon_after_paste",
+      "title": "聊天粘贴文字后仍显示听写图标",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_keep_icon_after_paste",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dictation_icon_keep_on_input_panel_ios",
+      "title": "在聊天输入面板保留听写图标",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_dictation_icon_keep_on_input_panel_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_dictation_show_icon_when_inactive",
+      "title": "未激活听写时显示听写图标",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_show_icon_when_inactive",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_dictation_inactive_education_enabled",
+      "title": "未激活听写时显示操作引导",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_inactive_education_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_dictation_offline_fallback",
+      "title": "在线听写不可用时切换离线识别",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。仍需设备支持离线识别。",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_offline_fallback",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_dictation_offline_shadow",
+      "title": "聊天听写并行运行离线识别",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_offline_shadow",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_dictation_raw_context_async_opt",
+      "title": "聊天听写异步处理原始上下文",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_chat_dictation_raw_context_async_opt",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatting_voice_dialect_precheck",
+      "title": "聊天语音预先判断方言",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_chatting_voice_dialect_precheck",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatting_voice_dialect_precheck_dispatch",
+      "title": "聊天语音分派方言预检任务",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_chatting_voice_dialect_precheck_dispatch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatting_voice_dialect_send_precheck",
+      "title": "语音发出前预先判断方言",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_chatting_voice_dialect_send_precheck",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatting_voice_trans_feedback",
+      "title": "聊天语音转文字结果反馈",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_chatting_voice_trans_feedback",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dialect_chat_dictation_recognize",
+      "title": "聊天听写识别方言",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。字符串转整数后判断是否非零。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_dialect_chat_dictation_recognize",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dialect_chat_press_recognize",
+      "title": "按住说话时识别方言",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。字符串转整数后判断是否非零。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_dialect_chat_press_recognize",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dialect_chat_swipe_up_recognize",
+      "title": "语音上滑转文字时识别方言",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。字符串转整数后判断是否非零。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_dialect_chat_swipe_up_recognize",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dialect_chat_feedback_tip_disable",
+      "title": "隐藏方言识别反馈提示",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。反向开关，开启后隐藏提示。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_dialect_chat_feedback_tip_disable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_dialect_chat_quick_trans_tip_wording_disable",
+      "title": "隐藏方言快速转文字提示文案",
+      "category": "wx81_dictate",
+      "desc": "开启写入 1。反向开关，开启后隐藏提示。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_dialect_chat_quick_trans_tip_wording_disable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_msg_batch_revoke_enable",
+      "title": "批量撤回消息",
+      "category": "wx81_messages",
+      "desc": "可优先试用 · 开启写入 1。可尝试一次选择多条消息撤回，仍受微信撤回条件限制。",
+      "keys": [
+        {
+          "key": "clicfg_msg_batch_revoke_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_msg_revoke_fold_enable",
+      "title": "聊天中折叠撤回消息提示",
+      "category": "wx81_messages",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_msg_revoke_fold_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_message_menu_order_adjustment",
+      "title": "调整消息长按菜单顺序",
+      "category": "wx81_messages",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_message_menu_order_adjustment",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_msg_media_group_fold_tips_enabled",
+      "title": "聊天中提示折叠成组的图片和视频",
+      "category": "wx81_messages",
+      "desc": "开启写入 1。只控制折叠提示。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_msg_media_group_fold_tips_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_video_normalize_mirror_transform",
+      "title": "发送视频时校正镜像方向",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_video_normalize_mirror_transform",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_livephoto_normalize_mirror_transform",
+      "title": "发送实况照片时校正视频镜像方向",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_livephoto_normalize_mirror_transform",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_video_enable_new_editor",
+      "title": "聊天视频新版编辑器",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_chat_video_enable_new_editor",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_media_editor_entrance_animation",
+      "title": "打开图片或视频编辑器的入场动画",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ios_media_editor_entrance_animation",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_image_edit_remove_background",
+      "title": "图片编辑器移除背景",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_image_edit_remove_background",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_emoticon_edit_remove_background",
+      "title": "表情编辑器移除背景",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_emoticon_edit_remove_background",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_emoji_hot_data_enabled",
+      "title": "表情热门数据",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_emoji_hot_data_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_emoticon_multi_edit",
+      "title": "批量编辑自定义表情",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_emoticon_multi_edit",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_emoticon_original_label",
+      "title": "表情显示原创标识",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_emoticon_original_label",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_emoticon_manage_show_posted",
+      "title": "表情管理页展示自己发布的表情",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_emoticon_manage_show_posted",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_emoticon_store_new_homepage",
+      "title": "新版表情商店首页",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_emoticon_store_new_homepage",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_emoticon_search_should_auto_show_keyboard",
+      "title": "搜索表情时自动弹出键盘",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_emoticon_search_should_auto_show_keyboard",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_emoticon_recommend_xiaowei",
+      "title": "表情面板的小微搜索入口",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。仍需小微服务可用。",
+      "keys": [
+        {
+          "key": "clicfg_emoticon_recommend_xiaowei",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_emoticon_search_liteapp_native_container",
+      "title": "表情搜索使用半屏容器",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_emoticon_search_liteapp_native_container",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_local_ocr_for_longpress_image_ios",
+      "title": "长按图片在本地识别文字",
+      "category": "wx81_album",
+      "desc": "可优先试用 · 开启写入 1。在聊天中长按图片查看文字识别入口。",
+      "keys": [
+        {
+          "key": "clicfg_enable_local_ocr_for_longpress_image_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_enable_emoji_vertical_search_and_full_search",
+      "title": "支持分区和全局搜索表情消息",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_enable_emoji_vertical_search_and_full_search",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_moments_chat_emoji_search_sync",
+      "title": "朋友圈与聊天的表情搜索联动",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_enable_moments_chat_emoji_search_sync",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ask_xiaowei_chat_input_box_ios",
+      "title": "聊天输入框的「问小微」半屏入口",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。ChatBotVoIPMgr 读取布尔值，还需小微服务和场景支持。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ask_xiaowei_chat_input_box_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ask_xiaowei_chat_add_panel_ios",
+      "title": "聊天「+」面板的「问小微」半屏入口",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。ChatBotVoIPMgr 读取布尔值，还需小微服务和场景支持。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ask_xiaowei_chat_add_panel_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ask_xiaowei_chat_all_underline_ios",
+      "title": "聊天带下划线的内容打开「问小微」",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。ChatBotVoIPMgr 读取布尔值，还需小微服务和场景支持。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ask_xiaowei_chat_all_underline_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_ask_xiaowei_image",
+      "title": "图片消息长按菜单显示「问小微」",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。仍需小微服务可用。",
+      "keys": [
+        {
+          "key": "clicfg_enable_ask_xiaowei_image",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_ask_xiaowei_finder",
+      "title": "视频号消息长按菜单显示「问小微」",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。仍需小微服务可用。",
+      "keys": [
+        {
+          "key": "clicfg_enable_ask_xiaowei_finder",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_ask_xiaowei_menu_pin_end",
+      "title": "消息菜单将「问小微」放到末尾",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。只影响菜单排序。",
+      "keys": [
+        {
+          "key": "clicfg_enable_ask_xiaowei_menu_pin_end",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_recv_image_copy_ask_xiaowei_ios",
+      "title": "对收到的图片使用「问小微」时复用图片信息",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。读到整数 1 时进入对应分支。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_recv_image_copy_ask_xiaowei_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ai_photo_preview_xiaowei_button_delay",
+      "title": "图片预览延迟显示小微按钮",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ai_photo_preview_xiaowei_button_delay",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ai_photo_opt",
+      "title": "小微拍照后校正图片方向",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ai_photo_opt",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_sns_ask_xiaowei_image_viewer_ios",
+      "title": "朋友圈图片浏览页的「问小微」入口",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。还需小微服务可用。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_sns_ask_xiaowei_image_viewer_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_enable_xiaowei_task",
+      "title": "小微任务入口",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_enable_xiaowei_task",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wx_chatbot_recall_push_with_reddot",
+      "title": "小微召回消息显示红点",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_wx_chatbot_recall_push_with_reddot",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voip_ipad_system_call_enable",
+      "title": "iPad 系统通话界面",
+      "category": "wx81_call",
+      "desc": "开启写入 1。还需系统通话框架和设备支持。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_voip_ipad_system_call_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voip_mp_interruption_recovery_ipad",
+      "title": "iPad 多人通话中断后恢复",
+      "category": "wx81_call",
+      "desc": "开启写入 1。仅针对 iPad 多人通话。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_voip_mp_interruption_recovery_ipad",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voip_multitalk_page_update_enable",
+      "title": "多人通话页面更新",
+      "category": "wx81_call",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_voip_multitalk_page_update_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_recent_used",
+      "title": "收藏显示最近使用的内容",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。独立布尔开关，参数 X 和 Y 另行配置。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_fav_recent_used",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_note_ecommerce_types_enabled",
+      "title": "收藏笔记支持电商内容类型",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_fav_note_ecommerce_types_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_note_new_types_enabled",
+      "title": "收藏笔记支持新版内容类型",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_fav_note_new_types_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_note_new_types_db_migration_enabled",
+      "title": "收藏笔记新版内容类型的数据迁移",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。涉及已有笔记数据迁移。建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_fav_note_new_types_db_migration_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_note_ios_separate_tab",
+      "title": "收藏和笔记分为独立标签页",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_note_ios_separate_tab",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_batch_save_floatwindow_enable",
+      "title": "收藏批量保存至浮窗",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_batch_save_floatwindow_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_capacity_entry",
+      "title": "收藏容量管理入口",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_capacity_entry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_pin_top_enable",
+      "title": "收藏内容置顶",
+      "category": "wx81_fav",
+      "desc": "可优先试用 · 开启写入 1。想把常用内容固定在收藏列表顶部，可以试这项。",
+      "keys": [
+        {
+          "key": "clicfg_fav_pin_top_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_search_audio_input",
+      "title": "收藏搜索支持语音输入",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_search_audio_input",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_ai_search_switch",
+      "title": "收藏 AI 搜索",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_ai_search_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_add_aisearch_from_native",
+      "title": "原生收藏页添加 AI 搜索",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_add_aisearch_from_native",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_ask_xiaowei_ios",
+      "title": "收藏页显示「问小微」",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。还需小微服务可用。",
+      "keys": [
+        {
+          "key": "clicfg_fav_ask_xiaowei_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_note_add_from_mp_half_screen",
+      "title": "公众号文章半屏添加笔记",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_note_add_from_mp_half_screen",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_note_ios_dictation_minimize_window",
+      "title": "笔记听写时最小化窗口",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_note_ios_dictation_minimize_window",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_note_ios_record_minimize_window",
+      "title": "笔记录音时最小化窗口",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_note_ios_record_minimize_window",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_note_ios_voice_card_new",
+      "title": "笔记新版语音卡片",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_note_ios_voice_card_new",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_note_quick_push_enable",
+      "title": "快速打开收藏笔记编辑器",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_note_quick_push_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_fast_mp_page_enable",
+      "title": "收藏的公众号文章离线缓存加速",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_fast_mp_page_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_origin_img_video_ios_enable",
+      "title": "收藏支持原图与原视频",
+      "category": "wx81_fav",
+      "desc": "可优先试用 · 开启写入 1。希望收藏时保留原图或原视频，可以试这项。",
+      "keys": [
+        {
+          "key": "clicfg_fav_origin_img_video_ios_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_video_streaming_enable_ios",
+      "title": "收藏视频支持流式播放",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_fav_video_streaming_enable_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_favorites_delay_delete_enable",
+      "title": "收藏延迟删除",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。延迟时长由另一项配置。",
+      "keys": [
+        {
+          "key": "clicfg_favorites_delay_delete_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wenote_direct_convert_from_sns_and_c2c_ios",
+      "title": "从朋友圈或聊天直接转换分享的笔记",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_wenote_direct_convert_from_sns_and_c2c_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wenote_editor_distinguish_speaker_on_dictation_enable",
+      "title": "笔记听写区分说话人",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_wenote_editor_distinguish_speaker_on_dictation_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wenote_enable_pasteboard_parse",
+      "title": "笔记解析粘贴内容",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_wenote_enable_pasteboard_parse",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wenote_native_paste_file_enable",
+      "title": "原生笔记编辑器支持粘贴文件",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_wenote_native_paste_file_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wenote_paste_file_enable",
+      "title": "笔记中粘贴文件",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_wenote_paste_file_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wenote_new_orderlist_enable",
+      "title": "笔记新版有序列表",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_wenote_new_orderlist_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wenote_new_share_image_flutter_ios",
+      "title": "Flutter 笔记新版分享长图",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_wenote_new_share_image_flutter_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wenote_new_share_image_ios",
+      "title": "笔记新版分享长图",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_wenote_new_share_image_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wenote_new_source_title_ios",
+      "title": "笔记新版来源标题",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_wenote_new_source_title_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_moments_ai_cover_enabled",
+      "title": "朋友圈 AI 封面",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_moments_ai_cover_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_moments_video_independent_queue_enabled",
+      "title": "朋友圈视频使用独立处理队列",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_moments_video_independent_queue_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_moments_live_photo_can_auto_play_live_photos",
+      "title": "朋友圈实况照片自动播放",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。先确认「朋友圈播放实况照片」可用，再决定是否需要自动播放。",
+      "keys": [
+        {
+          "key": "clicfg_moments_live_photo_can_auto_play_live_photos",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_moments_live_photo_can_play_live_photos",
+      "title": "朋友圈播放实况照片",
+      "category": "wx81_mom",
+      "desc": "可优先试用 · 开启写入 1。只控制播放。发布、保存和自动播放可分别选择。",
+      "keys": [
+        {
+          "key": "clicfg_moments_live_photo_can_play_live_photos",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_moments_live_photo_can_post_live_photos",
+      "title": "朋友圈发布实况照片",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。还需设备及素材支持。",
+      "keys": [
+        {
+          "key": "clicfg_moments_live_photo_can_post_live_photos",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_moments_live_photo_can_save_live_photos",
+      "title": "朋友圈保存实况照片",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_moments_live_photo_can_save_live_photos",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_moments_live_photo_shows_muted_menu",
+      "title": "朋友圈实况照片显示静音菜单",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_moments_live_photo_shows_muted_menu",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_moments_player_zoom_enabled",
+      "title": "朋友圈视频播放时支持缩放",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_moments_player_zoom_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_sns_dark_long_press_menu",
+      "title": "朋友圈深色长按菜单",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ios_sns_dark_long_press_menu",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_sns_native_album_v2_entrance",
+      "title": "朋友圈新版原生相册入口",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_sns_native_album_v2_entrance",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_sns_native_search_entrance",
+      "title": "朋友圈原生搜索入口",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_sns_native_search_entrance",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_sns_user_page_search_entrance",
+      "title": "朋友圈个人主页搜索入口",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_ios_sns_user_page_search_entrance",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_timeline_enable_double_tap_natural_language_selection",
+      "title": "朋友圈双击按语义选中文字",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。与整段选中使用同一手势，建议一次只试一种。",
+      "keys": [
+        {
+          "key": "clicfg_timeline_enable_double_tap_natural_language_selection",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_timeline_enable_double_tap_paragraph_selection",
+      "title": "朋友圈双击选中整段文字",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。与语义选中使用同一手势，建议一次只试一种。",
+      "keys": [
+        {
+          "key": "clicfg_timeline_enable_double_tap_paragraph_selection",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_status_metoo_notify_ios",
+      "title": "通过「我也设个状态」发布时提醒该朋友",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_status_metoo_notify_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_ios_enable_notified_users",
+      "title": "设置状态时指定要提醒的朋友",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_textstate_ios_enable_notified_users",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_ios_square_navigation_publish_entry",
+      "title": "状态广场导航栏显示发布入口",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_textstate_ios_square_navigation_publish_entry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_ios_square_publish_entry_redesign",
+      "title": "状态广场新版发布入口",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_textstate_ios_square_publish_entry_redesign",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_notify_user_browse_enable",
+      "title": "状态浏览页显示提醒对象",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_textstate_notify_user_browse_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_status_history_detail_prefetch",
+      "title": "提前加载历史状态详情",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_status_history_detail_prefetch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_status_history_detail_use_cache",
+      "title": "历史状态详情使用本地缓存",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_status_history_detail_use_cache",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_status_enable_card_mute",
+      "title": "状态卡片显示静音按钮",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_status_enable_card_mute",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_status_enable_modify",
+      "title": "允许修改已发布的状态",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_status_enable_modify",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_status_icon_style_upgrade",
+      "title": "新版微信状态图标",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_status_icon_style_upgrade",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_status_show_post_entry_on_card_dialog",
+      "title": "状态卡片弹窗显示发布入口",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_status_show_post_entry_on_card_dialog",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_donotdisturb_mode",
+      "title": "状态免打扰模式",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_textstate_donotdisturb_mode",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_ios_enable_text_only_status_publish",
+      "title": "发布纯文字状态",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_textstate_ios_enable_text_only_status_publish",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_multiple_browse_enable",
+      "title": "连续浏览多条状态",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_textstate_multiple_browse_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_multiple_publish_enable",
+      "title": "发布多条状态",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_textstate_multiple_publish_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_publish_new_style",
+      "title": "新版状态发布样式",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_textstate_publish_new_style",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_publish_show_recent_use",
+      "title": "发布状态时显示最近使用过的状态",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_textstate_publish_show_recent_use",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_textstate_ios_n_friends_view_count",
+      "title": "状态显示浏览过的朋友人数",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_textstate_ios_n_friends_view_count",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_status_profile_mark_read_after_pull_down",
+      "title": "下拉个人资料页后将状态标为已读",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_status_profile_mark_read_after_pull_down",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_wxa_game_quick_reply_landscape",
+      "title": "横屏小游戏内快捷回复消息",
+      "category": "wx81_backup",
+      "desc": "开启写入 1。按需开启。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_ios_wxa_game_quick_reply_landscape",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_migration_enable_background_task",
+      "title": "聊天记录迁移支持后台任务",
+      "category": "wx81_backup",
+      "desc": "开启写入 1。涉及诊断、内部流程或迁移，日常使用建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_migration_enable_background_task",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_migration_unified_start",
+      "title": "聊天记录迁移使用统一启动流程",
+      "category": "wx81_backup",
+      "desc": "开启写入 1。涉及诊断、内部流程或迁移，日常使用建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_migration_unified_start",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_roam_backup_enable_background_task",
+      "title": "漫游备份支持后台任务",
+      "category": "wx81_backup",
+      "desc": "开启写入 1。涉及诊断、内部流程或迁移，日常使用建议保持原状。 〔8.0.81 新见〕",
+      "keys": [
+        {
+          "key": "clicfg_roam_backup_enable_background_task",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_msg_revokewhensending_close",
+      "title": "允许撤回发送中的消息",
+      "category": "wx81_messages",
+      "desc": "反向设置，开启写入 0。写入 0 允许撤回发送中的消息。仍受微信自身条件限制。",
+      "keys": [
+        {
+          "key": "clicfg_msg_revokewhensending_close",
+          "value": "0",
+          "offValue": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_videomsg_rawvideo_close",
+      "title": "视频消息可选择发送原视频",
+      "category": "wx81_messages",
+      "desc": "可优先试用 · 反向设置，开启写入 0。写入 0 允许选择原视频。不会强制所有视频都以原画质发送。",
+      "keys": [
+        {
+          "key": "clicfg_videomsg_rawvideo_close",
+          "value": "0",
+          "offValue": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_msg_browser_newui",
+      "title": "新版消息选择界面",
+      "category": "wx81_messages",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_msg_browser_newui",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_multi_select_contacts_msg_search_open_switch",
+      "title": "多选联系人时支持搜索消息",
+      "category": "wx81_messages",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_multi_select_contacts_msg_search_open_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_multi_select_contacts_style_switch",
+      "title": "多选联系人的新版样式",
+      "category": "wx81_messages",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_multi_select_contacts_style_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_multi_select_msg_batch_select_open_switch",
+      "title": "消息多选时批量勾选",
+      "category": "wx81_messages",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_multi_select_msg_batch_select_open_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_multiselect_msg_askxiaowei_open",
+      "title": "多选聊天消息后显示「问小微」悬浮按钮",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。还需小微服务可用。",
+      "keys": [
+        {
+          "key": "clicfg_multiselect_msg_askxiaowei_open",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_new_type_forward_confirm_bar",
+      "title": "新版转发确认栏",
+      "category": "wx81_messages",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_new_type_forward_confirm_bar",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_new_emoticon_custom_manage_resort",
+      "title": "自定义表情管理页重新排序",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_new_emoticon_custom_manage_resort",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_personal_qrcode_new_design_open_switch",
+      "title": "个人二维码新版样式",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_personal_qrcode_new_design_open_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_personal_qrcode_new_friend_open_switch",
+      "title": "个人二维码的新朋友入口",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_personal_qrcode_new_friend_open_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_unified_personal_qrcode_open_switch",
+      "title": "统一个人二维码页面",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_unified_personal_qrcode_open_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_recently_search_switch_ios",
+      "title": "搜索热榜显示最近搜索",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_recently_search_switch_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_websearch_input_back_btn",
+      "title": "搜索输入页点击返回直接退出",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_websearch_input_back_btn",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_websearch_input_cancel_btn",
+      "title": "搜索输入页显示取消按钮",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_websearch_input_cancel_btn",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wx_chatbot_chat_info_page_ask_enable",
+      "title": "聊天信息页显示「问小微」",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。还需小微服务可用。",
+      "keys": [
+        {
+          "key": "clicfg_wx_chatbot_chat_info_page_ask_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wx_chatbot_contact_profile_star_ask_enable",
+      "title": "星标联系人资料页显示「问小微」",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。还需小微服务可用。",
+      "keys": [
+        {
+          "key": "clicfg_wx_chatbot_contact_profile_star_ask_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wx_chatbot_fav_added_toast_ask_enable",
+      "title": "收藏成功提示中显示「问小微」",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。还需小微服务可用。",
+      "keys": [
+        {
+          "key": "clicfg_wx_chatbot_fav_added_toast_ask_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wx_chatbot_fav_page_banner_ask_enable",
+      "title": "收藏页顶部显示「问小微」横幅",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。还需小微服务可用。",
+      "keys": [
+        {
+          "key": "clicfg_wx_chatbot_fav_page_banner_ask_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_service_notice_template_message_fold_switch",
+      "title": "服务通知中折叠模板消息",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_service_notice_template_message_fold_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_open_minimize_state_floating_view_create_animation",
+      "title": "创建浮窗时播放动画",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_open_minimize_state_floating_view_create_animation",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_open_minimize_state_view_marquee",
+      "title": "浮窗标题滚动显示",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_open_minimize_state_view_marquee",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_video_edit_search_music_after_input",
+      "title": "视频编辑时输入关键词后搜索音乐",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_video_edit_search_music_after_input",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_video_compress_progress_throttle",
+      "title": "相册视频压缩时控制进度刷新频率",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_video_compress_progress_throttle",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_video_export_prepare_off_main_thread",
+      "title": "相册视频导出准备工作移至后台线程",
+      "category": "wx81_album",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_video_export_prepare_off_main_thread",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wcfileindex_enhance_clean_confirm",
+      "title": "存储空间清理前加强确认提示",
+      "category": "wx81_backup",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_wcfileindex_enhance_clean_confirm",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_screenshot_ask_xiaowei_config",
+      "title": "截图后显示固定的「问小微」入口",
+      "category": "wx81_ai",
+      "desc": "开启写入 1。整数等于 1 时开启，还需小微服务可用。",
+      "keys": [
+        {
+          "key": "clicfg_screenshot_ask_xiaowei_config",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_quick_reply_new_switch",
+      "title": "新版横幅快捷回复设置",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_quick_reply_new_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_quick_reply_show_content_setting",
+      "title": "快捷回复横幅的内容显示设置",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_quick_reply_show_content_setting",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_we_note_cross_platform_enable",
+      "title": "跨平台笔记页面",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_we_note_cross_platform_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_we_note_cross_platform_edit_mode_enable",
+      "title": "跨平台笔记编辑模式",
+      "category": "wx81_fav",
+      "desc": "开启写入 1。FavoritesMgr 初始化时读取，默认开启。",
+      "keys": [
+        {
+          "key": "clicfg_we_note_cross_platform_edit_mode_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_moments_new_album_and_new_preview",
+      "title": "朋友圈新版相册及图片预览",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "clicfg_moments_new_album_and_new_preview",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_moments_new_message_mute_tips_enabled",
+      "title": "朋友圈新消息免打扰提示",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。只影响提示，不直接修改免打扰设置。",
+      "keys": [
+        {
+          "key": "clicfg_moments_new_message_mute_tips_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "ShowSendOK",
+      "title": "自己发送的消息显示发送成功标记",
+      "category": "wx81_messages",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "ShowSendOK",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "EnableC2CFileAISummary",
+      "title": "聊天文件菜单显示元宝总结",
+      "category": "wx81_messages",
+      "desc": "开启写入 1。布尔开关，还需文件及场景符合条件。",
+      "keys": [
+        {
+          "key": "EnableC2CFileAISummary",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "MMEnableChatRoomRemark",
+      "title": "群聊资料页显示群备注",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "MMEnableChatRoomRemark",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "WeComWatchMemberEntry",
+      "title": "企业互通群显示「关注的群成员」入口",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。非零时通过企业互通群额外判断。",
+      "keys": [
+        {
+          "key": "WeComWatchMemberEntry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "ChatRoomEnableLive",
+      "title": "显示群直播发起入口",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。当前值 2 代表隐藏，WCLab 可能仍显示已开启。0 由群设置决定，1 仍需具备直播条件。",
+      "keys": [
+        {
+          "key": "ChatRoomEnableLive",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "ShowOpenImInGroup",
+      "title": "群聊支持企业互通联系人",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "ShowOpenImInGroup",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "ChatRoomAdminSwitch",
+      "title": "显示群管理员相关入口",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。非零，另有群人数等条件。",
+      "keys": [
+        {
+          "key": "ChatRoomAdminSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "MMForwardUpgradeChatRoomSwitch",
+      "title": "转发场景启用群聊升级判断",
+      "category": "wx81_groups",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "MMForwardUpgradeChatRoomSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "DisableSendPat",
+      "title": "允许发送拍一拍",
+      "category": "wx81_messages",
+      "desc": "反向设置，开启写入 0。仅 0 返回允许。",
+      "keys": [
+        {
+          "key": "DisableSendPat",
+          "value": "0",
+          "offValue": "1"
+        }
+      ]
+    },
+    {
+      "id": "TranslateMsgOff",
+      "title": "显示聊天消息翻译功能",
+      "category": "wx81_search",
+      "desc": "反向设置，开启写入 0。1 表示关闭，0 不关闭。",
+      "keys": [
+        {
+          "key": "TranslateMsgOff",
+          "value": "0",
+          "offValue": "1"
+        }
+      ]
+    },
+    {
+      "id": "TranslateSnsOff",
+      "title": "显示朋友圈翻译功能",
+      "category": "wx81_search",
+      "desc": "反向设置，开启写入 0。1 表示关闭，0 不关闭。",
+      "keys": [
+        {
+          "key": "TranslateSnsOff",
+          "value": "0",
+          "offValue": "1"
+        }
+      ]
+    },
+    {
+      "id": "EnableNewOCRTranslation",
+      "title": "新版图片文字识别翻译",
+      "category": "wx81_search",
+      "desc": "开启写入 1。等于 1，底栏还会判断语言。",
+      "keys": [
+        {
+          "key": "EnableNewOCRTranslation",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "StatusAllowComment",
+      "title": "微信状态允许评论",
+      "category": "wx81_status",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "StatusAllowComment",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "TextStatusShowRedEnvelopeEntry",
+      "title": "微信状态卡片显示发红包入口",
+      "category": "wx81_status",
+      "desc": "开启写入 1。非零，另有状态图标条件。",
+      "keys": [
+        {
+          "key": "TextStatusShowRedEnvelopeEntry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "VoiceInputTransInRealTime",
+      "title": "录音时实时转文字",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "VoiceInputTransInRealTime",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "VoiceTransInOtherLanguageSwitch",
+      "title": "其他语言环境显示语音转文字菜单",
+      "category": "wx81_talk",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "VoiceTransInOtherLanguageSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "VoiceNoiseSuppression",
+      "title": "录制语音消息时降噪",
+      "category": "wx81_talk",
+      "desc": "可优先试用 · 开启写入 1。适合在有环境噪音时试用。仅影响语音消息录制。",
+      "keys": [
+        {
+          "key": "VoiceNoiseSuppression",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "DisableClawBotVoiceInput",
+      "title": "机器人聊天输入栏显示语音听写",
+      "category": "wx81_dictate",
+      "desc": "反向设置，开启写入 0。等于 0 时启用听写。",
+      "keys": [
+        {
+          "key": "DisableClawBotVoiceInput",
+          "value": "0",
+          "offValue": "1"
+        }
+      ]
+    },
+    {
+      "id": "WXKBCommunicateSwitch",
+      "title": "微信与微信键盘联动",
+      "category": "wx81_messages",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "WXKBCommunicateSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "EnableFtsFastIndexing",
+      "title": "本地搜索快速建索引",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "EnableFtsFastIndexing",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "EnableFtsMsgMemSearch",
+      "title": "本地消息搜索使用内存缓存",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "EnableFtsMsgMemSearch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "fts_grouporder_silent",
+      "title": "群聊搜索排序考虑消息免打扰",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "fts_grouporder_silent",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "fts_grouporder_unreadcount",
+      "title": "群聊搜索排序考虑未读消息数",
+      "category": "wx81_search",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "fts_grouporder_unreadcount",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "ShowEmoticonCameraEntrance",
+      "title": "表情相机入口与跟拍功能",
+      "category": "wx81_emoji",
+      "desc": "开启写入 3。位掩码 1 显示入口，2 开启跟拍，3 同时开启。",
+      "keys": [
+        {
+          "key": "ShowEmoticonCameraEntrance",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "id": "EmotionSpringFestivalPendantSwitch",
+      "title": "表情相机春节挂件",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "EmotionSpringFestivalPendantSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "ShowDesignerEmoji",
+      "title": "表情商店显示设计师表情",
+      "category": "wx81_emoji",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "ShowDesignerEmoji",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "InviteFriendsControlFlags",
+      "title": "首页和通讯录显示邀请朋友入口",
+      "category": "wx81_groups",
+      "desc": "开启写入 3。1 首页，2 通讯录，4 置顶，可按位组合。",
+      "keys": [
+        {
+          "key": "InviteFriendsControlFlags",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "id": "InviteFriendsInviteFlags",
+      "title": "邀请朋友可选邮件、短信和 WhatsApp",
+      "category": "wx81_groups",
+      "desc": "开启写入 7。1 邮件，2 短信，4 WhatsApp，还需相应渠道可用。",
+      "keys": [
+        {
+          "key": "InviteFriendsInviteFlags",
+          "value": "7"
+        }
+      ]
+    },
+    {
+      "id": "VoiceVOIPSwitch",
+      "title": "聊天「+」内语音与视频通话入口并列",
+      "category": "wx81_call",
+      "desc": "开启写入 2。语音组件可用时，值 2 允许与视频入口并列。",
+      "keys": [
+        {
+          "key": "VoiceVOIPSwitch",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "id": "EnableVoiceVoipFromPlugin",
+      "title": "通过微信插件入口发起语音通话",
+      "category": "wx81_call",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "EnableVoiceVoipFromPlugin",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "VOIPBlockIgnoreButton",
+      "title": "允许通话页显示忽略按钮",
+      "category": "wx81_call",
+      "desc": "反向设置，开启写入 0。1 屏蔽，0 不屏蔽。",
+      "keys": [
+        {
+          "key": "VOIPBlockIgnoreButton",
+          "value": "0",
+          "offValue": "1"
+        }
+      ]
+    },
+    {
+      "id": "VOIPBlockMinimizeMode",
+      "title": "允许通话最小化",
+      "category": "wx81_call",
+      "desc": "反向设置，开启写入 0。1 屏蔽，0 不屏蔽。",
+      "keys": [
+        {
+          "key": "VOIPBlockMinimizeMode",
+          "value": "0",
+          "offValue": "1"
+        }
+      ]
+    },
+    {
+      "id": "VoipUseCallKitSwitch",
+      "title": "来电使用系统 CallKit 的服务判断",
+      "category": "wx81_call",
+      "desc": "反向设置，开启写入 0。只调整一项服务判断。CallKit 仍受系统、地区和账号条件限制。",
+      "keys": [
+        {
+          "key": "VoipUseCallKitSwitch",
+          "value": "0",
+          "offValue": "1"
+        }
+      ]
+    },
+    {
+      "id": "EnableStereoAudio",
+      "title": "相册视频编码保留立体声",
+      "category": "wx81_album",
+      "desc": "开启写入 1。等于 1，另有原音轨声道、采样率及码率条件。",
+      "keys": [
+        {
+          "key": "EnableStereoAudio",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsCanPickVideoFromAlbum",
+      "title": "朋友圈发布页从相册选择视频",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "SnsCanPickVideoFromAlbum",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsTimelineLikeCommentStoryBubbleSwitch",
+      "title": "朋友圈点赞评论区显示视频动态气泡",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "SnsTimelineLikeCommentStoryBubbleSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsPostPOICommentSwitch",
+      "title": "朋友圈发布时显示地点点评入口",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。非零，另有语言和地点类别条件。",
+      "keys": [
+        {
+          "key": "SnsPostPOICommentSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsPOICommentFeedNewUrlSwitch",
+      "title": "朋友圈地点点评使用新版跳转链接",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "SnsPOICommentFeedNewUrlSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsSpringFestivalPostRedDot",
+      "title": "朋友圈春节发布提示红点",
+      "category": "wx81_mom",
+      "desc": "开启写入 2025。历史活动使用 2025 作为判断值。建议保持原状。",
+      "keys": [
+        {
+          "key": "SnsSpringFestivalPostRedDot",
+          "value": "2025"
+        }
+      ]
+    },
+    {
+      "id": "SnsSync2FacebookEntrance",
+      "title": "朋友圈显示同步至 Facebook 的入口",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。等于 1，另需渠道本身可用。",
+      "keys": [
+        {
+          "key": "SnsSync2FacebookEntrance",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsVideoTemplateEnabled",
+      "title": "朋友圈启用秒剪视频模板",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。布尔开关，iPad 另有条件。",
+      "keys": [
+        {
+          "key": "SnsVideoTemplateEnabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsVideoTemplateUseSameTemplateEnabled",
+      "title": "朋友圈视频支持制作同款模板",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。布尔开关，需先支持视频模板。",
+      "keys": [
+        {
+          "key": "SnsVideoTemplateUseSameTemplateEnabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsVideoTemplateMiaojianRecommendEnabled",
+      "title": "朋友圈视频采用秒剪推荐模板",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "SnsVideoTemplateMiaojianRecommendEnabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsVideoDefaultTemplatetBgmRecommendEnabled",
+      "title": "朋友圈默认模板推荐背景音乐",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "SnsVideoDefaultTemplatetBgmRecommendEnabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsVideoNondefaultTemplateBgmRecommendEnabled",
+      "title": "朋友圈非默认模板推荐背景音乐",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "SnsVideoNondefaultTemplateBgmRecommendEnabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsMiaojianAppVideoCompressEnabled",
+      "title": "朋友圈对秒剪生成的视频启用压缩",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。支持 Vcodec2 时读取布尔开关，否则直接启用压缩。",
+      "keys": [
+        {
+          "key": "SnsMiaojianAppVideoCompressEnabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "StoryEditVideoBgmSwitch",
+      "title": "视频动态编辑页使用背景音乐",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "StoryEditVideoBgmSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsCloseDownloadWebp",
+      "title": "朋友圈图片下载使用 WebP",
+      "category": "wx81_mom",
+      "desc": "反向设置，开启写入 0。1 关闭，0 不关闭。",
+      "keys": [
+        {
+          "key": "SnsCloseDownloadWebp",
+          "value": "0",
+          "offValue": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsHEVCSwitch",
+      "title": "朋友圈使用 HEVC 编码下载",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "SnsHEVCSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsWXPCSwitch",
+      "title": "朋友圈使用 WXPC 编码下载",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "SnsWXPCSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "EnableSnsImageDownload",
+      "title": "允许朋友圈缩略图批量下载",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。需配合「朋友圈缩略图分组下载」并支持流式图片。",
+      "keys": [
+        {
+          "key": "EnableSnsImageDownload",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "SnsGroupImageDownloadSwitch",
+      "title": "朋友圈缩略图分组下载",
+      "category": "wx81_mom",
+      "desc": "开启写入 1。需配合「允许朋友圈缩略图批量下载」并支持流式图片。",
+      "keys": [
+        {
+          "key": "SnsGroupImageDownloadSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderTimelineEntry",
+      "title": "视频号动态入口",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderTimelineEntry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderNewLiveEntrySwitch",
+      "title": "视频号新版直播入口",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderNewLiveEntrySwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderNewLiveEntryOnTopStorySwitch",
+      "title": "看一看相关页面的新版直播入口",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderNewLiveEntryOnTopStorySwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderNearbyLiveSwitch",
+      "title": "附近页面使用直播内容",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderNearbyLiveSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderLiveVotingSwitch",
+      "title": "直播间显示投票功能",
+      "category": "wx81_video",
+      "desc": "开启写入 1。布尔开关，还需本场直播支持投票。",
+      "keys": [
+        {
+          "key": "FinderLiveVotingSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderLiveFeedbackNotInterestedSwitch",
+      "title": "视频号直播反馈显示「不感兴趣」",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderLiveFeedbackNotInterestedSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderMineTabProfileEntranceShouldClose",
+      "title": "「我」页面允许显示视频号个人主页入口",
+      "category": "wx81_video",
+      "desc": "反向设置，开启写入 0。非零关闭，0 仍需用户状态等条件。",
+      "keys": [
+        {
+          "key": "FinderMineTabProfileEntranceShouldClose",
+          "value": "0",
+          "offValue": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderProfileCoverSettingShowEntrance",
+      "title": "视频号设置显示更换封面入口",
+      "category": "wx81_video",
+      "desc": "开启写入 1。等于 1 且允许修改封面。",
+      "keys": [
+        {
+          "key": "FinderProfileCoverSettingShowEntrance",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderProfileUseNewHeaderLogic",
+      "title": "视频号个人主页采用新版头部加载逻辑",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderProfileUseNewHeaderLogic",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderProfileEnableMJTemplate",
+      "title": "视频号个人主页显示秒剪模板标签页",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderProfileEnableMJTemplate",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderProfileProductWindowSwitch",
+      "title": "视频号个人主页显示商品橱窗",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderProfileProductWindowSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderCommentAutoExpandSubcommentList",
+      "title": "视频号评论自动展开回复",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderCommentAutoExpandSubcommentList",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderEnableFriendCommentJumpToProfile",
+      "title": "从朋友的视频号评论跳转个人主页",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderEnableFriendCommentJumpToProfile",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderSuggestTagViewShow",
+      "title": "视频号显示推荐标签",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderSuggestTagViewShow",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderMusicEventUseHighlights",
+      "title": "视频号音乐活动使用精彩片段",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderMusicEventUseHighlights",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "IsShowFinderMiniAppReferenceEntry",
+      "title": "视频号显示引用小程序入口",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "IsShowFinderMiniAppReferenceEntry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderClubEntranceDarkLaunch",
+      "title": "视频号俱乐部入口灰度开关",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderClubEntranceDarkLaunch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderClubPostInLongPress",
+      "title": "视频号长按发布俱乐部内容",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderClubPostInLongPress",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderProfileEnableRedPacketEvent",
+      "title": "视频号个人主页显示红包活动",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderProfileEnableRedPacketEvent",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderPostEnableSelectRedPacket",
+      "title": "发布视频号内容时允许选择红包",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderPostEnableSelectRedPacket",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderEnableShowWXMentionSwitchEntry",
+      "title": "视频号显示微信提及设置入口",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderEnableShowWXMentionSwitchEntry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderPostWithMpUrlSwitch",
+      "title": "发布视频号内容时可附公众号链接",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderPostWithMpUrlSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "EnableShakeUnreadCountToTab",
+      "title": "摇一摇未读数计入底部标签栏",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "EnableShakeUnreadCountToTab",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "EnableStoriesUnreadCountToTab",
+      "title": "视频动态未读数计入底部标签栏",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "EnableStoriesUnreadCountToTab",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "EnableFinderUnreadCountToTab",
+      "title": "视频号未读数计入底部标签栏",
+      "category": "wx81_home",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "EnableFinderUnreadCountToTab",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderEnableMJCameraPreload",
+      "title": "视频号预加载秒剪相机",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderEnableMJCameraPreload",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderThumbUseLowCompressMethod",
+      "title": "视频号缩略图使用低压缩方案",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderThumbUseLowCompressMethod",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "FinderPrefetchStreamSwitchNew",
+      "title": "视频号提前加载内容流",
+      "category": "wx81_video",
+      "desc": "开启写入 1。按需开启。",
+      "keys": [
+        {
+          "key": "FinderPrefetchStreamSwitchNew",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "WCOEntranceSwitch",
+      "title": "显示 WeChat Out 入口",
+      "category": "wx81_call",
+      "desc": "开启写入 1。非零，另有地区及服务条件。",
+      "keys": [
+        {
+          "key": "WCOEntranceSwitch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_biz_timeline_setting_use_flutter",
+      "title": "公众号：信息流设置使用 Flutter",
+      "category": "wx81_new_everyday",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_biz_timeline_setting_use_flutter",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatbot_record_cancel_fix",
+      "title": "取消机器人录音的修复",
+      "category": "wx81_new_everyday",
+      "desc": "开启写入 1。表格未明确修复的具体场景，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_chatbot_record_cancel_fix",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatbot_share_ban_check_enable",
+      "title": "聊天机器人分享状态检查",
+      "category": "wx81_new_everyday",
+      "desc": "开启写入 1。涉及分享状态检查，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_chatbot_share_ban_check_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chatbot_wenote_new_device_id",
+      "title": "聊天机器人笔记设备标记",
+      "category": "wx81_new_everyday",
+      "desc": "开启写入 1。涉及设备标记，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_chatbot_wenote_new_device_id",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_empty_content_fix_enabled",
+      "title": "收藏：修复搜索索引中的空内容",
+      "category": "wx81_new_everyday",
+      "desc": "开启写入 1。影响收藏搜索索引，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_fav_empty_content_fix_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_fav_img_wxam_202612_ios",
+      "title": "收藏：使用 WXAM 图片（2026 年 12 月）",
+      "category": "wx81_new_everyday",
+      "desc": "开启写入 1。涉及收藏图片格式，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_fav_img_wxam_202612_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_findfriend_reddot_enter_on_didappear",
+      "title": "进入发现页时更新红点",
+      "category": "wx81_new_everyday",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_findfriend_reddot_enter_on_didappear",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_f2f_qrcode_forward_to_chat",
+      "title": "将面对面二维码转发至聊天",
+      "category": "wx81_new_everyday",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ios_f2f_qrcode_forward_to_chat",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_sight_camera_audio_module_isolation_enable",
+      "title": "拍摄时隔离相机音频模块",
+      "category": "wx81_new_everyday",
+      "desc": "开启写入 1。可能改变拍摄时的音频处理，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ios_sight_camera_audio_module_isolation_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ting_ios_square_exit_terminate_ignore_player",
+      "title": "听一听：退出广场时保留播放器",
+      "category": "wx81_new_everyday",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ting_ios_square_exit_terminate_ignore_player",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ting_xlab_ios_enable_custom_cache_cleaner",
+      "title": "听一听：自定义播放缓存清理",
+      "category": "wx81_new_everyday",
+      "desc": "开启写入 1。涉及播放缓存清理，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ting_xlab_ios_enable_custom_cache_cleaner",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_box_timeline_pull_refresh_ios",
+      "title": "视频号：消息盒子信息流下拉刷新",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_box_timeline_pull_refresh_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_bullet_comment_share_enabled",
+      "title": "视频号：分享弹幕评论",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_bullet_comment_share_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_bullet_comment_temp_emoji_follow_enabled",
+      "title": "视频号：临时表情跟发弹幕",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_bullet_comment_temp_emoji_follow_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_bullet_follow_speed_mistouch_protection",
+      "title": "视频号：弹幕跟随播放速度时防误触",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_bullet_follow_speed_mistouch_protection",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_drama_back_tl_guide_enable",
+      "title": "视频号：短剧返回信息流引导",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_drama_back_tl_guide_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_dynamic_resource_v2_enabled",
+      "title": "视频号：第二版动态资源加载",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_dynamic_resource_v2_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_enable_personal_comment_history",
+      "title": "视频号：个人评论历史",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_enable_personal_comment_history",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_image_original_enable",
+      "title": "视频号：原图功能",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_image_original_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_miaojian_movie_toolbar_redesign_enabled",
+      "title": "视频号秒剪：新版影片编辑工具栏",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_miaojian_movie_toolbar_redesign_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_miaojian_recommend_only_enabled",
+      "title": "视频号秒剪：仅显示推荐内容",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。打开后可能只保留推荐内容。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_miaojian_recommend_only_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_music_video_recommend_disk_cache_enabled",
+      "title": "视频号：推荐音乐视频磁盘缓存",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。可能增加磁盘占用。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_music_video_recommend_disk_cache_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_native_drama_episode_bar_enabled",
+      "title": "视频号：原生短剧选集栏",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_native_drama_episode_bar_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_profile_liquid_glass_enabled",
+      "title": "视频号：主页液态玻璃样式",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅指视频号主页。微信整体界面由原有的液态玻璃开关控制。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_profile_liquid_glass_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_pub_direct_post_upload_speed_probe_enabled",
+      "title": "视频号：直接发布前检测上传速度",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。可能产生额外的测速流量。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_pub_direct_post_upload_speed_probe_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_reddot_dsl_font_consistent_line_break",
+      "title": "视频号：红点文案按字体一致换行",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_reddot_dsl_font_consistent_line_break",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_reddot_revoke_notify_sync_on_clear",
+      "title": "视频号：清除红点时同步撤回通知",
+      "category": "wx81_new_finder",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_reddot_revoke_notify_sync_on_clear",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_live_anchor_textstate_enable",
+      "title": "视频号：直播主播微信状态",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_live_anchor_textstate_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_live_comment_width_expand_ios",
+      "title": "视频号：加宽直播评论区",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_live_comment_width_expand_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_live_ios_comment_quick_emoji_enable",
+      "title": "视频号：直播评论快捷表情",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_live_ios_comment_quick_emoji_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_live_layout_sei_frame_disabled",
+      "title": "视频号：禁用直播布局 SEI 帧",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。打开后禁用直播布局 SEI 帧，可能影响画面布局。建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_live_layout_sei_frame_disabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_live_m2_basic_top_ui_enabled",
+      "title": "视频号：直播 M2 基础版顶部界面",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_live_m2_basic_top_ui_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_live_pivot_next_frame_preload_enable",
+      "title": "视频号：直播切换时预加载下一帧",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。预加载可能增加流量消耗。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_live_pivot_next_frame_preload_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_live_shopshelf_list_preload_enable",
+      "title": "视频号：直播商品货架列表预加载",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。预加载可能增加流量消耗。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_live_shopshelf_list_preload_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_live_camera_focus_serial_enabled",
+      "title": "直播：相机串行对焦",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_live_camera_focus_serial_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_live_camera_fov_square_zoom_align_enabled",
+      "title": "直播：方形画面变焦时对齐视场角",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_live_camera_fov_square_zoom_align_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_live_duo_landscape_lock_left_enabled",
+      "title": "直播：Duo 模式锁定左横屏",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_live_duo_landscape_lock_left_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_live_duo_scene_change_delayed_orientation_refresh_enabled",
+      "title": "直播：Duo 模式切换场景后延迟刷新方向",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_live_duo_scene_change_delayed_orientation_refresh_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_live_duo_window_safe_area_relayout_enabled",
+      "title": "直播：Duo 模式按窗口安全区域重新布局",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_live_duo_window_safe_area_relayout_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_live_rotate_portrait_before_exit_below_ios16_disabled",
+      "title": "直播：停用 iOS 16 以下退出前恢复竖屏",
+      "category": "wx81_new_live",
+      "desc": "开启写入 1。打开后会停用旧系统退出时恢复竖屏的行为，仅涉及 iOS 16 以下版本。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_live_rotate_portrait_before_exit_below_ios16_disabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_album_confirm_enable",
+      "title": "扫一扫：AI 识别相册图片前确认",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_album_confirm_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_camera_greeting",
+      "title": "扫一扫：「小微看看」相机问候",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_camera_greeting",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_camera_greeting_back_ultra_wide",
+      "title": "扫一扫：小微相机问候使用后置超广角",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。限后置超广角场景，需设备支持。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_camera_greeting_back_ultra_wide",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_camera_greeting_camo_back_uses_3x4",
+      "title": "扫一扫：小微相机问候后置特效采用 3:4 画幅",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。适用于小微相机问候的后置特效场景。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_camera_greeting_camo_back_uses_3x4",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_camera_greeting_front_ultra_wide",
+      "title": "扫一扫：小微相机问候使用前置超广角",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。限前置超广角场景，需设备支持。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_camera_greeting_front_ultra_wide",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_code_recognize_enable",
+      "title": "扫一扫：AI 识别二维码和条码",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_code_recognize_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_early_cdn",
+      "title": "扫一扫：AI 图片提前上传至 CDN",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。可能在识别前上传图片，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_early_cdn",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_get_anim_enable_v1",
+      "title": "扫一扫：AI 视频识别时始终获取动画",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_get_anim_enable_v1",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_image_info_collection_enable",
+      "title": "扫一扫：AI 图片信息收集",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。可能收集图片信息，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_image_info_collection_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_location_status_bar_enable",
+      "title": "扫一扫：AI 位置状态栏",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。涉及位置状态显示，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_location_status_bar_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_orientation_diagnostics",
+      "title": "扫一扫：AI 识别的设备方向诊断",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。涉及设备方向诊断，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_orientation_diagnostics",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_orientation_tracking",
+      "title": "扫一扫：AI 识别跟踪设备方向",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。涉及设备方向跟踪，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_orientation_tracking",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_photo_crop",
+      "title": "扫一扫：AI 识别照片裁剪",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_photo_crop",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_photo_v2",
+      "title": "扫一扫：AI 识别照片方向并保留未裁剪图片",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。可能保留未裁剪原图，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_photo_v2",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ai_shared_context",
+      "title": "扫一扫：AI 识别共享上下文",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。涉及识别上下文共享，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ai_shared_context",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_horizon_all_devices_enable",
+      "title": "扫一扫：全部机型启用 Horizon 模式",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。不同机型支持情况未知，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_horizon_all_devices_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_mix_hide_reddot",
+      "title": "扫一扫：混合识别隐藏红点",
+      "category": "wx81_new_scan",
+      "desc": "开启写入 1。打开后会隐藏混合识别的红点。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_mix_hide_reddot",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ad_forbid_dynamic_update_on_pull",
+      "title": "广告：下拉时不动态更新广告",
+      "category": "wx81_new_commerce",
+      "desc": "开启写入 1。打开后会限制下拉刷新时的广告更新，不等于屏蔽广告。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ad_forbid_dynamic_update_on_pull",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ad_timeline_dynamic_feed_layout_scale_disabled",
+      "title": "广告：停用动态广告布局缩放",
+      "category": "wx81_new_commerce",
+      "desc": "开启写入 1。打开后停用动态广告布局缩放。建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ad_timeline_dynamic_feed_layout_scale_disabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ecs_order_reddot_init_after_service_init_ios",
+      "title": "服务启动后初始化订单红点",
+      "category": "wx81_new_commerce",
+      "desc": "开启写入 1。涉及订单提示的加载时机，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ecs_order_reddot_init_after_service_init_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ecs_support_req_base_info_v3",
+      "title": "电商第三版基础请求信息",
+      "category": "wx81_new_commerce",
+      "desc": "开启写入 1。涉及电商请求数据，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ecs_support_req_base_info_v3",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_kinda_lite_kit_fetch_balance_ios",
+      "title": "轻量支付组件余额展示",
+      "category": "wx81_new_commerce",
+      "desc": "开启写入 1。涉及余额展示，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_kinda_lite_kit_fetch_balance_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_reward_direct_ad_view_enable_ios",
+      "title": "激励广告直接展示页面",
+      "category": "wx81_new_commerce",
+      "desc": "开启写入 1。可能改变广告展示方式，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_reward_direct_ad_view_enable_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ad_demo",
+      "title": "扫一扫：广告演示",
+      "category": "wx81_new_commerce",
+      "desc": "开启写入 1。广告演示用途，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ad_demo",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_scan_ad_location_cache_enable",
+      "title": "扫一扫：广告位置缓存",
+      "category": "wx81_new_commerce",
+      "desc": "开启写入 1。涉及广告位置缓存，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_scan_ad_location_cache_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_19943_subsession_report",
+      "title": "视频号：子会话统计（19943）",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及视频号会话统计，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_19943_subsession_report",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_19943_subsession_tab_context_id",
+      "title": "视频号：子会话标签页上下文标识（19943）",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及会话上下文标识，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_19943_subsession_tab_context_id",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_finder_live_client_status_report_conn_record_ios",
+      "title": "视频号：直播客户端状态统计附带连接记录",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。统计可能包含连接记录，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_finder_live_client_status_report_conn_record_ios",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_chat_input_box_info_report",
+      "title": "聊天输入框信息统计",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及聊天输入框统计，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ios_chat_input_box_info_report",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_filter_same_wifi_reach_bounce",
+      "title": "过滤同一无线网络的重复通知",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及网络变化通知，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ios_filter_same_wifi_reach_bounce",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_magicbrush_forbid_webgpu",
+      "title": "MagicBrush 停用 WebGPU",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。打开后停用 WebGPU，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ios_magicbrush_forbid_webgpu",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ios_report_h264_video_bitrate",
+      "title": "H.264 视频码率统计",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及视频编码统计，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_ios_report_h264_video_bitrate",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_jsc2_enable_string_fix27",
+      "title": "脚本引擎：系统 27 字符串处理修复",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及脚本引擎，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_jsc2_enable_string_fix27",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_magicbrush_v2_ios_scl_unify_name_fallback",
+      "title": "渲染组件统一命名的备用方案",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及渲染组件的兼容处理，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_magicbrush_v2_ios_scl_unify_name_fallback",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_mxdiagnostic_memory_exception_should_report",
+      "title": "内存异常诊断统计",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及内存诊断统计，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_mxdiagnostic_memory_exception_should_report",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_video_send_power_metrics_enable",
+      "title": "发送视频能耗统计",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及能耗统计，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_video_send_power_metrics_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voice_privacy_protocal",
+      "title": "语音功能隐私协议",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及隐私协议，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_voice_privacy_protocal",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_weapp_ios_jsapi_log_description_once",
+      "title": "iOS / 小程序：脚本接口日志仅记录一次描述",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及小程序日志，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_weapp_ios_jsapi_log_description_once",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_weapp_ios_preload_state_init_fix",
+      "title": "iOS / 小程序：在服务线程启动前初始化预加载状态",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及小程序预加载流程，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_weapp_ios_preload_state_init_fix",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_wecoin_trace_enable",
+      "title": "微信豆操作跟踪",
+      "category": "wx81_new_tech",
+      "desc": "开启写入 1。涉及操作跟踪，建议保持原状。仅确认布尔读取，实际效果待验证。",
+      "keys": [
+        {
+          "key": "clicfg_wecoin_trace_enable",
+          "value": "1"
+        }
+      ]
     }
   ]
 }

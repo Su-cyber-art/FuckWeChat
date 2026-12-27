@@ -2,16 +2,44 @@
 // Copyright (C) 2026 huamidev
 import SwiftUI
 
+enum KeyFilterMode: String, CaseIterable, Identifiable {
+    case all
+    case labOnly
+    case nonZero
+
+    var id: String { rawValue }
+
+    var title: String {
+        switch self {
+        case .all: return String(localized: "All Keys")
+        case .labOnly: return String(localized: "WCLab Written")
+        case .nonZero: return String(localized: "Non-Zero")
+        }
+    }
+}
+
 struct KeyExplorerView: View {
     @EnvironmentObject private var store: WCLabStore
     @State private var search = ""
-    @State private var onlyLab = false
+    @State private var filterMode: KeyFilterMode = .all
     @State private var editingDraft: KeyDraft?
     @State private var deletingKey: String?
 
+    private func matchesFilter(_ rec: ExptKeyRecord, mode: KeyFilterMode) -> Bool {
+        switch mode {
+        case .all: return true
+        case .labOnly: return rec.isLabManaged
+        case .nonZero: return rec.value != "0" && !rec.value.isEmpty && rec.value.lowercased() != "false"
+        }
+    }
+
+    private func count(for mode: KeyFilterMode) -> Int {
+        store.allEntries.reduce(0) { $0 + (matchesFilter($1, mode: mode) ? 1 : 0) }
+    }
+
     private var filtered: [ExptKeyRecord] {
         store.allEntries.filter { rec in
-            if onlyLab && !rec.isLabManaged { return false }
+            guard matchesFilter(rec, mode: filterMode) else { return false }
             if search.isEmpty { return true }
             return rec.key.localizedCaseInsensitiveContains(search)
                 || rec.value.localizedCaseInsensitiveContains(search)
@@ -29,30 +57,47 @@ struct KeyExplorerView: View {
                 )
             } else {
                 Section {
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            ForEach(KeyFilterMode.allCases) { mode in
+                                let selected = filterMode == mode
+                                Button {
+                                    filterMode = mode
+                                } label: {
+                                    HStack(spacing: 5) {
+                                        Text(mode.title)
+                                            .font(.caption.weight(.semibold))
+                                        Text("\(count(for: mode))")
+                                            .font(.caption2.monospacedDigit())
+                                            .padding(.horizontal, 5)
+                                            .padding(.vertical, 1)
+                                            .background(
+                                                Capsule()
+                                                    .fill(selected ? Color.white.opacity(0.24) : Color(uiColor: .tertiarySystemFill))
+                                            )
+                                    }
+                                    .padding(.horizontal, 11)
+                                    .padding(.vertical, 6)
+                                    .foregroundStyle(selected ? Color.white : Color.primary)
+                                    .background(
+                                        Capsule(style: .continuous)
+                                            .fill(selected ? Color.accentColor : Color(uiColor: .secondarySystemGroupedBackground))
+                                    )
+                                }
+                                .buttonStyle(.plain)
+                            }
+                        }
+                    }
+                    .listRowInsets(EdgeInsets(top: 4, leading: 0, bottom: 4, trailing: 0))
+                    .listRowBackground(Color.clear)
+                }
+
+                Section {
                     ForEach(filtered) { rec in
                         Button {
                             editingDraft = KeyDraft(originalKey: rec.key, key: rec.key, value: rec.value)
                         } label: {
-                            VStack(alignment: .leading, spacing: 5) {
-                                HStack(alignment: .firstTextBaseline) {
-                                    Text(rec.key)
-                                        .font(.system(.subheadline, design: .monospaced))
-                                        .foregroundStyle(.primary)
-                                        .lineLimit(2)
-                                    Spacer(minLength: 6)
-                                    if rec.isLabManaged {
-                                        Text("WCLab")
-                                            .font(.caption2)
-                                            .foregroundStyle(.tint)
-                                    }
-                                }
-                                Text(rec.value)
-                                    .font(.caption)
-                                    .foregroundStyle(.secondary)
-                                    .lineLimit(2)
-                            }
-                            .padding(.vertical, 4)
-                            .contentShape(Rectangle())
+                            keyRow(rec)
                         }
                         .buttonStyle(.plain)
                         .swipeActions(allowsFullSwipe: false) {
@@ -61,7 +106,7 @@ struct KeyExplorerView: View {
                         }
                     }
                 } header: {
-                    Text(onlyLab ? String(localized: "Written by WCLab (\(filtered.count))") : "exptappkey (\(filtered.count))")
+                    Text("exptappkey (\(filtered.count))")
                 }
 
                 if filtered.isEmpty {
@@ -70,25 +115,8 @@ struct KeyExplorerView: View {
             }
         }
         .navigationTitle("Keys")
-        .searchable(text: $search, prompt: "Search keys or values")
+        .searchable(text: $search, prompt: "Search keys, values or exptId")
         .toolbar {
-            ToolbarItem(placement: .topBarLeading) {
-                Menu {
-                    Button {
-                        onlyLab = false
-                    } label: {
-                        Label("All Keys", systemImage: onlyLab ? "" : "checkmark")
-                    }
-                    Button {
-                        onlyLab = true
-                    } label: {
-                        Label("Written by WCLab Only", systemImage: onlyLab ? "checkmark" : "")
-                    }
-                } label: {
-                    Image(systemName: onlyLab ? "line.3.horizontal.decrease.circle.fill" : "line.3.horizontal.decrease.circle")
-                }
-                .disabled(store.allEntries.isEmpty)
-            }
             ToolbarItem(placement: .topBarTrailing) {
                 Button {
                     editingDraft = KeyDraft(originalKey: nil, key: "", value: "1")
@@ -116,6 +144,39 @@ struct KeyExplorerView: View {
         } message: {
             Text("If there's a snapshot from before the first change, the original entry is restored. Otherwise the key is deleted from the cache.")
         }
+    }
+
+    private func keyRow(_ rec: ExptKeyRecord) -> some View {
+        let isZero = rec.value == "0" || rec.value.lowercased() == "false"
+        let valueColor: Color = isZero ? .secondary : (rec.value == "1" ? .accentColor : .blue)
+
+        return VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .top, spacing: 8) {
+                Text(rec.key)
+                    .font(.system(.subheadline, design: .monospaced).weight(.medium))
+                    .foregroundStyle(.primary)
+                    .lineLimit(2)
+                Spacer(minLength: 6)
+                Text(rec.value.count > 18 ? String(rec.value.prefix(16)) + "…" : rec.value)
+                    .font(.system(.caption, design: .monospaced).weight(.semibold))
+                    .foregroundStyle(valueColor)
+                    .padding(.horizontal, 7)
+                    .padding(.vertical, 2)
+                    .background(Capsule().fill(valueColor.opacity(0.13)))
+            }
+
+            HStack(spacing: 6) {
+                Text("ID \(rec.exptId)")
+                    .font(.system(.caption2, design: .monospaced))
+                    .foregroundStyle(.tertiary)
+                if rec.isLabManaged {
+                    TagPill(text: "WCLab", color: .accentColor)
+                }
+                Spacer()
+            }
+        }
+        .padding(.vertical, 4)
+        .contentShape(Rectangle())
     }
 }
 

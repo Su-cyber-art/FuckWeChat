@@ -7,26 +7,26 @@
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "WCLab"
+            "state" : "translated",
+            "value" : "FuckWeChat"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "WCLab"
+            "value" : "FuckWeChat"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "微信实验室"
+            "value" : "FuckWeChat"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "微信實驗室"
+            "value" : "FuckWeChat"
           }
         }
       }

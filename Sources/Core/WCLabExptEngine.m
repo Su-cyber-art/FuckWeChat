@@ -7,9 +7,14 @@
 
 #import "WCLabExptEngine.h"
 #import "ExptStore.h"
+#import "WCSandbox.h"
 
 #include <stdint.h>
 #include <string.h>
+#include <sys/stat.h>
+#include <unistd.h>
+#include <dirent.h>
+#include <errno.h>
 
 const uint32_t WCLabSyntheticExptIdBase = 0x7F000001u;
 
@@ -712,6 +717,19 @@ static BOOL WCLabAtomicWritePair(NSString *dir,
 
     NSString *keyPath = [dir stringByAppendingPathComponent:kKeyCacheName];
     NSString *itemPath = [dir stringByAppendingPathComponent:kItemCacheName];
+
+    // 若两个 .cache 文件均不存在（例如刚执行过「彻底重置」等待微信冷启动联网重拉），按空表正常返回，不报错。
+    int64_t accessToken = WCGrantAccess(dir, nil);
+    struct stat kst, ist;
+    BOOL keyMissing = (lstat(keyPath.fileSystemRepresentation, &kst) != 0 && errno == ENOENT);
+    BOOL itemMissing = (lstat(itemPath.fileSystemRepresentation, &ist) != 0 && errno == ENOENT);
+    if (accessToken >= 0) WCReleaseAccess(accessToken);
+    if (keyMissing && itemMissing) {
+        snap.ok = YES;
+        snap.log = NSLocalizedString(@"Experiment cache cleared. Launch WeChat online to re-sync official experiments.", nil);
+        return snap;
+    }
+
     NSString *kDiag = nil, *iDiag = nil;
     NSData *keyData = [WCExptStore readFile:keyPath diagnostic:&kDiag];
     NSData *itemData = [WCExptStore readFile:itemPath diagnostic:&iDiag];
@@ -1058,6 +1076,250 @@ static BOOL WCLabAtomicWritePair(NSString *dir,
     result.updatedCount = updated;
     result.strategy = strategy;
     result.backupName = backupName;
+    result.log = log;
+    return result;
+}
+
++ (WCLabWriteResult *)restoreBatchWithItems:(NSDictionary<NSString *, NSDictionary<NSString *, id> *> *)restoreItems
+                                 removeKeys:(NSSet<NSString *> *)removeKeys
+                             purgeSynthetic:(BOOL)purgeSynthetic
+                                inDirectory:(NSString *)dir {
+    WCLabWriteResult *result = [WCLabWriteResult new];
+    NSMutableString *log = [NSMutableString string];
+    result.ok = NO;
+
+    if (!dir.length) {
+        result.log = NSLocalizedString(@"The mmexpt directory path is empty", nil);
+        return result;
+    }
+
+    NSString *keyPath = [dir stringByAppendingPathComponent:kKeyCacheName];
+    NSString *itemPath = [dir stringByAppendingPathComponent:kItemCacheName];
+    int64_t accessToken = WCGrantAccess(dir, nil);
+    struct stat kst, ist;
+    BOOL bothMissing = (lstat(keyPath.fileSystemRepresentation, &kst) != 0 && errno == ENOENT) &&
+                       (lstat(itemPath.fileSystemRepresentation, &ist) != 0 && errno == ENOENT);
+    if (accessToken >= 0) WCReleaseAccess(accessToken);
+    if (bothMissing) {
+        result.ok = YES;
+        result.log = NSLocalizedString(@"Experiment cache is already empty", nil);
+        return result;
+    }
+
+    NSData *keyData = [WCExptStore readFile:keyPath diagnostic:nil];
+    NSData *itemData = [WCExptStore readFile:itemPath diagnostic:nil];
+    if (!keyData || !itemData) {
+        result.log = NSLocalizedString(@"Couldn't read the cache files", nil);
+        return result;
+    }
+
+    NSMutableArray<NSData *> *ks = [NSMutableArray array];
+    NSMutableArray<NSData *> *kvs = [NSMutableArray array];
+    NSMutableArray<NSData *> *iks = [NSMutableArray array];
+    NSMutableArray<NSData *> *ivs = [NSMutableArray array];
+    WCLabContainerHeader kh = {YES, 0, 0}, ih = {YES, 0, 0};
+    NSString *err = nil;
+    if (!WCParseContainer(keyData, ks, kvs, &kh, &err) ||
+        !WCParseContainer(itemData, iks, ivs, &ih, &err)) {
+        result.log = [NSString stringWithFormat:NSLocalizedString(@"Structure check failed. The operation was refused: %@", nil), err ?: NSLocalizedString(@"unknown", nil)];
+        return result;
+    }
+
+    NSUInteger restoredCount = 0;
+    NSUInteger removedCount = 0;
+
+    // 1. 先精确恢复所有带原始 itemBytes 的条目
+    NSArray<NSString *> *sortedRestoreKeys = [[restoreItems allKeys] sortedArrayUsingSelector:@selector(compare:)];
+    for (NSString *key in sortedRestoreKeys) {
+        NSDictionary<NSString *, id> *entry = restoreItems[key];
+        NSString *eid = entry[@"exptId"];
+        NSData *bytes = entry[@"itemBytes"];
+        if (!key.length || !eid.length || ![bytes isKindOfClass:NSData.class] || !bytes.length) continue;
+
+        NSData *keyBytes = [key dataUsingEncoding:NSUTF8StringEncoding];
+        NSData *eidBytes = [eid dataUsingEncoding:NSUTF8StringEncoding];
+
+        NSUInteger itemIdx = NSNotFound;
+        for (NSUInteger i = 0; i < iks.count; i++) {
+            if ([iks[i] isEqualToData:eidBytes]) { itemIdx = i; break; }
+        }
+        if (itemIdx == NSNotFound) {
+            [iks addObject:eidBytes];
+            [ivs addObject:bytes];
+        } else {
+            ivs[itemIdx] = bytes;
+        }
+
+        BOOL keyFound = NO;
+        for (NSUInteger i = 0; i < ks.count; i++) {
+            if ([ks[i] isEqualToData:keyBytes]) {
+                kvs[i] = eidBytes;
+                keyFound = YES;
+                break;
+            }
+        }
+        if (!keyFound) {
+            [ks addObject:keyBytes];
+            [kvs addObject:eidBytes];
+        }
+        restoredCount++;
+    }
+
+    // 2. 移除所有原本不存在的键（若借用了真实 donor item 则仅从其 exptArgs 剥离该键）
+    for (NSString *key in removeKeys) {
+        if (!key.length || restoreItems[key] != nil) continue;
+        NSData *keyBytes = [key dataUsingEncoding:NSUTF8StringEncoding];
+        NSMutableSet<NSData *> *affectedEids = [NSMutableSet set];
+        for (NSInteger i = (NSInteger)ks.count - 1; i >= 0; i--) {
+            if ([ks[(NSUInteger)i] isEqualToData:keyBytes]) {
+                [affectedEids addObject:kvs[(NSUInteger)i]];
+                [ks removeObjectAtIndex:(NSUInteger)i];
+                [kvs removeObjectAtIndex:(NSUInteger)i];
+                removedCount++;
+            }
+        }
+        for (NSData *eidBytes in affectedEids) {
+            BOOL stillReferenced = NO;
+            for (NSUInteger i = 0; i < kvs.count; i++) {
+                if ([kvs[i] isEqualToData:eidBytes]) { stillReferenced = YES; break; }
+            }
+            for (NSInteger i = (NSInteger)iks.count - 1; i >= 0; i--) {
+                if ([iks[(NSUInteger)i] isEqualToData:eidBytes]) {
+                    if (stillReferenced) {
+                        BOOL empty = NO;
+                        NSData *patched = WCPatchItemExptArgs(ivs[(NSUInteger)i], key, nil, NO, &empty);
+                        if (patched && !empty) {
+                            ivs[(NSUInteger)i] = patched;
+                        } else if (empty) {
+                            [iks removeObjectAtIndex:(NSUInteger)i];
+                            [ivs removeObjectAtIndex:(NSUInteger)i];
+                        }
+                    } else {
+                        [iks removeObjectAtIndex:(NSUInteger)i];
+                        [ivs removeObjectAtIndex:(NSUInteger)i];
+                    }
+                }
+            }
+        }
+    }
+
+    // 3. 按需剥离所有 >= WCLabSyntheticExptIdBase 的外部合成实验项
+    if (purgeSynthetic) {
+        NSMutableSet<NSData *> *syntheticEids = [NSMutableSet set];
+        for (NSInteger i = (NSInteger)iks.count - 1; i >= 0; i--) {
+            NSString *eid = [[NSString alloc] initWithData:iks[(NSUInteger)i] encoding:NSUTF8StringEncoding];
+            unsigned long long num = eid.length ? strtoull(eid.UTF8String, NULL, 10) : 0;
+            if (num >= (unsigned long long)WCLabSyntheticExptIdBase) {
+                [syntheticEids addObject:iks[(NSUInteger)i]];
+                [iks removeObjectAtIndex:(NSUInteger)i];
+                [ivs removeObjectAtIndex:(NSUInteger)i];
+            }
+        }
+        for (NSInteger i = (NSInteger)ks.count - 1; i >= 0; i--) {
+            NSData *eidBytes = kvs[(NSUInteger)i];
+            NSString *eid = [[NSString alloc] initWithData:eidBytes encoding:NSUTF8StringEncoding];
+            unsigned long long num = eid.length ? strtoull(eid.UTF8String, NULL, 10) : 0;
+            if ([syntheticEids containsObject:eidBytes] || num >= (unsigned long long)WCLabSyntheticExptIdBase) {
+                [ks removeObjectAtIndex:(NSUInteger)i];
+                [kvs removeObjectAtIndex:(NSUInteger)i];
+                removedCount++;
+            }
+        }
+    }
+
+    NSData *newKeyData = WCEncodeContainer(ks, kvs, kh.hasHeader);
+    NSData *newItemData = WCEncodeContainer(iks, ivs, ih.hasHeader);
+    if ([newKeyData isEqualToData:keyData] && [newItemData isEqualToData:itemData]) {
+        result.ok = YES;
+        result.log = NSLocalizedString(@"No modified experiment entries needed changes", nil);
+        return result;
+    }
+
+    NSString *backupName = nil;
+    if (!WCLabAtomicWritePair(dir, keyData, itemData, newKeyData, newItemData, &backupName, log)) {
+        result.log = log;
+        return result;
+    }
+
+    result.ok = YES;
+    result.updatedCount = restoredCount;
+    result.removedCount = removedCount;
+    result.backupName = backupName;
+    result.log = log;
+    return result;
+}
+
++ (WCLabWriteResult *)resetCacheForOfficialSyncInDirectory:(NSString *)dir {
+    WCLabWriteResult *result = [WCLabWriteResult new];
+    NSMutableString *log = [NSMutableString string];
+    result.ok = NO;
+
+    if (!dir.length) {
+        result.log = NSLocalizedString(@"The mmexpt directory path is empty", nil);
+        return result;
+    }
+
+    NSString *keyPath = [dir stringByAppendingPathComponent:kKeyCacheName];
+    NSString *itemPath = [dir stringByAppendingPathComponent:kItemCacheName];
+    NSData *keyData = [WCExptStore readFile:keyPath diagnostic:nil];
+    NSData *itemData = [WCExptStore readFile:itemPath diagnostic:nil];
+
+    NSString *backupName = nil;
+    if (keyData.length > 0 && itemData.length > 0) {
+        backupName = WCLabBackupFiles(dir, keyData, itemData, log);
+        if (!backupName) {
+            result.log = log;
+            return result;
+        }
+    }
+
+    NSString *method = nil;
+    int64_t token = WCGrantAccess(dir, &method);
+    if (token < 0) {
+        result.log = method ?: NSLocalizedString(@"Couldn't access mmexpt directory", nil);
+        return result;
+    }
+
+    // 解锁并删除 mmexpt 目录下全部 .cache 文件（含同步水位文件），触发微信下次冷启动全量向服务端重拉。
+    DIR *stream = opendir(dir.fileSystemRepresentation);
+    NSUInteger deleted = 0;
+    BOOL allUnlinked = YES;
+    if (stream) {
+        struct dirent *entry;
+        while ((entry = readdir(stream)) != NULL) {
+            if (entry->d_name[0] == '.') continue;
+            NSString *name = [NSString stringWithUTF8String:entry->d_name];
+            if (![name hasSuffix:@".cache"]) continue;
+            NSString *full = [dir stringByAppendingPathComponent:name];
+            struct stat info;
+            if (lstat(full.fileSystemRepresentation, &info) == 0 && (info.st_flags & UF_IMMUTABLE) != 0) {
+                chflags(full.fileSystemRepresentation, info.st_flags & ~UF_IMMUTABLE);
+            }
+            if (unlink(full.fileSystemRepresentation) == 0) {
+                deleted++;
+            } else if (errno != ENOENT) {
+                allUnlinked = NO;
+            }
+        }
+        closedir(stream);
+    } else {
+        WCSetCacheFilesLocked(dir, NO);
+        for (NSString *p in @[keyPath, itemPath]) {
+            if (unlink(p.fileSystemRepresentation) == 0) deleted++;
+            else if (errno != ENOENT) allUnlinked = NO;
+        }
+    }
+    WCReleaseAccess(token);
+
+    if (!allUnlinked) {
+        result.log = NSLocalizedString(@"Failed to remove some mmexpt cache files", nil);
+        return result;
+    }
+
+    result.ok = YES;
+    result.removedCount = deleted;
+    result.backupName = backupName;
+    [log appendFormat:NSLocalizedString(@"Cleared %lu mmexpt cache files and unlocked directory", nil), (unsigned long)deleted];
     result.log = log;
     return result;
 }

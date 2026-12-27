@@ -113,6 +113,17 @@ static void WCSetPathLocked(NSString *path, BOOL locked) {
 
 #pragma mark -
 
++ (void)setLocked:(BOOL)locked forExptDirectory:(NSString *)exptDir {
+    NSString *dir = [self accountDirectoryForExptDirectory:exptDir];
+    if (!dir) return;
+    NSString *xmlPath = [dir stringByAppendingPathComponent:@"dynacfg.xml"];
+    NSString *splitPath = [dir stringByAppendingPathComponent:@"DynaCfg_split.archive"];
+    int64_t token = WCGrantAccess(dir, nil);
+    WCSetPathLocked(xmlPath, locked);
+    WCSetPathLocked(splitPath, locked);
+    if (token >= 0) WCReleaseAccess(token);
+}
+
 + (BOOL)removeXmlForExptDirectory:(NSString *)exptDir error:(NSString **)outError {
     NSString *dir = [self accountDirectoryForExptDirectory:exptDir];
     if (!dir) return YES;

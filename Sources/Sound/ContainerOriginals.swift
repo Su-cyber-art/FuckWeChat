@@ -8,7 +8,9 @@ import Darwin
 /// that file identifies the owner and hashes; there is no IDFV dependency, so
 /// reinstalling the app does not orphan another app's originals.
 enum ContainerOriginals {
-    private static let attribute = "com.huami.wclab.original"
+    private static let attribute = "com.yuesaki.fuckwechat.original"
+    private static let legacyWCLabAttribute = "com.huami.wclab.original"
+    private static let legacyGestaltAttribute = "com.huami.gestaltx.original"
     private struct Metadata: Codable {
         let version: Int
         let app: String
@@ -43,10 +45,20 @@ enum ContainerOriginals {
         var info = stat(), after = stat()
         guard fstat(fd, &info) == 0, (info.st_mode & S_IFMT) == S_IFREG, info.st_nlink == 1,
               info.st_size >= 0, info.st_size <= limit else { throw changed }
-        let length = fgetxattr(fd, attribute, nil, 0, 0, 0)
+        var activeAttr = attribute
+        var length = fgetxattr(fd, activeAttr, nil, 0, 0, 0)
+        if length <= 0 {
+            for fallback in [legacyWCLabAttribute, legacyGestaltAttribute] {
+                length = fgetxattr(fd, fallback, nil, 0, 0, 0)
+                if length > 0 {
+                    activeAttr = fallback
+                    break
+                }
+            }
+        }
         guard length > 0, length <= 8192 else { throw changed }
         var bytes = Data(count: length)
-        let got = bytes.withUnsafeMutableBytes { fgetxattr(fd, attribute, $0.baseAddress, $0.count, 0, 0) }
+        let got = bytes.withUnsafeMutableBytes { fgetxattr(fd, activeAttr, $0.baseAddress, $0.count, 0, 0) }
         guard got == length, let meta = try? PropertyListDecoder().decode(Metadata.self, from: bytes),
               meta.version == 1, meta.app == app, meta.kind == kind, meta.path == path,
               meta.allowed.count <= 2,

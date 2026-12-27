@@ -83,6 +83,19 @@ extern const uint32_t WCLabSyntheticExptIdBase;
                       replaceAll:(BOOL)replaceAll
                      inDirectory:(NSString *)dir;
 
+/// 单次内存批量回滚与清理（只读盘一次、落盘一次、生成一份回滚前备份）：
+/// - restoreItems: key -> @{ @"exptId": NSString, @"itemBytes": NSData }，精确恢复原始 MMExptItem；
+/// - removeKeys: 原本不存在、需要从两表中移除的 key 集合；
+/// - purgeSynthetic: 是否同时剥离所有 exptId >= WCLabSyntheticExptIdBase 的外部合成项。
++ (WCLabWriteResult *)restoreBatchWithItems:(NSDictionary<NSString *, NSDictionary<NSString *, id> *> *)restoreItems
+                                 removeKeys:(NSSet<NSString *> *)removeKeys
+                             purgeSynthetic:(BOOL)purgeSynthetic
+                                inDirectory:(NSString *)dir;
+
+/// 无快照彻底重置实验缓存（交由微信下次冷启动联网重新拉取腾讯官方灰度表）：
+/// 先将当前非空缓存备份到 Documents/Backups 防误操作，再解锁并移除 mmexpt 下所有 .cache 文件。
++ (WCLabWriteResult *)resetCacheForOfficialSyncInDirectory:(NSString *)dir;
+
 /// 手动创建一份 mmexpt 备份，返回备份目录名（失败返回 nil）。
 + (nullable NSString *)createManualBackupForDirectory:(NSString *)dir
                                                   log:(NSString * _Nullable * _Nullable)outLog;

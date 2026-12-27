@@ -18,6 +18,16 @@ struct EggSnapshot: Sendable {
     let locked: Bool
 }
 
+struct EggRestoreProbe: Sendable {
+    let hasBackup: Bool
+    let customImageCount: Int
+    let isLocked: Bool
+
+    var hasAnyModification: Bool {
+        hasBackup || customImageCount > 0 || isLocked
+    }
+}
+
 actor WCEggStore {
     static let xmlName = "egg.xml"
     static let imagePrefix = "wclab_"
@@ -132,5 +142,57 @@ actor WCEggStore {
             for name in added { unlink((dir as NSString).appendingPathComponent(name)) }
         }
         try? FileManager.default.removeItem(at: backup)
+    }
+
+    /// 探测彩蛋目录是否存在官方备份、wclab_* 自定义图片或 UF_IMMUTABLE 锁。
+    func probeRestoreState(container: String) -> EggRestoreProbe {
+        guard !container.isEmpty else {
+            return EggRestoreProbe(hasBackup: false, customImageCount: 0, isLocked: false)
+        }
+        let backupExists = FileManager.default.fileExists(
+            atPath: Self.backupDirectory(container: container).appendingPathComponent(Self.xmlName).path
+        )
+        let dir = Self.eggDirectory(container: container)
+        let names = (try? fileNames(in: dir)) ?? []
+        let customImgs = names.filter { $0.hasPrefix(Self.imagePrefix) }.count
+        let xmlPath = (dir as NSString).appendingPathComponent(Self.xmlName)
+        let locked = (try? withAccess(dir) { Self.isLocked(xmlPath) }) ?? false
+        return EggRestoreProbe(hasBackup: backupExists, customImageCount: customImgs, isLocked: locked)
+    }
+
+    /// 有备份时直接还原官方原版 egg.xml；无备份但开启彻底清理时，解锁并剥离所有引用 wclab_* 图片的自定义彩蛋及图片。
+    func restoreOrClean(container: String, allowHeuristicClean: Bool) throws -> Bool {
+        let probe = probeRestoreState(container: container)
+        if probe.hasBackup {
+            try restore(container: container)
+            return true
+        }
+        guard allowHeuristicClean, (probe.customImageCount > 0 || probe.isLocked) else {
+            return false
+        }
+        let dir = Self.eggDirectory(container: container)
+        let xmlPath = (dir as NSString).appendingPathComponent(Self.xmlName)
+        try withAccess(dir) { Self.setLocked(xmlPath, false) }
+
+        if let rawXml = read(xmlPath), let root = EggXML.parse(rawXml) {
+            let entries = EggConfig.items(in: root)
+            let taintedNodes = entries.filter { pair in
+                pair.item.drops.contains { $0.fileName.hasPrefix(Self.imagePrefix) }
+            }.map(\.node)
+            if !taintedNodes.isEmpty {
+                root.children.removeAll { child in taintedNodes.contains { $0 === child } }
+                try write(EggXML.serialize(root), to: xmlPath)
+            }
+        }
+
+        let addedImages = ((try? fileNames(in: dir)) ?? []).filter { $0.hasPrefix(Self.imagePrefix) }
+        if !addedImages.isEmpty {
+            try withAccess(dir) {
+                for name in addedImages {
+                    unlink((dir as NSString).appendingPathComponent(name))
+                }
+            }
+        }
+        return true
     }
 }

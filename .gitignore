@@ -3,6 +3,7 @@ build/
 xcuserdata/
 *.xcuserstate
 *.ipa
+*.tipa
 *.p12
 *.mobileprovision
 .claude/

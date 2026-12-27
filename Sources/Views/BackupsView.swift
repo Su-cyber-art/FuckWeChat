@@ -7,6 +7,7 @@ struct BackupsView: View {
     @State private var restoring: BackupItem?
     @State private var deleting: BackupItem?
     @State private var asksClearAll = false
+    @State private var showsOriginalRestore = false
 
     var body: some View {
         List {
@@ -14,8 +15,44 @@ struct BackupsView: View {
                 Button {
                     store.createManualBackup()
                 } label: {
-                    Label("Create Backup", systemImage: "plus.circle.fill")
+                    HStack(spacing: 12) {
+                        IconBadge(symbol: "plus.circle.fill", color: .accentColor, size: 34, cornerRadius: 9)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Create Backup")
+                                .font(.subheadline.weight(.semibold))
+                                .foregroundStyle(.primary)
+                            Text("Snapshot current mmexpt cache files")
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                        }
+                        Spacer()
+                    }
+                    .padding(.vertical, 2)
                 }
+                .buttonStyle(.plain)
+                .disabled(!store.sandboxReady)
+
+                Button {
+                    showsOriginalRestore = true
+                } label: {
+                    HStack(spacing: 12) {
+                        IconBadge(symbol: "arrow.counterclockwise.circle.fill", color: .orange, size: 34, cornerRadius: 9)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Restore Original Config")
+                                .font(.subheadline.weight(.semibold))
+                                .foregroundStyle(.primary)
+                            Text("One-click rollback or full official WeChat reset")
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                        }
+                        Spacer()
+                        Image(systemName: "chevron.right")
+                            .font(.footnote.weight(.semibold))
+                            .foregroundStyle(.tertiary)
+                    }
+                    .padding(.vertical, 2)
+                }
+                .buttonStyle(.plain)
                 .disabled(!store.sandboxReady)
             } footer: {
                 Text("A backup is created automatically before each change to the experiment cache. The latest 15 are kept.")
@@ -27,39 +64,44 @@ struct BackupsView: View {
                     systemImage: "externaldrive.badge.timemachine",
                     description: Text("The original files are backed up automatically before writing to the experiment cache.")
                 )
-            }
-
-            ForEach(store.backups) { item in
-                Section {
-                    VStack(alignment: .leading, spacing: 6) {
-                        HStack {
-                            Image(systemName: "archivebox")
-                                .foregroundStyle(.tint)
-                            Text(item.name)
-                                .font(.system(.subheadline, design: .monospaced))
-                                .fontWeight(.medium)
-                            Spacer()
-                        }
-                        Text([item.accountLabel.map { String(localized: "Account \($0)") }, String(localized: "\(item.fileCount) files"), item.sizeText]
-                                .compactMap { $0 }.joined(separator: " · "))
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
-                        HStack {
-                            Button("Restore This Backup") {
-                                restoring = item
+            } else {
+                Section(String(localized: "Snapshots (\(store.backups.count))")) {
+                    ForEach(store.backups) { item in
+                        HStack(spacing: 12) {
+                            IconBadge(symbol: "archivebox.fill", color: .blue, size: 36, cornerRadius: 10)
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text(item.name)
+                                    .font(.system(.subheadline, design: .monospaced).weight(.semibold))
+                                    .lineLimit(1)
+                                HStack(spacing: 6) {
+                                    if let acc = item.accountLabel {
+                                        TagPill(text: acc, color: .secondary)
+                                    }
+                                    Text([String(localized: "\(item.fileCount) files"), item.sizeText].joined(separator: " · "))
+                                        .font(.caption)
+                                        .foregroundStyle(.secondary)
+                                }
                             }
+                            Spacer(minLength: 8)
+                            Button {
+                                restoring = item
+                            } label: {
+                                Text("Restore")
+                                    .font(.caption.weight(.semibold))
+                                    .padding(.horizontal, 10)
+                                    .padding(.vertical, 5.5)
+                                    .foregroundStyle(.tint)
+                                    .background(Capsule().fill(Color.accentColor.opacity(0.13)))
+                            }
+                            .buttonStyle(.borderless)
                             .disabled(!store.sandboxReady)
-                            Spacer()
                         }
-                        .font(.subheadline)
-                        .buttonStyle(.borderless)
-                        .padding(.top, 4)
+                        .padding(.vertical, 4)
+                        .swipeActions(allowsFullSwipe: false) {
+                            Button("Delete") { deleting = item }
+                                .tint(.red)
+                        }
                     }
-                    .padding(.vertical, 4)
-                }
-                .swipeActions(allowsFullSwipe: false) {
-                    Button("Delete") { deleting = item }
-                        .tint(.red)
                 }
             }
         }
@@ -73,6 +115,10 @@ struct BackupsView: View {
         }
         .disabled(store.isBusy)
         .refreshable { store.refreshBackups() }
+        .sheet(isPresented: $showsOriginalRestore) {
+            OriginalRestoreSheet()
+                .environmentObject(store)
+        }
         .alert("Restore This Backup?", isPresented: Binding(
             get: { restoring != nil },
             set: { if !$0 { restoring = nil } }

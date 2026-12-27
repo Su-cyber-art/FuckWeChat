@@ -41,6 +41,9 @@ NS_ASSUME_NONNULL_BEGIN
 /// 删掉 dynacfg.xml（还原“原本没有这个文件”）。
 + (BOOL)removeXmlForExptDirectory:(NSString *)exptDir error:(NSString * _Nullable * _Nullable)outError;
 
+/// 设置或解除 dynacfg.xml 与 DynaCfg_split.archive 的 UF_IMMUTABLE 文件锁。
++ (void)setLocked:(BOOL)locked forExptDirectory:(NSString *)exptDir;
+
 @end
 
 NS_ASSUME_NONNULL_END
